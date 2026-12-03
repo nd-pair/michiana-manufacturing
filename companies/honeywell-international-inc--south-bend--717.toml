@@ -8,6 +8,7 @@ state = "IN"
 address = "717 N Bendix Drive, South Bend, IN 46628"
 lat = 41.68377
 lon = -86.29338
+uei = "KEJDBSUF2X35"
 status_note = "Its 2025 OSHA Form 300A repeats the 440 employees and 840,205 hours filed for 3520 Westmoor Street, so the count is shown once, on companies/honeywell.toml."
 osha_id = "1090966"
 

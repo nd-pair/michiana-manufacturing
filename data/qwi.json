@@ -1,48 +1,48 @@
 {
  "source": "U.S. Census Bureau, LEHD Quarterly Workforce Indicators (private, NAICS 31-33)",
- "pulled": "2026-11-12",
+ "pulled": "2026-12-03",
  "region": {
-  "age55": 0.2504,
+  "age55": 0.2501,
   "age_quarters": [
+   "2025-Q4",
    "2025-Q3",
    "2025-Q2",
-   "2025-Q1",
-   "2024-Q4"
+   "2025-Q1"
   ],
-  "turnover": 0.0606,
+  "turnover": 0.0618,
   "turnover_quarters": [
+   "2025-Q2",
    "2025-Q1",
    "2024-Q4",
-   "2024-Q3",
-   "2024-Q2"
+   "2024-Q3"
   ]
  },
  "us": {
-  "age55": 0.282,
+  "age55": 0.2821,
   "age_quarters": [
+   "2025-Q4",
    "2025-Q3",
    "2025-Q2",
-   "2025-Q1",
-   "2024-Q4"
+   "2025-Q1"
   ],
-  "turnover": 0.059,
+  "turnover": 0.0582,
   "turnover_quarters": [
+   "2025-Q2",
    "2025-Q1",
    "2024-Q4",
-   "2024-Q3",
-   "2024-Q2"
+   "2024-Q3"
   ]
  },
  "history": {
   "1999": {
    "age55": 0.1247,
-   "us_age55": 0.128,
+   "us_age55": 0.1282,
    "turnover": 0.0818,
    "us_turnover": 0.0703
   },
   "2000": {
    "age55": 0.1283,
-   "us_age55": 0.1326,
+   "us_age55": 0.1327,
    "turnover": 0.0798,
    "us_turnover": 0.0722
   },
@@ -54,7 +54,7 @@
   },
   "2002": {
    "age55": 0.1429,
-   "us_age55": 0.1485,
+   "us_age55": 0.1484,
    "turnover": 0.0684,
    "us_turnover": 0.0585
   },
@@ -86,7 +86,7 @@
    "age55": 0.1726,
    "us_age55": 0.1835,
    "turnover": 0.071,
-   "us_turnover": 0.0592
+   "us_turnover": 0.0593
   },
   "2008": {
    "age55": 0.183,
@@ -102,15 +102,15 @@
   },
   "2010": {
    "age55": 0.1994,
-   "us_age55": 0.2165,
+   "us_age55": 0.2166,
    "turnover": 0.0578,
-   "us_turnover": 0.0483
+   "us_turnover": 0.048
   },
   "2011": {
    "age55": 0.2025,
-   "us_age55": 0.2248,
+   "us_age55": 0.2249,
    "turnover": 0.0584,
-   "us_turnover": 0.0512
+   "us_turnover": 0.0513
   },
   "2012": {
    "age55": 0.2073,
@@ -132,7 +132,7 @@
   },
   "2015": {
    "age55": 0.2166,
-   "us_age55": 0.2546,
+   "us_age55": 0.2547,
    "turnover": 0.0728,
    "us_turnover": 0.0558
   },
@@ -152,7 +152,7 @@
    "age55": 0.2239,
    "us_age55": 0.2702,
    "turnover": 0.0759,
-   "us_turnover": 0.0598
+   "us_turnover": 0.0597
   },
   "2019": {
    "age55": 0.2346,
@@ -164,7 +164,7 @@
    "age55": 0.2424,
    "us_age55": 0.2805,
    "turnover": 0.0708,
-   "us_turnover": 0.0567
+   "us_turnover": 0.0568
   },
   "2021": {
    "age55": 0.2364,
@@ -174,13 +174,13 @@
   },
   "2022": {
    "age55": 0.2317,
-   "us_age55": 0.2802,
+   "us_age55": 0.2803,
    "turnover": 0.0848,
    "us_turnover": 0.071
   },
   "2023": {
    "age55": 0.2447,
-   "us_age55": 0.2805,
+   "us_age55": 0.2806,
    "turnover": 0.0661,
    "us_turnover": 0.0638
   },
@@ -188,7 +188,11 @@
    "age55": 0.2497,
    "us_age55": 0.282,
    "turnover": 0.0613,
-   "us_turnover": 0.0597
+   "us_turnover": 0.0595
+  },
+  "2025": {
+   "age55": 0.2501,
+   "us_age55": 0.2821
   }
  }
 }

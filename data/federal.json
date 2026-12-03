@@ -1,31 +1,63 @@
 {
 "source": "USAspending.gov: procurement contracts and grants by recipient and awarding agency, FY2016 to date, awards performed in the Michiana counties (place of performance)",
-"pulled": "2026-11-13",
+"pulled": "2026-12-03",
 "companies": {
 "amgeneral": {
-"contracts": 10412923041,
+"contracts": 10417190953,
 "grants": 0,
 "recipient_names": [
 "AM GENERAL LLC"
 ],
-"total": 10412923041
+"total": 10417190953
 },
-"zimmer-holdings-inc-warsaw-1800": {
-"contracts": 243348927,
+"undersea-sensor-systems-inc-columbia-city-4868": {
+"contracts": 677244709,
 "grants": 0,
 "recipient_names": [
-"ZIMMER US INC",
-"ZIMMER, INC."
+"UNDERSEA SENSOR SYSTEMS, INC.",
+"UNDERSEA SENSOR SYSTEMS INC"
 ],
-"total": 243348927
+"total": 677244709
+},
+"honeywell-international-inc-south-bend-717": {
+"contracts": 428019486,
+"grants": 0,
+"recipient_names": [
+"HONEYWELL INTERNATIONAL INC."
+],
+"total": 428019486
+},
+"zimmer-holdings-inc-warsaw-1800": {
+"contracts": 242798488,
+"grants": 0,
+"recipient_names": [
+"ZIMMER US INC"
+],
+"total": 242798488
+},
+"honee-bear-canning-lawton-72100": {
+"contracts": 150874137,
+"grants": 0,
+"recipient_names": [
+"PACKERS CANNING CO INC"
+],
+"total": 150874137
+},
+"honeywell": {
+"contracts": 49874982,
+"grants": 0,
+"recipient_names": [
+"HONEYWELL INTERNATIONAL INC"
+],
+"total": 49874982
 },
 "transhield-inc-elkhart-2932": {
-"contracts": 34662384,
+"contracts": 34689001,
 "grants": 0,
 "recipient_names": [
 "TRANSHIELD, INC."
 ],
-"total": 34662384
+"total": 34689001
 },
 "flexible": {
 "contracts": 32701807,
@@ -34,6 +66,14 @@
 "FLEXIBLE CONCEPTS INC"
 ],
 "total": 32701807
+},
+"atwood-mobile-products-elkhart-54347": {
+"contracts": 26576375,
+"grants": 0,
+"recipient_names": [
+"DYNAMIC METALS, LLC"
+],
+"total": 26576375
 },
 "ncp-coatings-inc-niles-225": {
 "contracts": 23325004,
@@ -45,12 +85,12 @@
 "total": 23325004
 },
 "simba": {
-"contracts": 21053914,
+"contracts": 21654560,
 "grants": 0,
 "recipient_names": [
 "SIMBA CHAIN INC"
 ],
-"total": 21053914
+"total": 21654560
 },
 "elkhart-brass-mfg-co-elkhart-1302": {
 "contracts": 11532327,
@@ -59,6 +99,14 @@
 "ELKHART BRASS MANUFACTURING COMPANY, LLC"
 ],
 "total": 11532327
+},
+"trion-coatings-llc": {
+"contracts": 11121884,
+"grants": 0,
+"recipient_names": [
+"TRION COATINGS, LLC"
+],
+"total": 11121884
 },
 "trekfed": {
 "contracts": 11022532,
@@ -69,12 +117,12 @@
 "total": 11022532
 },
 "leco-corp-saint-joseph-3000": {
-"contracts": 7961157,
+"contracts": 7951035,
 "grants": 0,
 "recipient_names": [
 "LECO CORP"
 ],
-"total": 7961157
+"total": 7951035
 },
 "del-monte-foods-co-plymouth-506": {
 "contracts": 7829056,
@@ -84,13 +132,13 @@
 ],
 "total": 7829056
 },
-"trion-coatings-llc": {
-"contracts": 6903677,
+"a-a-sheet-metal-products-inc-laporte-5122": {
+"contracts": 7081423,
 "grants": 0,
 "recipient_names": [
-"TRION COATINGS, LLC"
+"A & A SHEET METAL PRODUCTS INC"
 ],
-"total": 6903677
+"total": 7081423
 },
 "tayco-brace-inc": {
 "contracts": 5953426,
@@ -117,12 +165,12 @@
 "total": 3676133
 },
 "remote-controls-inc-mishawaka-512": {
-"contracts": 3158410,
+"contracts": 3175752,
 "grants": 0,
 "recipient_names": [
 "REMOTE CONTROLS INC"
 ],
-"total": 3158410
+"total": 3175752
 },
 "itamco": {
 "contracts": 2921182,
@@ -148,6 +196,14 @@
 ],
 "total": 2274005
 },
+"eaton-leonard-tooling-inc-elkhart-435": {
+"contracts": 1836261,
+"grants": 0,
+"recipient_names": [
+"TUBE FORM SOLUTIONS LLC"
+],
+"total": 1836261
+},
 "agdia-inc-elkhart-30380": {
 "contracts": 1628497,
 "grants": 360328,
@@ -171,14 +227,6 @@
 "CONSENSUS NETWORKS INC."
 ],
 "total": 1593584
-},
-"biomet-inc-warsaw-56": {
-"contracts": 1308458,
-"grants": 0,
-"recipient_names": [
-"BIOMET, INC."
-],
-"total": 1308458
 },
 "bci": {
 "contracts": 1299774,
@@ -260,6 +308,14 @@
 ],
 "total": 499983
 },
+"pei-genesis-south-bend-south-bend-4747": {
+"contracts": 483622,
+"grants": 0,
+"recipient_names": [
+"PEI/GENESIS, INC."
+],
+"total": 483622
+},
 "hoosier-spring-co-inc-south-bend-4604": {
 "contracts": 478589,
 "grants": 0,
@@ -267,6 +323,14 @@
 "HOOSIER SPRING CO INC"
 ],
 "total": 478589
+},
+"stranco-inc-michigan-city-1306": {
+"contracts": 351951,
+"grants": 0,
+"recipient_names": [
+"STRANCO ACQUISITION LLC"
+],
+"total": 351951
 },
 "bbmolders": {
 "contracts": 347449,
@@ -276,6 +340,22 @@
 ],
 "total": 347449
 },
+"precision-products-group-inc-breyden-products-columbia-city-4532": {
+"contracts": 325688,
+"grants": 0,
+"recipient_names": [
+"BREYDEN PRODUCTS LLC"
+],
+"total": 325688
+},
+"value-tool-and-engineering-south-bend-2629": {
+"contracts": 320418,
+"grants": 0,
+"recipient_names": [
+"VALUE TOOL & ENGINEERING INC"
+],
+"total": 320418
+},
 "maxi-blast-inc-south-bend-3650": {
 "contracts": 296688,
 "grants": 0,
@@ -283,6 +363,14 @@
 "MAXI-BLAST INC"
 ],
 "total": 296688
+},
+"aetechron": {
+"contracts": 263641,
+"grants": 0,
+"recipient_names": [
+"AE TECHRON INC"
+],
+"total": 263641
 },
 "c-s-machine-products-inc-buchanan-215": {
 "contracts": 258150,
@@ -308,6 +396,14 @@
 ],
 "total": 250000
 },
+"mclaughlin-services-llc-avilla-150": {
+"contracts": 248211,
+"grants": 0,
+"recipient_names": [
+"MCLAUGHLIN SERVICES LLC"
+],
+"total": 248211
+},
 "scientific-methods-inc": {
 "contracts": 218135,
 "grants": 0,
@@ -316,6 +412,22 @@
 ],
 "total": 218135
 },
+"valmont-industries-inc-plymouth-1545": {
+"contracts": 209241,
+"grants": 0,
+"recipient_names": [
+"VALMONT TELECOMMUNICATIONS INC"
+],
+"total": 209241
+},
+"industrial-technologies-group-itg-spartan-tool-niles-1618": {
+"contracts": 193364,
+"grants": 0,
+"recipient_names": [
+"SPARTAN TOOL L.L.C."
+],
+"total": 193364
+},
 "intrepid-phoenix-ventures-inc": {
 "contracts": 149057,
 "grants": 0,
@@ -323,6 +435,22 @@
 "INTREPID PHOENIX VENTURES, INC"
 ],
 "total": 149057
+},
+"kessington": {
+"contracts": 141947,
+"grants": 0,
+"recipient_names": [
+"KESSINGTON, LLC"
+],
+"total": 141947
+},
+"dearborn-overhead-crane-mishawaka-1133": {
+"contracts": 100150,
+"grants": 0,
+"recipient_names": [
+"DEARBORN CRANE AND ENGINEERING COMPANY"
+],
+"total": 100150
 },
 "polar-clean-llc": {
 "contracts": 99936,
@@ -339,6 +467,22 @@
 "ALPHA RESOURCES LLC"
 ],
 "total": 89200
+},
+"armor-contract-manufacturing-elkhart-300": {
+"contracts": 87421,
+"grants": 0,
+"recipient_names": [
+"ARMOR CONTRACT MANUFACTURING INC."
+],
+"total": 87421
+},
+"power-gear-mishawaka-520": {
+"contracts": 86022,
+"grants": 0,
+"recipient_names": [
+"ABI ATTACHMENTS INC"
+],
+"total": 86022
 },
 "derby-inc-south-bend-24350": {
 "contracts": 69646,
@@ -404,6 +548,30 @@
 ],
 "total": 43644
 },
+"parker-hannifin-corp-syracuse-501": {
+"contracts": 32321,
+"grants": 0,
+"recipient_names": [
+"PARKER-HANNIFIN CORP"
+],
+"total": 32321
+},
+"geocel-corp-elkhart-2504": {
+"contracts": 27285,
+"grants": 0,
+"recipient_names": [
+"THE SHERWIN-WILLIAMS COMPANY"
+],
+"total": 27285
+},
+"whirlpool-corporation-headquarters-benton-harbor-2000": {
+"contracts": 24782,
+"grants": 0,
+"recipient_names": [
+"WHIRLPOOL CORP"
+],
+"total": 24782
+},
 "accraline-inc-bremen-1420": {
 "contracts": 18425,
 "grants": 0,
@@ -420,6 +588,30 @@
 ],
 "total": 14063
 },
+"c-a-tool-engineering-inc-churubusco-4100": {
+"contracts": 13210,
+"grants": 0,
+"recipient_names": [
+"C & A TOOL ENGINEERING INC"
+],
+"total": 13210
+},
+"ad-vance-magnetics-inc-rochester-625": {
+"contracts": 12174,
+"grants": 139000,
+"recipient_names": [
+"AD-VANCE MAGNETICS INC"
+],
+"total": 151174
+},
+"sullair-corp-michigan-city-3700": {
+"contracts": 11945,
+"grants": 0,
+"recipient_names": [
+"HITACHI GLOBAL AIR POWER US LLC"
+],
+"total": 11945
+},
 "truck-accessories-group-inc-elkhart-28858": {
 "contracts": 11465,
 "grants": 0,
@@ -428,6 +620,14 @@
 ],
 "total": 11465
 },
+"serim-research-corporation-elkhart-3506": {
+"contracts": 6756,
+"grants": 0,
+"recipient_names": [
+"SERIM RESEARCH CORP"
+],
+"total": 6756
+},
 "flexaust-warsaw-1510": {
 "contracts": 6690,
 "grants": 0,
@@ -435,6 +635,14 @@
 "FLEXAUST INC"
 ],
 "total": 6690
+},
+"amsafe-commercial-products-inc-elkhart-22937": {
+"contracts": 6638,
+"grants": 0,
+"recipient_names": [
+"SHIELD RESTRAINT SYSTEMS INC"
+],
+"total": 6638
 },
 "supreme-industries-inc-goshen-2581": {
 "contracts": 5095,
@@ -452,6 +660,14 @@
 ],
 "total": 4257
 },
+"environmental-technology-inc-south-bend-1850": {
+"contracts": 3914,
+"grants": 0,
+"recipient_names": [
+"ETI INC"
+],
+"total": 3914
+},
 "niles-precision-co-niles-1308": {
 "contracts": 3800,
 "grants": 0,
@@ -467,6 +683,14 @@
 "HOOSIER CRANE SERVICE COMPANY"
 ],
 "total": 2422
+},
+"imagineering-finishing-technologies-inc-south-bend-1302": {
+"contracts": 1845,
+"grants": 0,
+"recipient_names": [
+"IMAGINEERING ENTERPRISES, LLC"
+],
+"total": 1845
 },
 "sanlo-inc-michigan-city-400": {
 "contracts": 1802,
@@ -508,14 +732,6 @@
 ],
 "total": 0
 },
-"da-lite-screen-company-inc-warsaw-3100": {
-"contracts": 0,
-"grants": 0,
-"recipient_names": [
-"DA-LITE SCREEN COMPANY, INC."
-],
-"total": 0
-},
 "omicron-biochemicals-inc": {
 "contracts": 0,
 "grants": 0,
@@ -540,6 +756,14 @@
 ],
 "total": 0
 },
+"reelcraft-industries-inc-columbia-city-2842": {
+"contracts": 0,
+"grants": 0,
+"recipient_names": [
+"REELCRAFT INDUSTRIES INC"
+],
+"total": 0
+},
 "medtronic-sofamor-danek-inc-warsaw-2500": {
 "contracts": -25856,
 "grants": 0,
@@ -547,6 +771,14 @@
 "MEDTRONIC SOFAMOR DANEK USA, INC"
 ],
 "total": -25856
+},
+"new-energy-corp-south-bend-3201": {
+"contracts": 0,
+"grants": 11071605,
+"recipient_names": [
+"SOUTH BEND ETHANOL, LLC"
+],
+"total": 11071605
 },
 "eclipse-orthopaedics-llc": {
 "contracts": 0,
@@ -563,6 +795,14 @@
 "BIOMINERAL SYSTEMS LLC"
 ],
 "total": 1467980
+},
+"vail-rubber-works-inc-st-joseph-521": {
+"contracts": 0,
+"grants": 683354,
+"recipient_names": [
+"VAIL RUBBER WORKS, INC"
+],
+"total": 683354
 },
 "honeyville-metal-inc-topeka-4200": {
 "contracts": 0,
@@ -620,6 +860,14 @@
 ],
 "total": 108000
 },
+"pike-lumber-company-inc-akron-12179": {
+"contracts": 0,
+"grants": 98019,
+"recipient_names": [
+"PIKE LUMBER COMPANY, INC"
+],
+"total": 98019
+},
 "culver-duck-farms-inc-middlebury-12215": {
 "contracts": 0,
 "grants": 75031,
@@ -627,6 +875,14 @@
 "CULVER DUCK FARMS INC."
 ],
 "total": 75031
+},
+"sullivan-group-inc-nappanee-302": {
+"contracts": 0,
+"grants": 65633,
+"recipient_names": [
+"FARWALL TSG, LLC"
+],
+"total": 65633
 },
 "edgewater-safety-systems-llc": {
 "contracts": 0,
@@ -656,7 +912,7 @@
 "agencies": [
 {
 "name": "Department of Defense",
-"contracts": 14852679047,
+"contracts": 14874617468,
 "grants": 67794480
 },
 {
@@ -671,7 +927,7 @@
 },
 {
 "name": "Department of Agriculture",
-"contracts": 429377660,
+"contracts": 434394843,
 "grants": 79104919
 },
 {
@@ -701,7 +957,7 @@
 },
 {
 "name": "Department of Justice",
-"contracts": 74479784,
+"contracts": 74502284,
 "grants": 31085612
 },
 {
@@ -711,7 +967,7 @@
 },
 {
 "name": "Department of Homeland Security",
-"contracts": 61636461,
+"contracts": 70267306,
 "grants": 13301837
 }
 ]

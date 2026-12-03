@@ -8,6 +8,7 @@ state = "IN"
 address = "2504 Marina Drive, Elkhart, IN 46514"
 lat = 41.71928
 lon = -85.91669
+uei = "GABMNJ2MG1K6"
 osha_id = "209002"
 status_note = "Named from OSHA's 2025 Form 300A filing at this address; the earlier record here, Geocel Corp. (HIFLD), is a predecessor or a former occupant."
 formerly = "Geocel Corp."

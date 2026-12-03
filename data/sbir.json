@@ -1,6 +1,6 @@
 {
 "source": "SBIR.gov public award data file (monthly)",
-"pulled": "2026-11-13",
+"pulled": "2026-12-03",
 "companies": {
 "intrepid-phoenix-ventures-inc": {
 "count": 1,
@@ -41,9 +41,9 @@
 "Phase II \u2013 Direct to Phase II": 1
 },
 "firms": [
-"SIMBA Chain, Inc."
+"SIMBA CHAIN INC"
 ],
-"address": "510 W. Adams St., Ste 45, Plymouth, IN 46563",
+"address": "510 W Adams St, Ste 45, Plymouth, IN 46563",
 "address_year": "2025"
 },
 "trion-coatings-llc": {
@@ -81,7 +81,7 @@
 "Phase I": 2
 },
 "firms": [
-"Third Coast Federal, Inc."
+"THIRD COAST FEDERAL INC"
 ],
 "address": "1400 E Angela Blvd # 237, South Bend, IN 46617",
 "address_year": "2025"
@@ -205,9 +205,9 @@
 "Phase I": 1
 },
 "firms": [
-"FOREVER ANALYTICAL SERVICES, INC."
+"Forever Analytical Services, Inc."
 ],
-"address": "1400 E. Angela Blvd., South Bend, IN 46617",
+"address": "1400 E Angela Blvd Unit 111 A-B, South Bend, IN 46617",
 "address_year": "2024"
 },
 "eclipse-orthopaedics-llc": {
@@ -248,7 +248,7 @@
 "firms": [
 "TESSELLATED INC"
 ],
-"address": "2501 Indiana Ct, Service Door 16B, South Bend, IN 46619",
+"address": "2501 Indiana Ct, South Bend, IN 46619",
 "address_year": "2023"
 },
 "biomineral-systems-llc": {
@@ -311,7 +311,7 @@
 "firms": [
 "3DEGREES, LLC"
 ],
-"address": "1400 E Angela Blvd, Ste 220, South Bend, IN 46617",
+"address": "1400 E Angela Blvd Ste 220, South Bend, IN 46617",
 "address_year": "2023"
 },
 "seeksmart-llc": {
@@ -366,7 +366,7 @@
 "Phase I": 2
 },
 "firms": [
-"MANUFACTURING TECHNOLOGY INC"
+"MANUFACTURING TECHNOLOGY, INC"
 ],
 "address": "1702 W Washington St, South Bend, IN 46628",
 "address_year": "2022"
@@ -430,7 +430,7 @@
 "firms": [
 "INDIANA INTEGRATED CIRCUITS LLC"
 ],
-"address": "1400 E Angela Blvd, Unit 107, South Bend, IN 46617",
+"address": "1400 E Angela Blvd Unit 107, South Bend, IN 46617",
 "address_year": "2021"
 },
 "consensus-networks-inc": {
@@ -562,9 +562,9 @@
 "Phase II": 2
 },
 "firms": [
-"Agdia, Inc."
+"AGDIA INC"
 ],
-"address": "52642 Cr 1, Elkhart, IN 46514",
+"address": "52642 County Road 1, Elkhart, IN 46514",
 "address_year": "2018"
 },
 "nanovis-llc": {
@@ -692,7 +692,7 @@
 "Lono LLC"
 ]
 },
-"damping": {
+"damping-technologies-inc-mishawaka-12970": {
 "count": 4,
 "amount": 817700,
 "agencies": [
@@ -704,8 +704,8 @@
 "2001"
 ],
 "phases": {
-"Phase II": 1,
-"Phase I": 3
+"Phase I": 3,
+"Phase II": 1
 },
 "firms": [
 "DAMPING TECHNOLOGIES, INC."

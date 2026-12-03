@@ -12,5 +12,21 @@
   "skipped": {},
   "open_items": 83,
   "expired": []
+ },
+ "2026-12-03": {
+  "model": "claude-opus-5-5",
+  "cost_usd": 2.06,
+  "budget_usd": 20.0,
+  "requests": 22,
+  "searches": 81,
+  "tasks": 22,
+  "tasks_deferred": 0,
+  "findings": 2,
+  "applied": [],
+  "skipped": {
+   "not high confidence": 2
+  },
+  "open_items": 25,
+  "expired": []
  }
 }

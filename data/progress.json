@@ -40,5 +40,47 @@
     84.8
    ]
   }
+ },
+ "2026-12": {
+  "two_plus": 90,
+  "one": 0,
+  "available_two_plus": 19,
+  "confirmed_two_plus": 0,
+  "gaps": 2,
+  "components": 20,
+  "suppliers": 343,
+  "pillars": {
+   "task": 235.8,
+   "highmix": 161.0,
+   "labor": 101.1,
+   "readiness": 143.6,
+   "supply": 38.0,
+   "prosperity": 91.5
+  },
+  "parts": {
+   "task": [
+    235.8
+   ],
+   "highmix": [
+    261.3,
+    60.7
+   ],
+   "labor": [
+    108.5,
+    88.7,
+    106.2
+   ],
+   "readiness": [
+    143.6
+   ],
+   "supply": [
+    38
+   ],
+   "prosperity": [
+    94.9,
+    98.6,
+    81.1
+   ]
+  }
  }
 }

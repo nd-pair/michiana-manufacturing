@@ -1,13 +1,61 @@
 {
-"pulled": "2026-11-13",
+"pulled": "2026-12-03",
 "events": [
+{
+"date": "2026-11-24",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 459302,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011637/4100035333/carrots can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1427C0214_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2026-11-17",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1397505,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011634/4400002576/4100035190/carrots can-24/300,carrots can-6/10,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1427F0063_12K2_123J1426D0032_12K2"
+},
+{
+"date": "2026-09-28",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 308751,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011547/4100035126/carrots can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426C2066_12K2_-NONE-_-NONE-"
+},
 {
 "date": "2026-09-23",
 "company": "leco-corp-saint-joseph-3000",
 "kind": "federal",
 "amount": 271862,
-"title": "Federal contract from Environmental Protection Agency (Environmental Protection Agency): Psc 6630 chemical analysis instruments comprehensive two dimensional gas chromatography time of flight mass spectrometry gcxgc tofms",
+"title": "Federal contract from Environmental Protection Agency (Environmental Protection Agency): Psc 6630 chemical analysis instruments\\ncomprehensive two dimensional gas chromatography time of flight mass spectrometry gcxgc tofms",
 "source": "https://www.usaspending.gov/award/CONT_AWD_68HERW26P0346_6800_-NONE-_-NONE-"
+},
+{
+"date": "2026-09-11",
+"company": "amgeneral",
+"kind": "federal",
+"amount": 1386211,
+"title": "Federal contract from Department of Defense (Department of the Army): The purpose of this task order (to) is to incorporate work directive 0008-041 jltv family of vehicles logistics sustainment,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA214_9700_W56HZV23D0008_9700"
+},
+{
+"date": "2026-09-02",
+"company": "amgeneral",
+"kind": "federal",
+"amount": 259464,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512348495!cable assembly,special purpos",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F407F_9700_SPE4A625D0029_9700"
+},
+{
+"date": "2026-09-01",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1113195,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): B-2 wheel assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA126F0142_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2026-09-01",
@@ -16,6 +64,54 @@
 "amount": 690242,
 "title": "Federal contract from Department of Veterans Affairs (Department of Veterans Affairs): Rosaone brain",
 "source": "https://www.usaspending.gov/award/CONT_AWD_36C24126P0613_3600_-NONE-_-NONE-"
+},
+{
+"date": "2026-08-31",
+"company": "amgeneral",
+"kind": "federal",
+"amount": 261721,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512338581!retainer,spare tire",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX26F03QA_9700_SPE7LX24D0020_9700"
+},
+{
+"date": "2026-08-20",
+"company": "amgeneral",
+"kind": "federal",
+"amount": 964744,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512267276!parts kit,seat,vehi",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L126C0121_9700_-NONE-_-NONE-"
+},
+{
+"date": "2026-08-06",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2207471,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011416/4100034676/beans light red kidney can-24/300,beans black turtle can-6/10,beans garbanzo can-6/10,beans pinto can-",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426C1616_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2026-08-06",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 360272,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512288244!armor,transparent,vehicular w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX26F89Z3_9700_SPE7LX23D0084_9700"
+},
+{
+"date": "2026-08-05",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1280739,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011479/4400002576/4100034646/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F1586_12K2_123J1426D0032_12K2"
+},
+{
+"date": "2026-08-01",
+"company": "trion-coatings-llc",
+"kind": "federal",
+"amount": 3899448,
+"title": "Federal contract from Department of Defense (Department of the Army): Pilot plating line upgrade and reconfiguration for safe chrome process development",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W911PT26PA121_9700_-NONE-_-NONE-"
 },
 {
 "date": "2026-07-30",
@@ -32,6 +128,14 @@
 "amount": 7393706,
 "title": "Federal contract from Department of Defense (Department of the Army): Production of 38 hmmwvs for the country of taiwan.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0380_9700_W56HZV17D0071_9700"
+},
+{
+"date": "2026-07-28",
+"company": "trion-coatings-llc",
+"kind": "federal",
+"amount": 318759,
+"title": "Federal contract from Department of Defense (Department of the Army): Trion enhanced anode manufacturing",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W911PT26PA112_9700_-NONE-_-NONE-"
 },
 {
 "date": "2026-07-21",
@@ -66,12 +170,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0329_9700_W56HZV23D0008_9700"
 },
 {
+"date": "2026-06-09",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 1603936,
+"title": "Federal contract from Department of Defense (Department of the Navy): Receiver radio",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038326CBA22_9700_-NONE-_-NONE-"
+},
+{
+"date": "2026-05-27",
+"company": "honeywell",
+"kind": "federal",
+"amount": 575391,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512142052!bearing,ball,annular",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX26F164S_9700_SPE4AX22D0004_9700"
+},
+{
 "date": "2026-05-26",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 283562,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512137824!clutch,fan,engine",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX26F32W8_9700_SPE7LX20D0222_9700"
+},
+{
+"date": "2026-05-07",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2355272,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011254/4100034147/beans light red kidney can-24/300,beans great northern can-6/10,beans black turtle can-6/10,beans garb",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426C1079_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2026-05-01",
@@ -88,6 +216,14 @@
 "amount": 544083,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512062138!tank,radiator,overf",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P1691_9700_-NONE-_-NONE-"
+},
+{
+"date": "2026-04-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 309414,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8512059937!seal,plain",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A626F9815_9700_SPE4A122G0014_9700"
 },
 {
 "date": "2026-04-20",
@@ -138,6 +274,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SP470126C0062_9700_-NONE-_-NONE-"
 },
 {
+"date": "2026-04-02",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 519032,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011244/4400002454/4100033931/carrots can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F0863_12K2_123J1425D0055_12K2"
+},
+{
+"date": "2026-03-31",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 240781195,
+"title": "Federal contract from Department of Defense (Department of the Navy): An/ssq-53h fy26 requirement",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0001926F1065_9700_N0001922D0018_9700"
+},
+{
 "date": "2026-03-23",
 "company": "amgeneral",
 "kind": "federal",
@@ -170,6 +322,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0027_9700_W56HZV23D0008_9700"
 },
 {
+"date": "2026-02-12",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 390067,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511918198!lining,friction",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX26F6967_9700_SPE4AX22D0006_9700"
+},
+{
+"date": "2026-02-12",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 308864,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511918671!bolt,machine",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX26F6979_9700_SPE4AX22D0006_9700"
+},
+{
 "date": "2026-02-11",
 "company": "amgeneral",
 "kind": "federal",
@@ -200,6 +368,14 @@
 "amount": 886000,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511901108!nozzle,fire equipme",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE8E926F0051_9700_SPE8E926D0005_9700"
+},
+{
+"date": "2026-02-03",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1660314,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011177/4400002454/4100033646/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F0574_12K2_123J1425D0055_12K2"
 },
 {
 "date": "2026-01-30",
@@ -290,6 +466,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX26F202R_9700_SPE7MX24D5010_9700"
 },
 {
+"date": "2026-01-07",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 376762,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011120/4400002454/4100033533/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F0457_12K2_123J1425D0055_12K2"
+},
+{
 "date": "2026-01-02",
 "company": "amgeneral",
 "kind": "federal",
@@ -330,6 +514,62 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH26F0041_9700_W56HZV23D0008_9700"
 },
 {
+"date": "2025-12-10",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 862814,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511699218!tube and bushing as",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A526F0422_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2025-12-09",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1945709,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011065/4100033342/beans light red kidney can-24/300,beans black turtle can-6/10,beans garbanzo can-6/10,beans black can-",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426C0265_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2025-12-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 425034,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011093/4400002454/4100033300/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F0223_12K2_123J1425D0055_12K2"
+},
+{
+"date": "2025-11-25",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 309306,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511775044!mode solenoid assem",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A526F2040_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2025-11-19",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 423043,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011047/4400002454/4100033176/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F0091_12K2_123J1425D0055_12K2"
+},
+{
+"date": "2025-11-17",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 302172,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511750914!key,machine",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A526F1534_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2025-11-14",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 503333,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511704501!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326P0422_9700_-NONE-_-NONE-"
+},
+{
 "date": "2025-11-14",
 "company": "amgeneral",
 "kind": "federal",
@@ -338,12 +578,44 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7MX26F1030_9700_SPE7MX25D5010_9700"
 },
 {
+"date": "2025-11-13",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 479226,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000011024/4400002454/4100033122/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1426F0037_12K2_123J1425D0055_12K2"
+},
+{
+"date": "2025-11-05",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 999475,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511736969!window installation",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L326P0770_9700_-NONE-_-NONE-"
+},
+{
 "date": "2025-10-31",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 293268,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511733360!installation kit,en",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L526P0283_9700_-NONE-_-NONE-"
+},
+{
+"date": "2025-10-30",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 636854,
+"title": "Federal contract from Department of Defense (Department of the Navy): Receiver,radio",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038326PBA05_9700_-NONE-_-NONE-"
+},
+{
+"date": "2025-10-30",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 394460,
+"title": "Federal contract from Department of Defense (Department of the Navy): Control,signal proc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038326PBA07_9700_-NONE-_-NONE-"
 },
 {
 "date": "2025-10-24",
@@ -418,12 +690,44 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0414_9700_W56HZV23D0008_9700"
 },
 {
+"date": "2025-09-15",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 136924800,
+"title": "Federal contract from Department of Defense (Department of the Navy): Active passive combo capability sonobuoy",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0001925F0199_9700_N0001922D0018_9700"
+},
+{
+"date": "2025-09-04",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 636434,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010940/4400002454/4100032863/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425F1863_12K2_123J1425D0055_12K2"
+},
+{
 "date": "2025-08-29",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 95870465,
 "title": "Federal contract from Department of Defense (Department of the Army): Delivery order to purchase 227 ng secms.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0404_9700_W56HZV22D0002_9700"
+},
+{
+"date": "2025-08-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 816037,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511606256!motor-generator",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525F107J_9700_SPE4A122G0014_9700"
+},
+{
+"date": "2025-08-29",
+"company": "honeywell",
+"kind": "federal",
+"amount": 278474,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511608929!bearing, ball, annular",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX25F8356_9700_SPE4AX22D0004_9700"
 },
 {
 "date": "2025-08-28",
@@ -440,6 +744,22 @@
 "amount": 646224,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 4569240761!rosa knee platform us pl b",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D625F1UDU_9700_SPE2DE21D7007_9700"
+},
+{
+"date": "2025-08-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 17164511,
+"title": "Federal contract from Department of Defense (Department of the Navy): Brake,multiple disk",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038325FNM09_9700_N0038325DNM01_9700"
+},
+{
+"date": "2025-08-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 11825000,
+"title": "Federal contract from Department of Defense (Department of the Navy): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038325FNM0A_9700_N0038325DNM01_9700"
 },
 {
 "date": "2025-08-21",
@@ -482,6 +802,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX25F88U7_9700_SPE7LX25D5008_9700"
 },
 {
+"date": "2025-08-11",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3504622,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010886/4100032712/beans light red kidney can-24/300,beans great northern can-6/10,beans black turtle can-6/10,beans garb",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425C1712_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2025-08-08",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 343214,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511519472!brake assembly(solenoid opera",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A625F295G_9700_SPE4A122G0015_9700"
+},
+{
 "date": "2025-08-07",
 "company": "simba",
 "kind": "sbir",
@@ -512,6 +848,22 @@
 "amount": 203677,
 "title": "STTR Phase I from Department of Defense: SAFE Chrome\u00ae: A Sustainable Replacement for Small Caliber Barrels",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2025-08-04",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 261807,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511547267!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A125F1327_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2025-07-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 496589,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511452285!body,valve",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525F9997_9700_SPE4A122G0014_9700"
 },
 {
 "date": "2025-07-22",
@@ -554,6 +906,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D025F0476_9700_SPE2D020D0017_9700"
 },
 {
+"date": "2025-06-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1200054,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511436955!motor-generator",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525F9740_9700_SPE4A122G0014_9700"
+},
+{
 "date": "2025-06-12",
 "company": "amgeneral",
 "kind": "federal",
@@ -570,6 +930,30 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M125F2113_9700_SPE7LX20D0218_9700"
 },
 {
+"date": "2025-06-02",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 257197987,
+"title": "Federal contract from Department of Defense (Department of the Navy): Sonobuoy, an/ssq-53h",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0001925F2168_9700_N0001922D0018_9700"
+},
+{
+"date": "2025-06-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 253081,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511415985!heat shield,wheel,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525F9370_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2025-05-31",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 310436,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511383185!cam,acceleration",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525F8776_9700_SPE4A122G0014_9700"
+},
+{
 "date": "2025-05-27",
 "company": "crystal-lake-llc-warsaw-6500",
 "kind": "federal",
@@ -579,11 +963,27 @@
 },
 {
 "date": "2025-05-23",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2390819,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010755/4100032363/beans great northern can-6/10,beans black turtle can-6/10,beans garbanzo can-6/10,beans black can-24/3",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425C1356_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2025-05-23",
 "company": "trion-coatings-llc",
 "kind": "federal",
 "amount": 1700000,
 "title": "Federal contract from Department of Defense (Department of the Army): 1 each - minor parts plating line",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W911PT25P0065_9700_-NONE-_-NONE-"
+},
+{
+"date": "2025-05-16",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 250200,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511384156!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A125F1024_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2025-05-13",
@@ -600,6 +1000,22 @@
 "amount": 8374877,
 "title": "Federal contract from Department of Defense (Department of the Army): Jltv sts wd 0008-013 fsr test support",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0008_9700_W56HZV23D0008_9700"
+},
+{
+"date": "2025-05-02",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2467688,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010768/4100032106/asparagus can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425C1099_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2025-05-02",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 547050,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511357414!window installation",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L325P4293_9700_-NONE-_-NONE-"
 },
 {
 "date": "2025-04-24",
@@ -626,12 +1042,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL125F0114_9700_SPRDL124D0064_9700"
 },
 {
+"date": "2025-04-04",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 367081,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511297823!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L325P3760_9700_-NONE-_-NONE-"
+},
+{
+"date": "2025-04-03",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 301160,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010714/4400002267/4100031980/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425F0971_12K2_123J1424D0210_12K2"
+},
+{
 "date": "2025-04-02",
 "company": "trion-coatings-llc",
 "kind": "federal",
 "amount": 1600000,
 "title": "Federal contract from Department of Defense (Department of the Army): Advanced electrode system",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W911PT25P0019_9700_-NONE-_-NONE-"
+},
+{
+"date": "2025-04-02",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 573182,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511291665!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L325P3697_9700_-NONE-_-NONE-"
 },
 {
 "date": "2025-03-27",
@@ -648,6 +1088,22 @@
 "amount": 1600000,
 "title": "Federal contract from Department of Defense (Department of the Army): Hex-trivalent chrome production materials conversion.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W911PT25P0034_9700_-NONE-_-NONE-"
+},
+{
+"date": "2025-03-21",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 1470218,
+"title": "Federal contract from Department of Defense (Department of the Army): Windshield assembly, husk, front",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W519TC25F2213_9700_W9098S22D0001_9700"
+},
+{
+"date": "2025-03-20",
+"company": "a-a-sheet-metal-products-inc-laporte-5122",
+"kind": "federal",
+"amount": 1381811,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511164584!prefab hazmat structure, min",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SP330025P0367_9700_-NONE-_-NONE-"
 },
 {
 "date": "2025-03-20",
@@ -667,6 +1123,14 @@
 },
 {
 "date": "2025-03-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 22557954,
+"title": "Federal contract from Department of Defense (Department of the Navy): 1300 piston assy, hydraul - 2275 stator disc brake - 5077 wheel and brake syt",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038325FV60Y_9700_N0038320GV601_9700"
+},
+{
+"date": "2025-03-14",
 "company": "third-coast-federal-inc",
 "kind": "federal",
 "amount": 1399316,
@@ -680,6 +1144,14 @@
 "amount": 699749,
 "title": "STTR Phase II from Department of Defense: AI Powered Market Intelligence & Tech Scouting Recommendation Engine to Drive DoD Discovery and Engagement of an Innovative Industrial Supply Chain",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2025-03-06",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2396179,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010650/4100031916/beans black can-24/300,beans pinto can-24/300,beans garbanzo can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425C0907_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2025-03-04",
@@ -722,6 +1194,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX25F536N_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2025-02-14",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 777546,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010598/4100031769/beans black can-24/300,beans pinto can-24/300,beans garbanzo can-24/300,beans pinto can-6/10,beans sma",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425C0755_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2025-02-07",
 "company": "crystal-lake-llc-warsaw-6500",
 "kind": "federal",
@@ -754,6 +1234,14 @@
 "source": "https://www.usaspending.gov/award/ASST_NON_2451599_049"
 },
 {
+"date": "2025-01-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 431209,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511135958!counter,rotating",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A125F0454_9700_SPE4A122G0015_9700"
+},
+{
 "date": "2025-01-17",
 "company": "nd-diagenomix-inc",
 "kind": "sbir",
@@ -768,6 +1256,14 @@
 "amount": 926105,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 4566808694!winch,drum,vehicle",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX25FAF49_9700_SPE7LX24D0020_9700"
+},
+{
+"date": "2024-12-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 36994990,
+"title": "Federal contract from Department of Defense (Department of the Navy): Spare delivery order under a 5 year requirements contract",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038325FNM00_9700_N0038325DNM01_9700"
 },
 {
 "date": "2024-12-19",
@@ -802,6 +1298,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L125C0015_9700_-NONE-_-NONE-"
 },
 {
+"date": "2024-11-20",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 769924,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510914126!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L125C0002_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-11-19",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 489995,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511024723!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L325P1044_9700_-NONE-_-NONE-"
+},
+{
 "date": "2024-11-15",
 "company": "amgeneral",
 "kind": "federal",
@@ -818,12 +1330,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0003_9700_W56HZV23D0008_9700"
 },
 {
+"date": "2024-11-14",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1298560,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010409/4100031230/beans great northern can-6/10,beans pinto can-24/300,beans pinto can-6/10,beans small red can-6/10,bea",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1425C0193_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2024-11-12",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 315329,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8511001665!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A525F1592_9700_SPE4A122G0015_9700"
+},
+{
 "date": "2024-11-08",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 476807,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 4566383239!winch,drum,vehicle",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX25FA9E3_9700_SPE7LX24D0020_9700"
+},
+{
+"date": "2024-11-06",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 545160,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510999627!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L325P0763_9700_-NONE-_-NONE-"
 },
 {
 "date": "2024-11-05",
@@ -842,6 +1378,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX25F6081_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2024-10-28",
+"company": "honeywell",
+"kind": "federal",
+"amount": 796458,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510982716!shaft,flexible,seco",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX25F0612_9700_SPE4AX22D0004_9700"
+},
+{
 "date": "2024-10-25",
 "company": "amgeneral",
 "kind": "federal",
@@ -858,6 +1402,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L125C0009_9700_-NONE-_-NONE-"
 },
 {
+"date": "2024-10-24",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 297410,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510976374!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L325P0512_9700_-NONE-_-NONE-"
+},
+{
 "date": "2024-10-16",
 "company": "amgeneral",
 "kind": "federal",
@@ -866,12 +1418,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH25F0009_9700_W912CH24D0004_9700"
 },
 {
+"date": "2024-10-16",
+"company": "honeywell",
+"kind": "federal",
+"amount": 266651,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510958050!shaft assembly,flex",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX25F0277_9700_SPE4AX22D0004_9700"
+},
+{
 "date": "2024-10-11",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 297016,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 4566087416!retainer,spare tire",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX25FA25R_9700_SPE7LX24D0020_9700"
+},
+{
+"date": "2024-10-03",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 281868,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Basic purchase request for fms country saudi arabia and israel to buy, wheel landing gear for the f-15",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA125F0002_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2024-10-01",
@@ -938,12 +1506,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL124F0267_9700_SPRDL124D0064_9700"
 },
 {
+"date": "2024-09-11",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 368707,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510870622!brake,multiple disk",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A524F185D_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2024-09-11",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 283760,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510786662!lever assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A524F122W_9700_SPE4A122G0015_9700"
+},
+{
 "date": "2024-09-03",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 895084,
 "title": "Federal contract from Department of Defense (Department of the Army): Work directive 0008-011 c4isr electrical schematic drawings update",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH24F0130_9700_W56HZV23D0008_9700"
+},
+{
+"date": "2024-08-30",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 1757365,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510852575!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324C0040_9700_-NONE-_-NONE-"
 },
 {
 "date": "2024-08-30",
@@ -984,6 +1576,14 @@
 "amount": 8211416,
 "title": "Federal contract from Department of Defense (Department of the Navy): Mk 706 containers",
 "source": "https://www.usaspending.gov/award/CONT_AWD_N0017424C0010_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-08-20",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 282630,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510806740!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P7365_9700_-NONE-_-NONE-"
 },
 {
 "date": "2024-08-16",
@@ -1034,6 +1634,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL124F0214_9700_SPRDL120D0130_9700"
 },
 {
+"date": "2024-08-07",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3132161,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010216/4100030658/beans great northern can-6/10,beans black turtle can-6/10,beans garbanzo can-6/10,beans black can-24/3",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C2345_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2024-07-31",
 "company": "amgeneral",
 "kind": "federal",
@@ -1048,6 +1656,30 @@
 "amount": 252286,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Differential,drivin nsn: 2520-01-574-4828 qty 117 ea",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL124F0195_9700_SPRDL124D0040_9700"
+},
+{
+"date": "2024-07-30",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 797110,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510787562!window installation",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P7182_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-07-29",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 1724426,
+"title": "Federal contract from Department of Defense (Department of the Navy): Dt-511c hydrophone production",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6660424FE906_9700_N6660419DE900_9700"
+},
+{
+"date": "2024-07-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 500559,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Heat stack assembly (nsn 1630013527008) for the b-2 weapon system.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820324F0019_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2024-07-25",
@@ -1067,11 +1699,27 @@
 },
 {
 "date": "2024-07-23",
+"company": "eaton-leonard-tooling-inc-elkhart-435",
+"kind": "federal",
+"amount": 1819071,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510672192!ipe - tube and pipe equipment",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A824P0041_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-07-23",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 289819,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510772889!shroud,fan,radiator",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P7060_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-07-12",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 444281,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010197/4400001856/4100030423/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424F2110_12K2_123J1423D0123_12K2"
 },
 {
 "date": "2024-07-09",
@@ -1080,6 +1728,14 @@
 "amount": 164289633,
 "title": "Federal contract from Department of Defense (Department of the Army): Priced delivery order off of base contract w56hzv-23-d-0008",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W912CH24F0125_9700_W56HZV23D0008_9700"
+},
+{
+"date": "2024-07-01",
+"company": "honeywell",
+"kind": "federal",
+"amount": 375859,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510728711!puller,mechanical",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A624PT446_9700_-NONE-_-NONE-"
 },
 {
 "date": "2024-06-21",
@@ -1122,12 +1778,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P5729_9700_-NONE-_-NONE-"
 },
 {
+"date": "2024-06-07",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 798817,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510680636!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P5921_9700_-NONE-_-NONE-"
+},
+{
 "date": "2024-06-05",
 "company": "traceam",
 "kind": "federal",
 "amount": 250000,
 "title": "Federal contract from Department of Defense (Department of the Air Force): This requirement is to purchase trace am software to organize, analyze, and deploy critical technical data packages for hill air force base, utah additive manuf",
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA822724P0038_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-06-04",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2003235,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010145/4400002104/4100030231/asparagus can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424F1910_12K2_123J1424D0064_12K2"
 },
 {
 "date": "2024-05-30",
@@ -1146,12 +1818,44 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M124F2745_9700_SPE7LX20D0218_9700"
 },
 {
+"date": "2024-05-21",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1821370,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010053/4100030150/beans black turtle can-6/10,beans garbanzo can-6/10,beans black can-24/300,beans pinto can-24/300,bean",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C1829_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2024-05-20",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1558311,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010049/4100030126/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C1804_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2024-05-13",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 356972,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000010112/4400001856/4100029985/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424F1664_12K2_123J1423D0123_12K2"
+},
+{
 "date": "2024-05-08",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 1760069,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel assembly,pneu nsn: 2530-01-700-4136 mfr cage: 19207 mfr part number: 12637857 qty 382",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL124F0123_9700_SPRDL123D0028_9700"
+},
+{
+"date": "2024-05-06",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 3467939,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel assembly,airc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA124F0048_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2024-05-06",
@@ -1168,6 +1872,22 @@
 "amount": 1793157,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 4564464142!winch,drum,vehicle",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24FAECV_9700_SPE7LX24D0020_9700"
+},
+{
+"date": "2024-04-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 474315,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510583776!heat stack assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A524F9117_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2024-04-24",
+"company": "honeywell",
+"kind": "federal",
+"amount": 372738,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510590798!bearing,ball,annular",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX24F4715_9700_SPE4AX22D0004_9700"
 },
 {
 "date": "2024-04-15",
@@ -1192,6 +1912,38 @@
 "amount": 602388,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510547618!filter element,flui",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7MX24F013Z_9700_SPE7MX24D5010_9700"
+},
+{
+"date": "2024-04-05",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1022925,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009994/4400002021/4100029689/beans black can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424F1351_12K2_123J1424D0020_12K2"
+},
+{
+"date": "2024-03-29",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 4740000,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510517071!window installation",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L124C0020_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-03-26",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 469302,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510526273!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P4175_9700_-NONE-_-NONE-"
+},
+{
+"date": "2024-03-26",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 281581,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510522949!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L324P4138_9700_-NONE-_-NONE-"
 },
 {
 "date": "2024-03-22",
@@ -1226,12 +1978,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M324P1268_9700_-NONE-_-NONE-"
 },
 {
+"date": "2024-03-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 714850,
+"title": "Federal contract from Department of Defense (Department of the Navy): Validation of cvi densification processes for carbon-carbon composite prototypes used in hypersonic",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0001424C1503_9700_-NONE-_-NONE-"
+},
+{
 "date": "2024-03-12",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 7347336,
 "title": "Federal contract from Department of Defense (Department of the Army): Systems technical support (sts) task order for the high mobility multipurpose wheeled vehicle (hmmwv) automotive and powertrain enhancements.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV24F0010_9700_W56HZV19D0001_9700"
+},
+{
+"date": "2024-03-12",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 367048,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510502489!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F832Q_9700_SPE7LX23D0084_9700"
 },
 {
 "date": "2024-03-07",
@@ -1250,12 +2018,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F782S_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2024-02-29",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 4548896,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009884/4100029558/beans pinto can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C1218_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2024-02-27",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 431252,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510468175!carrier,gear assemb",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F693M_9700_SPE7LX20D0222_9700"
+},
+{
+"date": "2024-02-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 439376,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510452646!valve assembly,serv",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A524F6442_9700_SPE4A122G0014_9700"
 },
 {
 "date": "2024-02-22",
@@ -1272,6 +2056,14 @@
 "amount": 515475,
 "title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009831/4100029422/eggs 15 dozen",
 "source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C1082_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2024-02-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 527810,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510440488!bolt,machine",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX24F2944_9700_SPE4AX22D0006_9700"
 },
 {
 "date": "2024-02-08",
@@ -1298,6 +2090,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F393U_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2024-01-16",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 707417,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510266674!aircraft wheel and",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A624F2671_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2024-01-16",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 621676,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009804/4400001856/4100029072/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424F0719_12K2_123J1423D0123_12K2"
+},
+{
 "date": "2023-12-29",
 "company": "amgeneral",
 "kind": "federal",
@@ -1306,12 +2114,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F238V_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2023-12-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1368216,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510340700!heat stack assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A124F0432_9700_SPE4A122G0015_9700"
+},
+{
 "date": "2023-12-18",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 777351,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510342127!torque converter,vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX24F175Y_9700_SPE7LX20D0222_9700"
+},
+{
+"date": "2023-12-12",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 250951,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009764/4400001856/4100028846/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424F0488_12K2_123J1423D0123_12K2"
 },
 {
 "date": "2023-12-11",
@@ -1328,6 +2152,30 @@
 "amount": 109906,
 "title": "STTR Phase I from Department of Defense: External Ankle Brace for Orthopedic Remote Patient Monitoring",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2023-11-30",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 324223,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510248058!piston assy,hydraul",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A124F0162_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2023-11-17",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1298886,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009677/4100028697/beans vegetarian can-24/300,beans vegetarian can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C0281_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2023-11-15",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 4012401,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009675/4100028639/beans light red kidney can-24/300,beans great northern can-6/10,beans black turtle can-6/10,beans garb",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1424C0223_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2023-11-15",
@@ -1397,9 +2245,17 @@
 "date": "2023-09-29",
 "company": "simba",
 "kind": "federal",
-"amount": 14999354,
+"amount": 15600000,
 "title": "Federal contract from Department of Defense (Department of the Air Force): Earth 616 program",
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA239423CB029_9700_-NONE-_-NONE-"
+},
+{
+"date": "2023-09-28",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1750206,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Heat stack assembly (nsn 1630013527008) for the b-2 weapon system",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820323F0036_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2023-09-25",
@@ -1416,6 +2272,14 @@
 "amount": 2022828,
 "title": "SBIR Phase II from Department of Health and Human Services: Fluoroscopic drill attachment for orthopedic trauma surgery",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2023-09-22",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 25695981,
+"title": "Federal contract from Department of Defense (Department of the Navy): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038323FV62S_9700_N0038320GV601_9700"
 },
 {
 "date": "2023-09-15",
@@ -1450,6 +2314,14 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2023-08-31",
+"company": "vail-rubber-works-inc-st-joseph-521",
+"kind": "federal",
+"amount": 683354,
+"title": "Federal grant from Department of Agriculture (Rural Business Cooperative Service): Reap renewable energy system (res) grant unrestricted amount",
+"source": "https://www.usaspending.gov/award/ASST_NON_CLSS00000079499_012"
+},
+{
 "date": "2023-08-30",
 "company": "amgeneral",
 "kind": "federal",
@@ -1464,6 +2336,14 @@
 "amount": 270411,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510097912!motor, windshield wiper, elec",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F14XF_9700_SPE7LX21D0115_9700"
+},
+{
+"date": "2023-08-11",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 856812,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009479/4100028268/beans black turtle can-6/10,beans pinto can-24/300,beans garbanzo can-24/300,beans pinto can-6/10,bean",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C2136_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2023-08-08",
@@ -1490,6 +2370,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A623F325P_9700_SPE4A622D0111_9700"
 },
 {
+"date": "2023-07-26",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 643771,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009481/4100028087/beans vegetarian can-24/300,beans vegetarian can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C1936_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2023-07-25",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 689476,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510033850!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L123F9547_9700_SPE7LX23D0084_9700"
+},
+{
 "date": "2023-07-24",
 "company": "honeyville-metal-inc-topeka-4200",
 "kind": "federal",
@@ -1498,12 +2394,28 @@
 "source": "https://www.usaspending.gov/award/ASST_NON_CLSS00000077916_012"
 },
 {
+"date": "2023-07-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 270619,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510019573!lever assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A123F0835_9700_SPE4A122G0015_9700"
+},
+{
 "date": "2023-07-20",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 271298,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510025094!housing,flywheel",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L323F7194_9700_SPE7L219D0003_9700"
+},
+{
+"date": "2023-07-18",
+"company": "honeywell",
+"kind": "federal",
+"amount": 288185,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510018889!bearing,ball,annular",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4AX23F5789_9700_SPE4AX22D0004_9700"
 },
 {
 "date": "2023-07-16",
@@ -1520,6 +2432,14 @@
 "amount": 827179,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8510009053!carrier,planetary g",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F99A9_9700_SPE7LX20D0161_9700"
+},
+{
+"date": "2023-07-12",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 963792,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509995673!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L123F8968_9700_SPE7LX23D0084_9700"
 },
 {
 "date": "2023-07-11",
@@ -1586,6 +2506,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F66U6_9700_SPE7LX20D0218_9700"
 },
 {
+"date": "2023-05-31",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1857797,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009327/4100027715/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C1520_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2023-05-26",
+"company": "new-energy-corp-south-bend-3201",
+"kind": "federal",
+"amount": 1222469,
+"title": "Federal grant from Department of Agriculture (Rural Business Cooperative Service): Covid relief for biofuel producers grants",
+"source": "https://www.usaspending.gov/award/ASST_NON_CLSS00000076634_012"
+},
+{
 "date": "2023-05-24",
 "company": "amgeneral",
 "kind": "federal",
@@ -1602,6 +2538,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F56N7_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2023-05-16",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1401294,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009260/4100027608/beans light red kidney can-24/300,beans black can-24/300,beans pinto can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C1411_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2023-05-15",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1425134,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009334/4400001743/4100027510/beans dark red kidney can-24/300,beans black can-24/300,beans pinto can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423F1313_12K2_123J1423D0036_12K2"
+},
+{
 "date": "2023-05-12",
 "company": "amgeneral",
 "kind": "federal",
@@ -1611,11 +2563,35 @@
 },
 {
 "date": "2023-05-09",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 544092,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009283/4400001491/4100027478/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423F1282_12K2_123J1422D0038_12K2"
+},
+{
+"date": "2023-05-09",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 464379,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509881536!carrier,planetary g",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F43B6_9700_SPE7LX20D0161_9700"
+},
+{
+"date": "2023-05-08",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 1457972,
+"title": "Federal contract from Department of Defense (Department of the Navy): Dt-592d production",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6660423FE905_9700_N6660419DE900_9700"
+},
+{
+"date": "2023-05-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 296394,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009136/4100027448/beans vegetarian can-24/300,beans vegetarian can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C1252_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2023-05-05",
@@ -1651,6 +2627,14 @@
 },
 {
 "date": "2023-04-28",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 355641,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509854003!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A523F7904_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2023-04-28",
 "company": "transhield-inc-elkhart-2932",
 "kind": "federal",
 "amount": 331897,
@@ -1675,6 +2659,14 @@
 },
 {
 "date": "2023-04-10",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 624723,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA123F0026_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2023-04-10",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 271298,
@@ -1688,6 +2680,14 @@
 "amount": 264533,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509816942!carrier,planetary g",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F16N7_9700_SPE7LX20D0161_9700"
+},
+{
+"date": "2023-03-30",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1407195,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009198/4100027252/asparagus can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C1055_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2023-03-30",
@@ -1746,6 +2746,30 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV23F0189_9700_W56HZV23D0008_9700"
 },
 {
+"date": "2023-02-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 415625,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509489173!lever assembly,gove",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A523F1367_9700_SPE4A122G0014_9700"
+},
+{
+"date": "2023-02-14",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 392751,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009115/4400001604/4100027033/carrots can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423F0801_12K2_123J1423D0068_12K2"
+},
+{
+"date": "2023-02-10",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1576738,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009055/4100026983/beans vegetarian can-24/300,beans vegetarian can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C0721_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2023-02-09",
 "company": "bci",
 "kind": "sbir",
@@ -1778,6 +2802,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA864923P0471_9700_-NONE-_-NONE-"
 },
 {
+"date": "2023-02-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3694794,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009044/4100026945/beans light red kidney can-24/300,beans black can-24/300,beans pinto can-24/300,beans garbanzo can-24/",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C0675_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2023-02-07",
 "company": "traceam",
 "kind": "sbir",
@@ -1786,12 +2818,44 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2023-01-25",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 421787,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509487194!wheel and brake syt",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A523F1330_9700_SPE4A122G0015_9700"
+},
+{
+"date": "2023-01-23",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 347388,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509633665!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L323P2465_9700_-NONE-_-NONE-"
+},
+{
 "date": "2023-01-12",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 2484360,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Delivery order to add 135 units. nsn 2815-01-461-7078",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL123F0053_9700_SPRDL120D0126_9700"
+},
+{
+"date": "2023-01-12",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 661419,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000009017/4400001633/4100026755/beans dark red kidney can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423F0472_12K2_123J1423D0090_12K2"
+},
+{
+"date": "2023-01-06",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 321747,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509619925!wheel and brake syt",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A523F3811_9700_SPE4A122G0015_9700"
 },
 {
 "date": "2022-12-22",
@@ -1834,6 +2898,38 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX23F087T_9700_SPE7LX20D0222_9700"
 },
 {
+"date": "2022-11-30",
+"company": "honeywell",
+"kind": "federal",
+"amount": 2273844,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Noun:test set,system ana nsn:4920-01-120-7488 pn:60b63-5-a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRRA123F0029_9700_SPRRA122D0027_9700"
+},
+{
+"date": "2022-11-23",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1604745,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008872/4100026587/beans light red kidney can-24/300,beans garbanzo can-6/10,beans black can-24/300,beans pinto can-6/10,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C0299_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2022-11-21",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 422643,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008893/4100026531/beans vegetarian can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423C0241_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2022-11-17",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1366291,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008839/4400001491/4100026456/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1423F0163_12K2_123J1422D0038_12K2"
+},
+{
 "date": "2022-11-07",
 "company": "seeksmart-llc",
 "kind": "sbir",
@@ -1856,6 +2952,14 @@
 "amount": 74509,
 "title": "SBIR Phase I from Department of Defense: Light-weight , Ultra-strong Polymer Films for Aerospace Applications",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2022-10-18",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 3319366,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509442459!window installation",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L323C0004_9700_-NONE-_-NONE-"
 },
 {
 "date": "2022-10-17",
@@ -1890,6 +2994,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV22F0302_9700_W56HZV19D0001_9700"
 },
 {
+"date": "2022-09-13",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 1110732,
+"title": "Federal contract from Department of Defense (Department of the Navy): Hydrophone, sonar",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6660422FE904_9700_N6660419DE900_9700"
+},
+{
 "date": "2022-09-12",
 "company": "zimmer-holdings-inc-warsaw-1800",
 "kind": "federal",
@@ -1901,7 +3013,7 @@
 "date": "2022-09-09",
 "company": "amgeneral",
 "kind": "federal",
-"amount": 416010021,
+"amount": 415869454,
 "title": "Federal contract from Department of Defense (Department of the Army): Hmmwv secm production contract.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV22F0412_9700_W56HZV22D0002_9700"
 },
@@ -1912,6 +3024,30 @@
 "amount": 717704,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 4558397339!rosa knee platform us pl b",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D622F4C6N_9700_SPE2DE21D7007_9700"
+},
+{
+"date": "2022-08-24",
+"company": "honeywell",
+"kind": "federal",
+"amount": 1515895,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Aviation part.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRRA122F0175_9700_SPRRA122D0027_9700"
+},
+{
+"date": "2022-08-19",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 790116,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008648/4100026142/beans vegetarian can-24/300,beans vegetarian can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C2139_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2022-08-16",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3091217,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008675/4100026111/beans light red kidney can-24/300,beans great northern can-6/10,beans black turtle can-6/10,beans garb",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C2107_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2022-08-16",
@@ -2018,6 +3154,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D022F0280_9700_SPE2D020D0017_9700"
 },
 {
+"date": "2022-06-15",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 407614,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509159683!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L122P6736_9700_-NONE-_-NONE-"
+},
+{
 "date": "2022-06-03",
 "company": "amgeneral",
 "kind": "federal",
@@ -2032,6 +3176,14 @@
 "amount": 359077,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Delivery order to add 405 units. nsn 2530-01-413-3653",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL122F0143_9700_SPRDL119D0011_9700"
+},
+{
+"date": "2022-06-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 4317296,
+"title": "Federal contract from Department of Defense (Department of the Navy): Aircraft wheel and",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038322FYA00_9700_N0038321DYA01_9700"
 },
 {
 "date": "2022-05-31",
@@ -2058,12 +3210,68 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL122F0116_9700_SPRDL120D0055_9700"
 },
 {
+"date": "2022-05-18",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1204902,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008498/4100025584/carrots can-24/300,potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C1552_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2022-05-16",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1455457,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008510/4100025526/beans black turtle can-6/10,beans black can-24/300,beans pinto can-24/300,beans pinto can-6/10,beans s",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C1494_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2022-05-16",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 486677,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509013051!wheel and brake syt",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A522F8274_9700_SPE4A117G0017_9700"
+},
+{
+"date": "2022-05-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 270775,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509102878!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A522F9813_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2022-05-12",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 280822,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509094788!hood,engine compart",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7LX22F66V4_9700_SPE7LX21D0134_9700"
+},
+{
+"date": "2022-05-06",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 387688,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509039625!armor,transparent,v",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L322P4657_9700_-NONE-_-NONE-"
+},
+{
+"date": "2022-05-06",
+"company": "atwood-mobile-products-elkhart-54347",
+"kind": "federal",
+"amount": 385305,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8509066844!window installation",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L122P5703_9700_-NONE-_-NONE-"
+},
+{
+"date": "2022-05-05",
+"company": "new-energy-corp-south-bend-3201",
+"kind": "federal",
+"amount": 9849136,
+"title": "Federal grant from Department of Agriculture (Rural Business Cooperative Service): Covid relief for biofuel producers grants",
+"source": "https://www.usaspending.gov/award/ASST_NON_CLSS00000072471_012"
 },
 {
 "date": "2022-05-03",
@@ -2096,6 +3304,22 @@
 "amount": 426619,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Delivery order to add 470 units. nsn 2815-01-411-2137",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL122F0088_9700_SPRDL120D0097_9700"
+},
+{
+"date": "2022-04-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2854736,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008430/4100025259/asparagus can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C1221_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2022-04-06",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1253810,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Plate,backing,brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA122F0028_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2022-03-29",
@@ -2186,12 +3410,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA864922P0730_9700_-NONE-_-NONE-"
 },
 {
+"date": "2022-03-09",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 345620,
+"title": "Federal contract from Department of Defense (Department of the Navy): Receiver,radio",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038322CF008_9700_-NONE-_-NONE-"
+},
+{
 "date": "2022-02-24",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 7992544,
 "title": "Federal contract from Department of Defense (Department of the Army): Hvac and power inverter kits",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W911RQ22F0037_9700_W911RQ21D0009_9700"
+},
+{
+"date": "2022-02-22",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3234651,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008322/4100025131/beans light red kidney can-24/300,beans black can-24/300,beans pinto can-24/300,beans garbanzo can-24/",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C1082_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2022-02-16",
@@ -2202,6 +3442,30 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2022-02-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 401869,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508830735!cam assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A522F5012_9700_SPE4A117G0016_9700"
+},
+{
+"date": "2022-02-11",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 546296,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008342/4400001297/4100024946/carrots can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422F0897_12K2_123J1421D0022_12K2"
+},
+{
+"date": "2022-02-09",
+"company": "honeywell",
+"kind": "federal",
+"amount": 256803,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Control test sets",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA853322F0030_9700_FA853322D0003_9700"
+},
+{
 "date": "2022-01-27",
 "company": "transhield-inc-elkhart-2932",
 "kind": "federal",
@@ -2210,12 +3474,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L422P1252_9700_-NONE-_-NONE-"
 },
 {
+"date": "2022-01-11",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 463372,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Commodities for usg food donations: 2000008237/4100024746/beans great northern can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C0696_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2022-01-06",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 300692,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508783095!insulation,thermal,",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L722P1018_9700_-NONE-_-NONE-"
+},
+{
+"date": "2022-01-04",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 918610,
+"title": "Federal contract from Department of Defense (Department of the Navy): Hydrophone sonar",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6660422FE903_9700_N6660419DE900_9700"
+},
+{
+"date": "2022-01-04",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 825779,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508696497!body subassembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A522F2779_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2021-12-16",
@@ -2240,6 +3528,22 @@
 "amount": 621000,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508704185!box shipping 23 3/4x13x8 3/4",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SP330022P0100_9700_-NONE-_-NONE-"
+},
+{
+"date": "2021-11-19",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2600801,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000008143/4100024412/beans light red kidney can-24/300,beans black turtle can-6/10,beans black can-24/300,beans pinto can-24/300,beans garbanzo can-24/300,bean",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1422C0299_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2021-11-16",
+"company": "honeywell",
+"kind": "federal",
+"amount": 685964,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Control test sets",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA853322F0006_9700_FA853322D0003_9700"
 },
 {
 "date": "2021-11-08",
@@ -2312,6 +3616,14 @@
 "amount": 4262149,
 "title": "Federal contract from Department of Defense (Department of the Air Force): Small business innovation research (sbir) phase iii for trek10 cloud ops support.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA877122C0001_9700_-NONE-_-NONE-"
+},
+{
+"date": "2021-10-01",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2120231,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 4100022997/2000007698 100331 potatoes wht slic can 24/300, 100308 carrots can 24/300, and 100309 carrots can 6/10.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1421C1333_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2021-09-24",
@@ -2402,6 +3714,30 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2021-08-20",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 268821,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA121FKU01_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2021-08-17",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 564524,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel segment,inbrd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA121FKU00_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2021-08-11",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1075858,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator tube,torque,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA121F0061_9700_SPE4A117G0017_9700"
+},
+{
 "date": "2021-08-06",
 "company": "trekfed",
 "kind": "sbir",
@@ -2434,6 +3770,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA864921P1624_9700_-NONE-_-NONE-"
 },
 {
+"date": "2021-07-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 492854,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508391134!piston,hydraulic br",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A721F8220_9700_SPE4A117G0017_9700"
+},
+{
 "date": "2021-07-26",
 "company": "mti",
 "kind": "sbir",
@@ -2464,6 +3808,14 @@
 "amount": 459066,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508298863!other medical",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D021F0279_9700_SPE2D020D0017_9700"
+},
+{
+"date": "2021-06-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 491472,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508211286!piston,hydraulic br",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A721F5492_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2021-06-01",
@@ -2514,12 +3866,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_75H71021P01212_7527_-NONE-_-NONE-"
 },
 {
+"date": "2021-04-16",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 440515,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8508141791!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A521F8951_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2021-04-14",
 "company": "trekfed",
 "kind": "sbir",
 "amount": 49980,
 "title": "SBIR Phase I from Department of Defense: ML Ops",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2021-04-05",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1061712,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000007654/4100022880/asparagus can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1421C1206_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2021-04-01",
@@ -2586,6 +3954,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W9098S21F0041_9700_W9098S16D0011_9700"
 },
 {
+"date": "2021-02-12",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 286875,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000007562/4100022534/beans black can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1421C0847_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2021-02-09",
 "company": "third-coast-federal-inc",
 "kind": "sbir",
@@ -2642,20 +4018,20 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2020-12-16",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3129848,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000007391/4100022076/beans light red kidney can-24/300,beans black turtle can-6/10,beans black can-24/300,beans pinto can-24/300,beans vegetarian can-24/300,be",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1421C0340_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2020-12-07",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 4172414,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Delivery order for 227 ea., engine, diesel w/container, nsn: 2815-01-439-8164.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL121F0016_9700_SPRDL120D0118_9700"
-},
-{
-"date": "2020-12-03",
-"company": "indiana-integrated-circuits-llc",
-"kind": "sbir",
-"amount": 149865,
-"title": "STTR Phase I from Department of Defense: Cryogenic Adiabatic CMOS for Ultra-Low Power Circuits",
-"source": "https://www.sbir.gov/awards"
 },
 {
 "date": "2020-12-03",
@@ -2666,12 +4042,28 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2020-12-03",
+"company": "indiana-integrated-circuits-llc",
+"kind": "sbir",
+"amount": 149865,
+"title": "STTR Phase I from Department of Defense: Cryogenic Adiabatic CMOS for Ultra-Low Power Circuits",
+"source": "https://www.sbir.gov/awards"
+},
+{
 "date": "2020-11-25",
 "company": "trekfed",
 "kind": "sbir",
 "amount": 149966,
 "title": "STTR Phase I from Department of Defense: Unmanned/Autonomous Systems Data Ingestion Platform (UASDIP)",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2020-11-25",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 342546,
+"title": "Federal contract from Department of Defense (Department of the Navy): Manufacture of piston assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038321FYA00_9700_N0038321DYA01_9700"
 },
 {
 "date": "2020-11-24",
@@ -2714,6 +4106,30 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV21F0029_9700_W56HZV19D0001_9700"
 },
 {
+"date": "2020-09-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 5507100,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake housing carrier",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0078_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2020-09-28",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 6237000,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0077_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2020-09-28",
+"company": "honeywell",
+"kind": "federal",
+"amount": 260344,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Noun:stand, maintenance, a nsn:4920-01-5245353 p/n:ltct31752-1 qty:16",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRRA120F0291_9700_SPRRA120D0030_9700"
+},
+{
 "date": "2020-09-25",
 "company": "trekfed",
 "kind": "sbir",
@@ -2728,6 +4144,14 @@
 "amount": 500000,
 "title": "Federal contract from Department of Defense (Department of the Air Force): Cloud enablement curriculium",
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA864920P0997_9700_-NONE-_-NONE-"
+},
+{
+"date": "2020-09-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 277318,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8507677098!stator assembly,aux",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F406C_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2020-09-24",
@@ -2746,12 +4170,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL120F0368_9700_SPRDL120D0130_9700"
 },
 {
+"date": "2020-09-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 3709200,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Housing,piston,whee",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0070_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2020-09-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1481560,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Spares buy of nsn 1630-01-352-7008 in support of b-2 weapon system.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820320F0062_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2020-09-08",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 2312351,
 "title": "Federal contract from Department of Defense (Department of the Army): Phase ii drive by wire wd 0021",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV20F0440_9700_W56HZV19D0001_9700"
+},
+{
+"date": "2020-09-01",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 450124,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel assembly,airc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0063_9700_SPRHA117D0001_9700"
 },
 {
 "date": "2020-08-31",
@@ -2802,6 +4250,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA864920C0306_9700_-NONE-_-NONE-"
 },
 {
+"date": "2020-07-20",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 20411500,
+"title": "Federal contract from Department of Defense (Department of the Navy): Er-difar fnc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0001420C2015_9700_-NONE-_-NONE-"
+},
+{
 "date": "2020-07-15",
 "company": "amgeneral",
 "kind": "federal",
@@ -2826,6 +4282,14 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2020-07-09",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 342436,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel segment outbd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA120FKU04_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2020-07-01",
 "company": "itamco",
 "kind": "federal",
@@ -2848,6 +4312,14 @@
 "amount": 1497912,
 "title": "Federal contract from Department of Defense (Department of the Air Force): Covid-19 dib: national defense-related mission need to decrease time-to-production for s-shops multi-flight-platform data and information flow.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA864920C0061_9700_-NONE-_-NONE-"
+},
+{
+"date": "2020-06-16",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 4683779,
+"title": "Federal contract from Department of Defense (Department of the Navy): Research&development",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6833520C0221_9700_-NONE-_-NONE-"
 },
 {
 "date": "2020-06-08",
@@ -2883,6 +4355,14 @@
 },
 {
 "date": "2020-05-20",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3801648,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006962/4100020431/beans garbanzo can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420C2082_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2020-05-20",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 740880,
@@ -2896,6 +4376,14 @@
 "amount": 199951,
 "title": "SBIR Phase I from Department of Defense: 8 - Master Command and Control for Multiple Activity Visibility",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2020-05-18",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 693020,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006959/4100020380/beans light red kidney can-24/300,beans black can-24/300,beans vegetarian can-24/300,beans small red can-6/10,beans red kidney can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420C2031_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2020-05-15",
@@ -2978,6 +4466,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W52P1J20F0246_9700_W52P1J17D0080_9700"
 },
 {
+"date": "2020-03-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 533662,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8507269732!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F102G_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2020-03-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 288873,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8507268729!stator assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F100U_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2020-03-23",
 "company": "amgeneral",
 "kind": "federal",
@@ -3034,6 +4538,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL120F0148_9700_SPRDL118D0021_9700"
 },
 {
+"date": "2020-03-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 276071,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel segment,inbrd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA120FKU02_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2020-03-01",
 "company": "scientific-methods-inc",
 "kind": "sbir",
@@ -3042,12 +4554,36 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2020-02-28",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 334741,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel segment outbd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA120FKU03_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2020-02-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 945000,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake,segmented rot",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0023_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2020-02-18",
 "company": "amgeneral",
 "kind": "federal",
-"amount": 1418755,
+"amount": 1418584,
 "title": "Federal contract from Department of Defense (Department of the Army): Engineering services.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV20F0138_9700_W56HZV19D0001_9700"
+},
+{
+"date": "2020-02-14",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2907342,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006694/4100019515/beans light red kidney can-24/300,beans black can-24/300,beans pinto can-24/300,beans vegetarian can-24/300,beans vegetarian can-6/10,bean",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420C1157_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2020-02-13",
@@ -3058,12 +4594,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L420P1310_9700_-NONE-_-NONE-"
 },
 {
+"date": "2020-02-12",
+"company": "honeywell",
+"kind": "federal",
+"amount": 1193555,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): F-15sa jet fuel starter adapter kits production",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRWA120C0005_9700_-NONE-_-NONE-"
+},
+{
+"date": "2020-02-10",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 12195400,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Housing,piston,wheel",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0022_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2020-02-07",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 3799182,
 "title": "Federal contract from Department of Defense (Department of the Army): 28 hmmwvs and contractor spares for bosnia, fms bk-b-ubk",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV20F0152_9700_W56HZV17D0071_9700"
+},
+{
+"date": "2020-02-05",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1226940,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator tube,torque,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0003_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2020-02-04",
@@ -3082,6 +4642,22 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2020-01-31",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 442526,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel segment,inbrd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA120FKU01_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2020-01-30",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1377536,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8507119546!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A120F0435_9700_SPE4A117G0017_9700"
+},
+{
 "date": "2020-01-29",
 "company": "amgeneral",
 "kind": "federal",
@@ -3096,6 +4672,14 @@
 "amount": 20047746,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 3169 units",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL120F0076_9700_SPRDL120D0055_9700"
+},
+{
+"date": "2020-01-17",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 547648,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006686/4100019279/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420F0905_12K2_123J1419D0037_12K2"
 },
 {
 "date": "2020-01-17",
@@ -3130,12 +4714,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_FA862121C0058_9700_-NONE-_-NONE-"
 },
 {
+"date": "2019-12-23",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1618042,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Backing plate",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA120F0017_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2019-12-21",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 462568,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8507059979!crankshaft,engine",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L120P1250_9700_-NONE-_-NONE-"
+},
+{
+"date": "2019-12-20",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 410846,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 12-3j14-20-b-0159/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420F0740_12K2_123J1419D0037_12K2"
 },
 {
 "date": "2019-12-18",
@@ -3178,6 +4778,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M120F5356_9700_SPE7LX17D0048_9700"
 },
 {
+"date": "2019-11-22",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3530812,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 12-3j14-20-b-0007-0002/vegetable, canned",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420C0338_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2019-11-20",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 311783,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 12-3j14-20-b-0120/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1420F0232_12K2_123J1419D0037_12K2"
+},
+{
 "date": "2019-11-19",
 "company": "amgeneral",
 "kind": "federal",
@@ -3186,12 +4802,44 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M120F4827_9700_SPE7LX17D0048_9700"
 },
 {
+"date": "2019-11-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 2081284,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506982131!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F4645_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-11-08",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 354151,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506963809!torque tube assembl",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F3788_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-10-30",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 602672,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506890629!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F0561_9700_SPE4A117G0017_9700"
+},
+{
 "date": "2019-10-22",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 317735,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506927246!parts kit,ball join",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L120F2041_9700_SPE7LX19D5012_9700"
+},
+{
+"date": "2019-10-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 944652,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506920136!wheel segment,aircr",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F2243_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-10-18",
@@ -3216,6 +4864,22 @@
 "amount": 543574,
 "title": "Federal contract from Department of Defense (Department of the Army): M1152a1 (4 ea) and 2 years of contractor spares for lebanon, reference fms case qe-b-urv",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV20F0006_9700_W56HZV17D0071_9700"
+},
+{
+"date": "2019-10-03",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 591447,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506887060!wheel half,aircraft",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F0412_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-10-01",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 642933,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506878055!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A520F0017_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-09-30",
@@ -3250,6 +4914,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M119F70M3_9700_SPE7LX17D0048_9700"
 },
 {
+"date": "2019-09-20",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 324435,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506832156!body assembly,high",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A119F1225_9700_SPE4A117G0016_9700"
+},
+{
 "date": "2019-09-19",
 "company": "amgeneral",
 "kind": "federal",
@@ -3259,11 +4931,35 @@
 },
 {
 "date": "2019-09-19",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1017784,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506848952!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F14C1_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-09-19",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 417481,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506844214!door,vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M119F66P6_9700_SPE7LX17D0048_9700"
+},
+{
+"date": "2019-09-19",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 280233,
+"title": "Federal contract from Department of Defense (Department of the Navy): Dt-511c and dt-592d transducer parts.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6660419FE902_9700_N6660419DE900_9700"
+},
+{
+"date": "2019-09-17",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 606770,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506840100!torque tube assembl",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F13D3_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-09-16",
@@ -3306,12 +5002,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE2D019F0067_9700_SPM2D012D0017_9700"
 },
 {
+"date": "2019-09-06",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1903964,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Piston assembly,hyd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0T_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2019-09-05",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 2108788,
 "title": "Federal contract from Department of Defense (Department of the Army): Task order for tdp on ambulance hvac",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0521_9700_W56HZV19D0001_9700"
+},
+{
+"date": "2019-09-05",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 702289,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Spares buy of nsn 1630-01-352-7008 in support of b-2 weapon system.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820319F0121_9700_SPRHA117D0001_9700"
 },
 {
 "date": "2019-09-04",
@@ -3354,6 +5066,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0412_9700_W56HZV19D0001_9700"
 },
 {
+"date": "2019-08-26",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 536535,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006308/4100018362/beans black turtle can-6/10,beans garbanzo can-6/10,beans pinto can-6/10,beans small red can-6/10,beans pink can-6/10,beans red kidney can",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C2719_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2019-08-23",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 4653398,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0N_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2019-08-22",
 "company": "amgeneral",
 "kind": "federal",
@@ -3362,12 +5090,68 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL119F0415_9700_SPRDL117D0056_9700"
 },
 {
-"date": "2019-08-02",
-"company": "simba",
-"kind": "sbir",
-"amount": 49140,
-"title": "SBIR Phase I from Department of Defense: BASECAMP: A Blockchain Approach for Supply Chain Additive Manufacturing Parts",
-"source": "https://www.sbir.gov/awards"
+"date": "2019-08-19",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 760272,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006271/4100018217/beans light red kidney can-24/300,beans black can-24/300,beans pinto can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C2573_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2019-08-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 932564,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0S_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-08-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 881794,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0Q_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-08-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 15273040,
+"title": "Federal contract from Department of Defense (Department of the Navy): Nom: rotor, disc brake niin: 01-537-3063 pn: 2616293-620",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038319FKU0K_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-08-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 10554149,
+"title": "Federal contract from Department of Defense (Department of the Navy): Nom: stator, disc brake niin: 01-537-3062 pn: 2616291-643",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038319FKU0L_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-08-13",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2552438,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006269/4100018149/beans dark red kidney can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C2504_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2019-08-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 492246,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506741569!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F01Q0_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-08-09",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 398252,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506734007!stator assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F00P1_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-08-02",
@@ -3379,11 +5163,27 @@
 },
 {
 "date": "2019-08-02",
+"company": "simba",
+"kind": "sbir",
+"amount": 49140,
+"title": "SBIR Phase I from Department of Defense: BASECAMP: A Blockchain Approach for Supply Chain Additive Manufacturing Parts",
+"source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2019-08-02",
 "company": "transhield-inc-elkhart-2932",
 "kind": "federal",
 "amount": 379766,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506713322!cover,fitted,vehicu",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L419P2016_9700_-NONE-_-NONE-"
+},
+{
+"date": "2019-08-01",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 313800,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506706194!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F965P_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2019-07-31",
@@ -3394,12 +5194,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_M6785419C5138_9700_-NONE-_-NONE-"
 },
 {
+"date": "2019-07-30",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 3205793,
+"title": "Federal contract from Department of Defense (Department of the Navy): Dt-511c and dt-592d first article units and hydrophone product drawings",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N6660419F2599_9700_N6660419DE900_9700"
+},
+{
+"date": "2019-07-25",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 415558,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0M_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2019-07-24",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 3953551,
 "title": "Federal contract from Department of Defense (Department of the Army): Task order for development of li-ion battery and testing for hmmwv",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0161_9700_W56HZV19D0001_9700"
+},
+{
+"date": "2019-07-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 485705,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Piston assembly,hyd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0J_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-07-12",
@@ -3434,12 +5258,44 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL119F0344_9700_SPRDL119D0011_9700"
 },
 {
+"date": "2019-06-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 281422,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Honeywell ltc: niin 01-455-1444",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0H_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-06-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 951649,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506620272!wheel segment,aircr",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F875K_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2019-06-25",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 651699,
 "title": "Federal contract from Department of Defense (Department of the Army): M1152a1 hmmwv, 4 each",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0487_9700_W56HZV17D0071_9700"
+},
+{
+"date": "2019-06-19",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 438645,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506615080!torque tube assembl",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F869J_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-06-18",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 290335,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006155/4100017678/carrots can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C1916_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2019-06-17",
@@ -3458,12 +5314,36 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2019-06-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 268293,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): Unit hydromechanica",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKQ3K_9700_SPE4A117G0017_9700"
+},
+{
 "date": "2019-06-10",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 832056,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506593422!steering gear",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L119F942T_9700_SPE7L119D0017_9700"
+},
+{
+"date": "2019-06-07",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 322231,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake,multiple dis,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU0E_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-05-31",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 9865700,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506574185!wheel half,inboard,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F792Y_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-05-29",
@@ -3506,12 +5386,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL119F0272_9700_SPRDL118D0021_9700"
 },
 {
+"date": "2019-05-17",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 603922,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000006057/4100017501/beans light red kidney can-24/300,beans black can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C1737_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2019-05-13",
 "company": "ncp-coatings-inc-niles-225",
 "kind": "federal",
 "amount": 1118572,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506524438!enamel",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE8ES19PQJ95_9700_-NONE-_-NONE-"
+},
+{
+"date": "2019-05-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 474174,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506503235!body assembly,high",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F635G_9700_SPE4A117G0016_9700"
 },
 {
 "date": "2019-05-13",
@@ -3546,12 +5442,44 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2019-04-19",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 728558,
+"title": "Federal contract from Department of Defense (Department of the Navy): Piston assembly,hyd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038319FKU0A_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-04-17",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 743129,
+"title": "Federal contract from Department of Defense (Department of the Navy): Piston assembly,hyd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038319FKU09_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2019-04-09",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 187496909,
 "title": "Federal contract from Department of Defense (Department of the Army): Delivery order for 648 m997a3 hmmwv ambulances",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0187_9700_W56HZV18D0084_9700"
+},
+{
+"date": "2019-04-05",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 292419,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Module kit, servo va applicable to the f100 engine",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRTA119F0316_9700_SPE4A117G0016_9700"
+},
+{
+"date": "2019-03-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 3557686,
+"title": "Federal contract from Department of Defense (Department of the Navy): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0038319FKU08_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-03-26",
@@ -3570,6 +5498,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL119F0222_9700_SPRDL116D0007_9700"
 },
 {
+"date": "2019-03-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 299479,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506400431!body assembly,high",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A119F0724_9700_SPE4A117G0016_9700"
+},
+{
+"date": "2019-03-20",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 585241,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Spares buy of nsn 1630-01-352-7008 in support of b-2 weapon system.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820319F0070_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2019-03-12",
 "company": "amgeneral",
 "kind": "federal",
@@ -3578,12 +5522,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0053_9700_W56HZV19D0001_9700"
 },
 {
+"date": "2019-03-07",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 289412,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506296650!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F276Q_9700_SPE4A117G0017_9700"
+},
+{
 "date": "2019-03-06",
 "company": "trekfed",
 "kind": "sbir",
 "amount": 25680,
 "title": "SBIR Phase I from Department of Defense: Open Call for Innovative Defense-Related Dual-Purpose Technologies/Solutions with a Clear Air Force Stakeholder Need",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2019-02-23",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 487060,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506243932!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F191P_9700_SPE4A117G0017_9700"
+},
+{
+"date": "2019-02-22",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 2714482,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU06_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2019-02-20",
@@ -3626,6 +5594,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL119F0177_9700_SPRDL117D0056_9700"
 },
 {
+"date": "2019-02-06",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1248985,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005836/4100016582/beans dark red kidney can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C0744_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2019-02-04",
 "company": "amgeneral",
 "kind": "federal",
@@ -3640,6 +5616,22 @@
 "amount": 2314954,
 "title": "Federal contract from Department of Defense (Department of the Army): Task order award for 4th sfab support",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0111_9700_W56HZV19D0001_9700"
+},
+{
+"date": "2019-01-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 794799,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU05_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2019-01-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 264706,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506181058!stator,disc brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A119F0378_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2019-01-16",
@@ -3658,6 +5650,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L319C0010_9700_-NONE-_-NONE-"
 },
 {
+"date": "2019-01-10",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 827737,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU02_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2018-12-28",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 3586458,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005796/4100016449/beans garbanzo can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C0610_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2018-12-28",
 "company": "flexible",
 "kind": "federal",
@@ -3674,12 +5682,28 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2018-12-20",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 322231,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake,multiple dis,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU04_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2018-12-18",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 449931,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Hub assembly,vehicu nsn: 2530-01-203-5746 mfr cage: 19207 mfr part number: 12338284-2 qty 428",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL119F0117_9700_SPRDL116D0007_9700"
+},
+{
+"date": "2018-12-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1352363,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor,disk brake,ai",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU01_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2018-12-06",
@@ -3698,12 +5722,36 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2018-11-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 5171224,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor,disk brake,ai",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA119FKU00_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2018-11-23",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 306982,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506080601!armor,transparent,v",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M119F7491_9700_SPE7MX16D0131_9700"
+},
+{
+"date": "2018-11-20",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 270397,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 123j1419b0102/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419F0419_12K2_123J1419D0925_12K2"
+},
+{
+"date": "2018-11-19",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1375274,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005717/4100016243/beans light red kidney can-24/300,beans black turtle can-6/10,beans garbanzo can-6/10,beans black can-24/300,beans pinto can-24/300,beans ",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C0392_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2018-11-16",
@@ -3722,12 +5770,52 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV19F0052_9700_W56HZV19D0001_9700"
 },
 {
+"date": "2018-11-14",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 269510,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005721/4100016197/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C0346_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2018-11-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 392103,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): New manufacture of f100 aircraft engine component spares",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRTA119F0038_9700_SPE4A117G0016_9700"
+},
+{
+"date": "2018-11-08",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 293363,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506040588!wheel half,aircraft",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F5297_9700_SPE4A117G0017_9700"
+},
+{
+"date": "2018-11-07",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1316106,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005668/4100016142/beans dark red kidney can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1419C0285_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2018-10-31",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 287322,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506018517!door,vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M119F4367_9700_SPE7LX17D0048_9700"
+},
+{
+"date": "2018-10-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 411414,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8506011314!stator assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A519F3881_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2018-10-26",
@@ -3784,6 +5872,14 @@
 "amount": 4080600,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8505910182!radiator,engine coo",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L418P2476_9700_-NONE-_-NONE-"
+},
+{
+"date": "2018-09-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 380590,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8505762338!bolt,internal wrenching",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A118F1474_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2018-09-24",
@@ -3946,6 +6042,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L718P5580_9700_-NONE-_-NONE-"
 },
 {
+"date": "2018-08-22",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 382959,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005522/4100015656/beans pinto can-24/300,beans vegetarian can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1418C1942_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2018-08-20",
 "company": "amgeneral",
 "kind": "federal",
@@ -3979,11 +6083,27 @@
 },
 {
 "date": "2018-08-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1409213,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005495/4100015528/beans great northern can-6/10,beans black turtle can-6/10,beans garbanzo can-6/10,beans vegetarian can-6/10,beans small red can-6/10,beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1418C1814_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2018-08-08",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 451878,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8505757645!seat,vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L418P2133_9700_-NONE-_-NONE-"
+},
+{
+"date": "2018-08-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 764572,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Spares purchase for new manufacture of f100 engine fuel controls",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRTA118F4300_9700_SPE4A117G0016_9700"
 },
 {
 "date": "2018-08-01",
@@ -4072,6 +6192,14 @@
 "amount": 264661,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8505614438!armor,transparent,v",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7M118F96RV_9700_SPE7MX16D0131_9700"
+},
+{
+"date": "2018-06-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 410779,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8505542748!bolt,internal wrenching",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPE4A118F1094_9700_SPE4A117G0017_9700"
 },
 {
 "date": "2018-06-15",
@@ -4178,6 +6306,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0001_9700_SPRDL118D0068_9700"
 },
 {
+"date": "2018-05-09",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 987814,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005290/4100014901/potatoes wht slices can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1418C1166_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2018-05-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 547052,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005302/4100014869/beans light red kidney can-24/300,beans black can-24/300,beans pinto can-24/300,beans vegetarian can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1418C1134_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2018-05-07",
 "company": "amgeneral",
 "kind": "federal",
@@ -4200,6 +6344,14 @@
 "amount": 716143,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8505428572!seat,vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L418P1332_9700_-NONE-_-NONE-"
+},
+{
+"date": "2018-05-02",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2746267,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005275/4100014718/beans great northern can-6/10,beans black turtle can-6/10,beans garbanzo can-6/10,beans vegetarian can-6/10,beans pinto can-6/10,beans sma",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1418C0983_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2018-05-02",
@@ -4266,6 +6418,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L118P2665_9700_-NONE-_-NONE-"
 },
 {
+"date": "2018-03-30",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 6858915,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA118FKU05_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2018-03-26",
 "company": "amgeneral",
 "kind": "federal",
@@ -4312,6 +6472,30 @@
 "amount": 4027411,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Engine,diesel nsn: 2815014617078 qty:249",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0002_9700_SPRDL117D0103_9700"
+},
+{
+"date": "2018-02-05",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 9139565,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA118FKU02_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2018-02-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 5577896,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor,disk brake,ai",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA118FKU01_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2018-02-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 2130461,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRPA118FKU03_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2018-02-02",
@@ -4394,6 +6578,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0004_9700_SPRDL116D0027_9700"
 },
 {
+"date": "2017-11-28",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1700110,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 2000005073/4100014121/beans great northern can-6/10,beans black turtle can-6/10,beans vegetarian can-6/10,beans pinto can-6/10,beans small red can-6/10,beans pi",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1418P0380_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2017-11-17",
 "company": "amgeneral",
 "kind": "federal",
@@ -4440,6 +6632,22 @@
 "amount": 1353687,
 "title": "Federal contract from Department of Defense (Department of the Navy): Igf::cl::igf",
 "source": "https://www.usaspending.gov/award/CONT_AWD_N0001418C1002_9700_-NONE-_-NONE-"
+},
+{
+"date": "2017-09-27",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 518512,
+"title": "Federal contract from Department of Defense (Department of the Navy): Engineering support services",
+"source": "https://www.usaspending.gov/award/CONT_AWD_N0025317F0073_9700_N0025312D0005_9700"
+},
+{
+"date": "2017-09-27",
+"company": "honeywell",
+"kind": "federal",
+"amount": 265995,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Solenoid start assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA812117C0024_9700_-NONE-_-NONE-"
 },
 {
 "date": "2017-09-26",
@@ -4546,6 +6754,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0001_9700_W56HZV17D0071_9700"
 },
 {
+"date": "2017-08-22",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1369381,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1. supply:   a. nsn 1630-01-2293670, f-15 heat stack assembly   this requirement is to purchase 42 units of nsn: 1630-01-2293670 under ssi honeywell idiq, sprha",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820317F0112_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2017-08-15",
 "company": "amgeneral",
 "kind": "federal",
@@ -4562,6 +6778,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L417C0110_9700_-NONE-_-NONE-"
 },
 {
+"date": "2017-08-09",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 388390,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 123j1417s0373",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417P2017_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2017-08-02",
 "company": "amgeneral",
 "kind": "federal",
@@ -4576,6 +6800,14 @@
 "amount": 458546,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504600669!armor,supplemental,",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L417C0108_9700_-NONE-_-NONE-"
+},
+{
+"date": "2017-07-27",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2103161,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 123j1417s0346",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417P1847_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2017-07-27",
@@ -4634,6 +6866,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL117C0223_9700_-NONE-_-NONE-"
 },
 {
+"date": "2017-07-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 621648,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAW_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2017-07-12",
 "company": "amgeneral",
 "kind": "federal",
@@ -4666,6 +6906,30 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2017-06-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1751347,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Plate backing, brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA117F0076_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2017-06-19",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 4071527,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor,disk brake,ai",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAV_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2017-06-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 2321735,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAU_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2017-06-15",
 "company": "amgeneral",
 "kind": "federal",
@@ -4696,6 +6960,30 @@
 "amount": 310134,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504476382!turbosupercharger,e",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0021_9700_SPE7LX17D0048_9700"
+},
+{
+"date": "2017-05-26",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 462680,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Piston assy,hydraul",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAT_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2017-05-19",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 817602,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAQ_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2017-05-18",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 830556,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Piston assembly,hyd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAS_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2017-05-12",
@@ -4754,12 +7042,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0004_9700_SPE7LX17D0048_9700"
 },
 {
+"date": "2017-04-06",
+"company": "honeywell",
+"kind": "federal",
+"amount": 307482,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504285717!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0882_9700_SPE4AX14D9405_9700"
+},
+{
 "date": "2017-04-03",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 346083,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504270863!armor,transparent,v",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0004_9700_SPE7LX17D0010_9700"
+},
+{
+"date": "2017-03-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1751200,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 1630014632311 f-15 wheel, landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA117F0041_9700_SPRHA117D0001_9700"
 },
 {
 "date": "2017-03-29",
@@ -4778,12 +7082,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0002_9700_SPRDL117D0007_9700"
 },
 {
+"date": "2017-03-22",
+"company": "honeywell",
+"kind": "federal",
+"amount": 1230562,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504234877!worm shaft",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0866_9700_SPE4AX14D9405_9700"
+},
+{
 "date": "2017-03-14",
 "company": "agdia-inc-elkhart-30380",
 "kind": "federal",
 "amount": 386636,
 "title": "Federal contract from Department of Agriculture (Animal and Plant Health Inspection Service): Diagnostic laboratory testing for plum pox virus program. igf::ot::igf",
 "source": "https://www.usaspending.gov/award/CONT_AWD_AG6395D170271_12K3_AG6395C170101_12K3"
+},
+{
+"date": "2017-03-10",
+"company": "honeywell",
+"kind": "federal",
+"amount": 1620093,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504199976!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0851_9700_SPE4AX14D9405_9700"
+},
+{
+"date": "2017-03-10",
+"company": "honeywell",
+"kind": "federal",
+"amount": 277813,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504199629!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0850_9700_SPE4AX14D9405_9700"
 },
 {
 "date": "2017-03-09",
@@ -4794,6 +7122,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0008_9700_W56HZV15D0102_9700"
 },
 {
+"date": "2017-03-09",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 360723,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Piston assy,hydraul",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAP_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2017-03-08",
 "company": "amgeneral",
 "kind": "federal",
@@ -4802,12 +7138,52 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0003_9700_SPRDL116D0027_9700"
 },
 {
+"date": "2017-03-01",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1113335,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 123j1417s0134",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417P0868_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2017-02-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 489064,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1.  supply:  a.  nsn 1630-012293670, part number 2607437,noun heat stack assembly, f-15  the requirement is to place delivery order againts long term idiq contr",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820317F0042_9700_SPRHA117D0001_9700"
+},
+{
 "date": "2017-02-21",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 264623,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504117683!grille,metal",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L417C0047_9700_-NONE-_-NONE-"
+},
+{
+"date": "2017-02-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 2410014,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1.  supply:  a.  nsn 1630-01-862-2469, p/n 2607431, noun: heat stack, assembly, f-15.  the requirement is to place delivery order againts dla  ssi honeywell int",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820317F0040_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2017-02-09",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 649170,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator tube, torque",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA117F0030_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2017-02-09",
+"company": "honeywell",
+"kind": "federal",
+"amount": 330737,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504099141!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0814_9700_SPE4AX14D9405_9700"
 },
 {
 "date": "2017-02-08",
@@ -4824,6 +7200,30 @@
 "amount": 437810,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504079838!torque converter, vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0018_9700_SPE7LX16D0004_9700"
+},
+{
+"date": "2017-02-06",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 350309,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): 123j1417s0064",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417P0670_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2017-02-03",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 633472,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAL_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2017-02-03",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 451706,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Piston assembly,hyd",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAN_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2017-01-31",
@@ -4874,12 +7274,52 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0017_9700_SPE7LX16D0004_9700"
 },
 {
+"date": "2017-01-13",
+"company": "honeywell",
+"kind": "federal",
+"amount": 489645,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8504007227!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0753_9700_SPE4AX14D9405_9700"
+},
+{
+"date": "2017-01-13",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 409153,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Carrots can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417D0543_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2017-01-10",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 466123,
 "title": "Federal contract from Department of Defense (Defense Contract Management Agency): 8503970895!pulley,groove",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L417C0031_9700_-NONE-_-NONE-"
+},
+{
+"date": "2017-01-06",
+"company": "honeywell",
+"kind": "federal",
+"amount": 758307,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503982836!worm shaft",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0737_9700_SPE4AX14D9405_9700"
+},
+{
+"date": "2016-12-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 6488256,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1.  supply:  a.  nsn 1630-01-229-3670, part number 2607437, noun heat stack assembly. f15.    the requiremnt is to place order againts requirements type contrac",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820317F0025_9700_SPRHA117D0001_9700"
+},
+{
+"date": "2016-12-29",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 781153,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1. supply - nsn:1630013527008. part#2607459. heat stack assembly, b-2 weapon system. this procurement is to place a delivery order against the ssi contract sprh",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820317F0027_9700_SPRHA117D0001_9700"
 },
 {
 "date": "2016-12-21",
@@ -4890,12 +7330,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0001_9700_SPE7LX17D0010_9700"
 },
 {
+"date": "2016-11-22",
+"company": "honeywell",
+"kind": "federal",
+"amount": 749289,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Gas turbine engine (gte) test stand",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA853217P0001_9700_-NONE-_-NONE-"
+},
+{
 "date": "2016-11-18",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 17118600,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Transmission,hydrau nsn: 2520-01-625-7876 mfr cage: 19207 mfr part number: 57k6233 3000ea",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0001_9700_SPRDL117D0007_9700"
+},
+{
+"date": "2016-11-10",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 709553,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns170015",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417P0171_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2016-11-08",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 2031241,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns170011 beans pinto can-6/10",
+"source": "https://www.usaspending.gov/award/CONT_AWD_123J1417P0087_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2016-11-04",
@@ -4906,12 +7370,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0002_9700_SPRDL116D0027_9700"
 },
 {
+"date": "2016-10-25",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 297159,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503685236!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_120F_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2016-10-14",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 673956,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503725068!window,vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L417C0003_9700_-NONE-_-NONE-"
+},
+{
+"date": "2016-10-12",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 399193,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503725888!ring,retaining",
+"source": "https://www.usaspending.gov/award/CONT_AWD_120H_9700_SPM4A111G0010_9700"
+},
+{
+"date": "2016-10-06",
+"company": "honeywell",
+"kind": "federal",
+"amount": 411536,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503728007!worm shaft",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0557_9700_SPE4AX14D9405_9700"
 },
 {
 "date": "2016-09-29",
@@ -4954,6 +7442,30 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0006_9700_W56HZV15D0102_9700"
 },
 {
+"date": "2016-09-07",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 18305118,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake,multiple dis,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAJ_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2016-09-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 4822496,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAH_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2016-09-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1944907,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAG_9700_SPE4AX15D9409_9700"
+},
+{
 "date": "2016-08-18",
 "company": "amgeneral",
 "kind": "federal",
@@ -4978,12 +7490,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160981_12K2_-NONE-_-NONE-"
 },
 {
+"date": "2016-08-11",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 694765,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160125 canned beans beans vegetarian can-24/300",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160932_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2016-08-10",
 "company": "del-monte-foods-co-plymouth-506",
 "kind": "federal",
 "amount": 2849710,
 "title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcvgs160116 canned veget product",
 "source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160916_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2016-08-08",
+"company": "honeywell",
+"kind": "federal",
+"amount": 361711,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503511135!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0495_9700_SPE4AX14D9405_9700"
 },
 {
 "date": "2016-08-04",
@@ -4994,6 +7522,38 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0011_9700_W52P1J10D0077_9700"
 },
 {
+"date": "2016-08-01",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 666187,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAF_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2016-08-01",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 356733,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAE_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2016-07-28",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1082367,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160113p0001 canned beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160843_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2016-07-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 267694,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503466975!ring,retaining",
+"source": "https://www.usaspending.gov/award/CONT_AWD_119X_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2016-07-14",
 "company": "amgeneral",
 "kind": "federal",
@@ -5002,12 +7562,44 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0003_9700_W56HZV15D0102_9700"
 },
 {
+"date": "2016-06-21",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 275680,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503320629!modulator,radar",
+"source": "https://www.usaspending.gov/award/CONT_AWD_118U_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2016-06-20",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 701243,
 "title": "Federal contract from Department of Defense (Department of the Army): 118 each transmissions for israel",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV16C0170_9700_-NONE-_-NONE-"
+},
+{
+"date": "2016-06-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 6349287,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator, disk,brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAA_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2016-06-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 3933737,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor, disk brake",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAC_9700_SPE4AX15D9409_9700"
+},
+{
+"date": "2016-06-13",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 2319657,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake,multiple dis",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THAD_9700_SPE4AX15D9409_9700"
 },
 {
 "date": "2016-06-13",
@@ -5026,6 +7618,30 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV16C0110_9700_-NONE-_-NONE-"
 },
 {
+"date": "2016-06-07",
+"company": "honeywell",
+"kind": "federal",
+"amount": 279741,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503313542!gear set,worm and w",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0421_9700_SPE4AX14D9405_9700"
+},
+{
+"date": "2016-06-01",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1809914,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agffrfs160087 frozen fruit",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160682_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2016-05-31",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 1032885,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcvgs160075 canned veget product",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160638_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2016-05-31",
 "company": "agdia-inc-elkhart-30380",
 "kind": "federal",
@@ -5040,6 +7656,14 @@
 "amount": 9973575,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): Item: engine with container nsn: 2815-01-461-7078 qty: 417 basic, 208 option available",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPRDL116C0195_9700_-NONE-_-NONE-"
+},
+{
+"date": "2016-05-19",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 578371,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160077 canned beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160613_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2016-05-17",
@@ -5058,6 +7682,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0010_9700_W52P1J10D0077_9700"
 },
 {
+"date": "2016-05-04",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 259451,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160064 canned beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160529_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2016-05-03",
 "company": "del-monte-foods-co-plymouth-506",
 "kind": "federal",
@@ -5072,6 +7704,14 @@
 "amount": 255103,
 "title": "Federal contract from Department of Defense (Department of the Army): 2 high mobility multipurpose wheeled vehicles for egypt",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV16C0104_9700_-NONE-_-NONE-"
+},
+{
+"date": "2016-04-28",
+"company": "honeywell",
+"kind": "federal",
+"amount": 1530358,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): Exhaust nozzle",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRTA116F0066_9700_SPE4AX14D9405_9700"
 },
 {
 "date": "2016-04-13",
@@ -5114,6 +7754,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0002_9700_W52P1J12D0059_9700"
 },
 {
+"date": "2016-03-23",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 294326,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8503058605!wheel half assembly",
+"source": "https://www.usaspending.gov/award/CONT_AWD_116X_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2016-03-21",
 "company": "amgeneral",
 "kind": "federal",
@@ -5154,6 +7802,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160354_12K2_-NONE-_-NONE-"
 },
 {
+"date": "2016-02-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 258176,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502844659!retainer,seal",
+"source": "https://www.usaspending.gov/award/CONT_AWD_114Z_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2016-02-23",
 "company": "amgeneral",
 "kind": "federal",
@@ -5186,6 +7842,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0009_9700_W52P1J10D0077_9700"
 },
 {
+"date": "2016-02-12",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 947756,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160034p0001 canned beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160309_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2016-02-12",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 691230,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502912979!heat shield,wheel,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_115U_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2016-02-11",
 "company": "amgeneral",
 "kind": "federal",
@@ -5202,12 +7874,36 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0006_9700_SPE7LX16D0004_9700"
 },
 {
+"date": "2016-02-05",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1472600,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1.  supply:   a.  nsn 1630-01-229-3670, part number  2607437, noun:  heat stack assembly, f -15  the requirement is to procure spares in support of the f 15 wea",
+"source": "https://www.usaspending.gov/award/CONT_AWD_FA820316F0009_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2016-02-05",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 647292,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel, landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SPRHA116F0008_9700_SPM7AX07D9000_9700"
+},
+{
 "date": "2016-02-04",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 3004361,
 "title": "Federal contract from Department of Defense (Defense Contract Management Agency): 19 each, high mobility multipurpose wheeled vehicles (hmmwv) for serbia",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV16C0058_9700_-NONE-_-NONE-"
+},
+{
+"date": "2016-02-04",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1181778,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502869939!worm shaft",
+"source": "https://www.usaspending.gov/award/CONT_AWD_33A3_9700_SPM4A111G0010_9700"
 },
 {
 "date": "2016-02-04",
@@ -5242,6 +7938,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0005_9700_SPE7LX16D0004_9700"
 },
 {
+"date": "2015-12-17",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 353598,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcvgs160024 canned vegetables",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16D160209_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2015-12-14",
 "company": "amgeneral",
 "kind": "federal",
@@ -5259,11 +7963,35 @@
 },
 {
 "date": "2015-12-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 868858,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502340500!wheel half,inboard,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_112A_9700_SPM4A111G0010_9700"
+},
+{
+"date": "2015-12-02",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 624870,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502723828!spacer,plate",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L416C0019_9700_-NONE-_-NONE-"
+},
+{
+"date": "2015-12-02",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 594905,
+"title": "Federal contract from Department of Defense (Department of the Air Force): 1.  supply:   a.  nsn 1630-01-186-2469, part number 2607431, noun heat stack assembly, f-15.  the requirement is to place order against ssi honeywell contract t",
+"source": "https://www.usaspending.gov/award/CONT_AWD_QP57_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-11-16",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 663707,
+"title": "Federal contract from Department of Defense (Department of the Air Force): This requirement is to procure 32 units of nsn: 1630-01-229-3670 (heat stack assembly) for the f-15 weapon system for the fms countries saudi arabia and israel.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_QP55_9700_SPM7AX07D9000_9700"
 },
 {
 "date": "2015-11-13",
@@ -5272,6 +8000,14 @@
 "amount": 292284,
 "title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcvgs160013 canned veget product",
 "source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160110_12K2_-NONE-_-NONE-"
+},
+{
+"date": "2015-11-10",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 544940,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160006 canned beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160058_12K2_-NONE-_-NONE-"
 },
 {
 "date": "2015-11-09",
@@ -5290,12 +8026,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0003_9700_SPRDL115D0010_9700"
 },
 {
+"date": "2015-11-05",
+"company": "honee-bear-canning-lawton-72100",
+"kind": "federal",
+"amount": 289233,
+"title": "Federal contract from Department of Agriculture (Agricultural Marketing Service): Agfcbns160002 canned beans",
+"source": "https://www.usaspending.gov/award/CONT_AWD_AG3J16P160026_12K2_-NONE-_-NONE-"
+},
+{
 "date": "2015-11-02",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 1154000,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502649742!torque converter, vehicular",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0001_9700_SPE7LX16D0004_9700"
+},
+{
+"date": "2015-10-30",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 4324666,
+"title": "Federal contract from Department of Defense (Department of the Air Force): To buy ssi spares for the f15 weapon system, 47 each, nsn 1630-01-186-2469, pn- 2607431, heat stack assembly, 152 each, nsn 1630-01-229-3670, pn- 2607437, heat ",
+"source": "https://www.usaspending.gov/award/CONT_AWD_QP54_9700_SPM7AX07D9000_9700"
 },
 {
 "date": "2015-10-28",
@@ -5312,6 +8064,54 @@
 "amount": 489580,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8502636491!siamese connection,",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0012_9700_SPM8EG12D0008_9700"
+},
+{
+"date": "2015-10-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 569802,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THCP_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-10-19",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 486900,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Stator,disk brake,a",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THCR_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-10-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 629407,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel assembly,airc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_VF62_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-10-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 612656,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Rotor assembly,disc",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THCQ_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-10-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 507367,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Brake,multiple dis,",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THCN_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-10-14",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 260641,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel,landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_THCK_9700_SPM7AX07D9000_9700"
 },
 {
 "date": "2015-10-07",
@@ -5362,6 +8162,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0049_9700_W91YU012A0004_9700"
 },
 {
+"date": "2015-08-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 476000,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel, landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_VF04_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2015-08-25",
 "company": "amgeneral",
 "kind": "federal",
@@ -5386,12 +8194,28 @@
 "source": "https://www.sbir.gov/awards"
 },
 {
+"date": "2015-07-30",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 6061000,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel, landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_VF03_9700_SPM4A111G0010_9700"
+},
+{
 "date": "2015-07-28",
 "company": "flexible",
 "kind": "federal",
 "amount": 817902,
 "title": "Federal contract from Department of Defense (Department of the Army): M27 fin assembly",
 "source": "https://www.usaspending.gov/award/CONT_AWD_0008_9700_W52P1J10D0077_9700"
+},
+{
+"date": "2015-07-15",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 328538,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Spares purchase for new manufacture of f100 engine body and piston assembly.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_UN2M_9700_FA822211G0001_9700"
 },
 {
 "date": "2015-07-06",
@@ -5443,6 +8267,14 @@
 },
 {
 "date": "2015-05-04",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 1072084,
+"title": "Federal contract from Department of Defense (Department of the Air Force): To establish sparesfor the f15 weapon system, 2,182 units, nsn5315-01-478-6285le, pn-2614717, and 39 units , nsn1630-01-186-2469, pn2607431.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_QP48_9700_SPM7AX07D9000_9700"
+},
+{
+"date": "2015-05-04",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 544067,
@@ -5482,12 +8314,28 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_0007_9700_W52P1J10D0077_9700"
 },
 {
+"date": "2015-02-25",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 566580,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Controller, fuel pump",
+"source": "https://www.usaspending.gov/award/CONT_AWD_UN1U_9700_FA822211G0001_9700"
+},
+{
 "date": "2015-02-18",
 "company": "amgeneral",
 "kind": "federal",
 "amount": 1307689,
 "title": "Federal contract from Department of Defense (Defense Logistics Agency): 8501755630!plate,mounting",
 "source": "https://www.usaspending.gov/award/CONT_AWD_SPE7L415C0048_9700_-NONE-_-NONE-"
+},
+{
+"date": "2015-02-03",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 804603,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Clin 0011 is a key drive for the wheel assembly, main landing gear clin 0018 is a key machine",
+"source": "https://www.usaspending.gov/award/CONT_AWD_VF55_9700_SPM7AX07D9000_9700"
 },
 {
 "date": "2015",
@@ -5514,6 +8362,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV15C0061_9700_-NONE-_-NONE-"
 },
 {
+"date": "2014-10-27",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 254291,
+"title": "Federal contract from Department of Defense (Department of the Air Force): Requirement to procure 1356 key, machines, against the dla honeywell long term contract spm7ax-07-d-9000.",
+"source": "https://www.usaspending.gov/award/CONT_AWD_QP46_9700_SPM7AX07D9000_9700"
+},
+{
 "date": "2014-09-26",
 "company": "leco-corp-saint-joseph-3000",
 "kind": "federal",
@@ -5536,6 +8392,14 @@
 "amount": 11076429,
 "title": "Federal contract from Department of Defense (Department of the Army): 23 ea m1151a1b1 high mobility multipurpose wheeled vehicles (hmmwv) for kenya. contract includes option quantity for 36 ea m1151a1b1 hmmwvs for lebanon.",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV14C0129_9700_-NONE-_-NONE-"
+},
+{
+"date": "2014-06-27",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 6300172,
+"title": "Federal contract from Department of Defense (Department of the Navy): Mac enhancement ussi",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0008_9700_N0042110D0025_9700"
 },
 {
 "date": "2014-06-20",
@@ -5594,6 +8458,22 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV13C0343_9700_-NONE-_-NONE-"
 },
 {
+"date": "2013-09-24",
+"company": "honeywell-international-inc-south-bend-717",
+"kind": "federal",
+"amount": 314032,
+"title": "Federal contract from Department of Defense (Defense Logistics Agency): Wheel, landing gear",
+"source": "https://www.usaspending.gov/award/CONT_AWD_VF02_9700_SPM4A111G0010_9700"
+},
+{
+"date": "2013-09-11",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 956646,
+"title": "Federal contract from Department of Defense (Department of the Navy): Research and development",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0006_9700_N0042110D0025_9700"
+},
+{
 "date": "2013-08-19",
 "company": "flexible",
 "kind": "federal",
@@ -5619,18 +8499,18 @@
 },
 {
 "date": "2013",
-"company": "white-briar-corporation",
-"kind": "sbir",
-"amount": 99672,
-"title": "STTR Phase I from Department of Health and Human Services: Lighting System for Premature Infant Incubators",
-"source": "https://www.sbir.gov/awards"
-},
-{
-"date": "2013",
 "company": "omicron-biochemicals-inc",
 "kind": "sbir",
 "amount": 299586,
 "title": "SBIR Phase I from Department of Health and Human Services: SBIR TOPIC321:CHEMICALLY DEFINED GLYCAN LIBRARIES FOR REFERENCE STANDARDS AND GLY",
+"source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2013",
+"company": "white-briar-corporation",
+"kind": "sbir",
+"amount": 99672,
+"title": "STTR Phase I from Department of Health and Human Services: Lighting System for Premature Infant Incubators",
 "source": "https://www.sbir.gov/awards"
 },
 {
@@ -5654,14 +8534,6 @@
 "company": "odyssian-technology-llc",
 "kind": "sbir",
 "amount": 150000,
-"title": "SBIR Phase I from Department of Transportation: Smart Pipeline Network - Pipe & Repair Sensor System",
-"source": "https://www.sbir.gov/awards"
-},
-{
-"date": "2012-07-19",
-"company": "odyssian-technology-llc",
-"kind": "sbir",
-"amount": 150000,
 "title": "SBIR Phase I from Department of Transportation: Smart Pipeline Network - Seal Sensor System",
 "source": "https://www.sbir.gov/awards"
 },
@@ -5671,6 +8543,14 @@
 "kind": "sbir",
 "amount": 150000,
 "title": "SBIR Phase I from Department of Transportation: Smart Pipeline Network - Cased Pipe for Monitoring and Sensor System",
+"source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2012-07-19",
+"company": "odyssian-technology-llc",
+"kind": "sbir",
+"amount": 150000,
+"title": "SBIR Phase I from Department of Transportation: Smart Pipeline Network - Pipe & Repair Sensor System",
 "source": "https://www.sbir.gov/awards"
 },
 {
@@ -5720,6 +8600,30 @@
 "amount": 13279138,
 "title": "Federal contract from Department of Defense (Department of the Army): Administrative continuation contract for daae07-01-c-s001",
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV11CS001_9700_-NONE-_-NONE-"
+},
+{
+"date": "2010-12-09",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 1830994,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): Base effort, ruggedization effort - fuel cell",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W91CRB11C0054_9700_-NONE-_-NONE-"
+},
+{
+"date": "2010-09-30",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 999547,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): Ibif iii",
+"source": "https://www.usaspending.gov/award/CONT_AWD_SP470110C0027_9700_-NONE-_-NONE-"
+},
+{
+"date": "2010-09-17",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 612257,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): Solid oxide fuel cell-uas application",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W91CRB10C0306_9700_-NONE-_-NONE-"
 },
 {
 "date": "2010-07-30",
@@ -5834,6 +8738,14 @@
 "source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV08C0016_9700_-NONE-_-NONE-"
 },
 {
+"date": "2007-09-28",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 4161769,
+"title": "Federal contract from Department of Defense (Defense Contract Management Agency): Research & development - fuel cell integration",
+"source": "https://www.usaspending.gov/award/CONT_AWD_W56HZV07C0733_9700_-NONE-_-NONE-"
+},
+{
 "date": "2007-09-14",
 "company": "amgeneral",
 "kind": "federal",
@@ -5885,14 +8797,6 @@
 "date": "2006",
 "company": "scientific-methods-inc",
 "kind": "sbir",
-"amount": 296000,
-"title": "SBIR Phase II from Department of Agriculture: Development of a Simple, Quantitative Kit to Test Vegetables and Fruits for Evidence of Fecal Contamination",
-"source": "https://www.sbir.gov/awards"
-},
-{
-"date": "2006",
-"company": "scientific-methods-inc",
-"kind": "sbir",
 "amount": 343486,
 "title": "SBIR Phase II from Environmental Protection Agency: Development of a Novel Virus Capture System Using Positively Charged Silica Matrix",
 "source": "https://www.sbir.gov/awards"
@@ -5904,6 +8808,22 @@
 "amount": 69999,
 "title": "SBIR Phase I from Environmental Protection Agency: Automated Sample Collection and Concentration System for Multiple Pathogens in Water",
 "source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2006",
+"company": "scientific-methods-inc",
+"kind": "sbir",
+"amount": 296000,
+"title": "SBIR Phase II from Department of Agriculture: Development of a Simple, Quantitative Kit to Test Vegetables and Fruits for Evidence of Fecal Contamination",
+"source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2005-07-29",
+"company": "undersea-sensor-systems-inc-columbia-city-4868",
+"kind": "federal",
+"amount": 562983,
+"title": "Federal contract from Department of Defense (Department of the Navy): 200510!a04940!1700!n00164!crane division naval surface    !n0016401d0021  !a!n! !y!0023         !      !20050729!20060228!046185794!046185794!046185794!n!unders",
+"source": "https://www.usaspending.gov/award/CONT_AWD_0023_9700_N0016401D0021_9700"
 },
 {
 "date": "2005-06-02",
@@ -5965,32 +8885,32 @@
 "date": "2002",
 "company": "agdia-inc-elkhart-30380",
 "kind": "sbir",
-"amount": 0,
-"title": "SBIR Phase I from Department of Agriculture: Novel Electrochemical Sensors for Ag Diagnostics and GMOs",
+"amount": 296000,
+"title": "SBIR Phase II from Department of Agriculture: Novel Electrochemical Sensors for Ag Diagnostics and GMOs",
 "source": "https://www.sbir.gov/awards"
 },
 {
 "date": "2002",
 "company": "agdia-inc-elkhart-30380",
 "kind": "sbir",
-"amount": 296000,
-"title": "SBIR Phase II from Department of Agriculture: Novel Electrochemical Sensors for Ag Diagnostics and GMOs",
+"amount": 0,
+"title": "SBIR Phase I from Department of Agriculture: Novel Electrochemical Sensors for Ag Diagnostics and GMOs",
 "source": "https://www.sbir.gov/awards"
 },
 {
 "date": "2001",
-"company": "damping",
-"kind": "sbir",
-"amount": 633200,
-"title": "SBIR Phase II from Department of Defense: Development of Air Film Damping for Turbine Engine Applications",
-"source": "https://www.sbir.gov/awards"
-},
-{
-"date": "2001",
-"company": "damping",
+"company": "damping-technologies-inc-mishawaka-12970",
 "kind": "sbir",
 "amount": 0,
 "title": "SBIR Phase I from Department of Defense: Development of Air Film Damping for Turbine Engine Applications",
+"source": "https://www.sbir.gov/awards"
+},
+{
+"date": "2001",
+"company": "damping-technologies-inc-mishawaka-12970",
+"kind": "sbir",
+"amount": 633200,
+"title": "SBIR Phase II from Department of Defense: Development of Air Film Damping for Turbine Engine Applications",
 "source": "https://www.sbir.gov/awards"
 },
 {
@@ -6011,7 +8931,7 @@
 },
 {
 "date": "2000",
-"company": "damping",
+"company": "damping-technologies-inc-mishawaka-12970",
 "kind": "sbir",
 "amount": 99700,
 "title": "SBIR Phase I from Department of Defense: Not Available",
@@ -6043,7 +8963,7 @@
 },
 {
 "date": "1998",
-"company": "damping",
+"company": "damping-technologies-inc-mishawaka-12970",
 "kind": "sbir",
 "amount": 84800,
 "title": "SBIR Phase I from Department of Defense: Investigation of Air Film Damping",
