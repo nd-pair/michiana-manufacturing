@@ -38,6 +38,10 @@ jobs:
         env:
           SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
         run: python3 scripts/pull_sam.py
+      - name: Fetch the PAIR theme (header, nav, footer)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/fetch_theme.sh
       - name: Build docs/
         if: steps.gate.outputs.go == 'true'
         run: python3 scripts/build.py

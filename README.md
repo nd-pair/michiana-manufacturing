@@ -2,7 +2,11 @@
 
 An interactive map of the manufacturing and technology companies of the South Bend–Elkhart region,
 by the [Correll Lab](https://correlllab.nd.edu) at the University of
-Notre Dame.
+Notre Dame, published as a project of the Physical AI and Robotics Initiative.
+
+The pages are framed in the initiative's site chrome — header with the PAIR logo, navigation, footer —
+from [`nd-pair/pair-theme`](https://github.com/nd-pair/pair-theme), pinned in `theme.lock`. A clone
+needs it once before building: `scripts/fetch_theme.sh && python3 scripts/build.py`.
 
 **Live:** https://nd-pair.github.io/michiana-manufacturing/
 

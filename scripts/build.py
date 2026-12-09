@@ -7,15 +7,14 @@ Reads every company file, checks it, and writes docs/index.html (the map), docs/
 and methods), docs/brief.html (printable sector briefs), all framed in the Notre Dame web theme from
 site/partials/, plus docs/data.js (everything the pages need) and the scripts and stylesheet from
 site/. The GitHub Action runs the same command on every push.
-Needs Python 3.11 or newer (for tomllib); nothing else.
+Needs Python 3.11 or newer (for tomllib), and the theme: scripts/fetch_theme.sh once per clone.
 """
 import datetime, json, os, sys, tomllib, shutil, re, hashlib
 import humanoid, opportunity
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
-BASE = "https://nd-pair.github.io/michiana-manufacturing/"
-NAV = [("index.html", "Map"), ("about.html", "About the data")]
+THEME = os.environ.get("THEME_DIR") or P(".theme")
 GENERIC_DOMAINS = {"gmail.com", "yahoo.com", "hotmail.com", "aol.com", "outlook.com", "facebook.com", "linkedin.com", "comcast.net", "att.net", "sbcglobal.net", "msn.com", "google.com", "sites.google.com"}
 
 def read(*a):
@@ -25,20 +24,6 @@ def read(*a):
 def load_toml(path):
     with open(path, "rb") as fh:
         return tomllib.load(fh)
-
-def nav_html(current, mobile=False, fixed=False):
-    out = []
-    for i, (href, label) in enumerate(NAV):
-        active = href == current
-        a = '<a href="%s"%s>%s</a>' % (href, ' aria-current="page"' if active else "", label)
-        if fixed:
-            out.append('            <li id="primary_fixed_%d"%s>%s</li>' % (i, ' class="active"' if active else "", a))
-        elif mobile:
-            cls = (["first"] if i == 0 else []) + (["last"] if i == len(NAV) - 1 else []) + (["active"] if active else [])
-            out.append('        <li%s>%s</li>' % (' class="%s"' % " ".join(cls) if cls else "", a))
-        else:
-            out.append('              <li%s>%s</li>' % (' class="active"' if active else "", a))
-    return "\n".join(out)
 
 def check(c, path, sectors):
     problems = []
@@ -474,25 +459,29 @@ def main():
     os.makedirs(P("docs"), exist_ok=True)
     with open(P("docs", "data.js"), "w", encoding="utf-8") as fh:
         fh.write("window.MM_DATA=" + json.dumps(data, separators=(",", ":")) + ";\n")
-    for f in ("app.js", "app.css", "brief.js"):
+    for f in ("app.js", "brief.js"):
         shutil.copy(P("site", f), P("docs", f))
     # textures for the Main Building model (and their license); the cached source photo stays out
     shutil.copytree(P("site", "img"), P("docs", "img"), dirs_exist_ok=True, ignore=shutil.ignore_patterns(".source-*"))
 
+    # The pages are pages of the Physical AI and Robotics Initiative site: header (with
+    # PAIR's logo and PAIR's navigation), footer and global menu come from pair-theme,
+    # exactly as on the main site. site.json says what the chrome needs to know.
+    if not os.path.isdir(os.path.join(THEME, "partials")):
+        sys.exit("No theme at %s -- run scripts/fetch_theme.sh (or set THEME_DIR)." % THEME)
+    sys.path.insert(0, os.path.join(THEME, "scripts"))
+    from pair_theme.build import Site
+    site = Site(ROOT, THEME)
+    shutil.copy(P("site", "app.css"), P("docs", "styles.css"))    # the theme's head links styles.css
+    # Light or dark follows the visitor, as on every other PAIR page: ndt.js sets
+    # body[data-theme] on load (from the University's preference cookie, else the OS
+    # setting) and on every switch, and the map follows that attribute. On pair.nd.edu
+    # the cookie is shared with the rest of nd.edu, so the choice carries over.
     def page(fname, title, desc, body, scripts):
-        html = (read("site", "partials", "head.html").replace("{{TITLE}}", title).replace("{{DESCRIPTION}}", desc)
-                .replace("{{CANONICAL}}", BASE + ("" if fname == "index.html" else fname)).replace("{{BUILD}}", stamp)
-                + read("site", "partials", "sprite.svg").strip() + "\n"
-                + read("site", "partials", "skiplinks.html").strip() + "\n"
-                + '<div class="wrapper page--full-width nav-top--false" id="wrapper">\n'
-                + read("site", "partials", "header.html").replace("{{NAV}}", nav_html(fname)).replace("{{NAVFIXED}}", nav_html(fname, fixed=True)) + "\n"
-                + body.strip() + "\n"
-                + read("site", "partials", "footer.html").replace("{{YEAR}}", str(datetime.date.today().year)) + "\n"
-                + "</div><!-- .wrapper -->\n"
-                + read("site", "partials", "globalmenu.html").replace("{{MOBILENAV}}", nav_html(fname, mobile=True)) + "\n"
-                + read("site", "partials", "tail.html").replace("{{SCRIPTS}}", scripts).replace("{{BUILD}}", stamp))
+        fm = {"title": title, "description": desc, "nav_current": "../projects.html",
+              "app": False, "script": scripts.replace("{{BUILD}}", stamp) + ("\n" if scripts else "")}
         with open(P("docs", fname), "w", encoding="utf-8") as fh:
-            fh.write(html)
+            fh.write(site.frame(fname, fm, body))
 
     n_groups = len({o["group"] for o in companies if o["mfg"]})
     n_mfg_sites = sum(1 for o in companies if o["mfg"])
@@ -558,10 +547,15 @@ def main():
     about = read("site", "about.html")
     for k, v in fill.items():
         about = about.replace(k, v)
-    page("about.html", "About the data", "Sources, methods and known gaps behind the Michiana Manufacturing map.", about, "")
+    # ndt.js wraps wide tables in a scrolling .tablewrap; on a phone that region has to
+    # take keyboard focus, or a keyboard user cannot scroll it (axe scrollable-region-focusable).
+    focus_wraps = ('<script>document.querySelectorAll(".tablewrap").forEach(function(w,i){if(!w.hasAttribute("tabindex")){'
+                   'w.tabIndex=0;w.setAttribute("role","region");w.setAttribute("aria-label","Table "+(i+1)+", scrolls sideways")}})</script>')
+    page("about.html", "About the data", "Sources, methods and known gaps behind the Michiana Manufacturing map.", about, focus_wraps)
     page("brief.html", "Sector brief", "Printable one-page summaries of each manufacturing sector in the South Bend–Elkhart region.",
          read("site", "brief.html"), '<script src="data.js?v={{BUILD}}"></script>\n<script src="brief.js?v={{BUILD}}"></script>')
     open(P("docs", ".nojekyll"), "w").close()
+
     print("built docs/ with %d sites (%d manufacturing sites of %d manufacturers; %d at street-address precision, %d with a headcount, %d with a UEI, %d with federal awards, %d with SBIR, %d FDA-registered, %d in multi-site groups, %d events)"
           % (len(companies), n_mfg_sites, n_groups, sum(1 for c in companies if c["prec"] == "address"), sum(1 for c in companies if c["emp"]), sum(1 for c in companies if c["uei"]),
              sum(1 for c in companies if c.get("federal")), sum(1 for c in companies if c.get("sbir")), sum(1 for c in companies if c.get("fda")),

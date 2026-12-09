@@ -111,6 +111,10 @@ jobs:
           python3 scripts/pull_discharge.py --rematch
           python3 scripts/pull_manifests.py --rematch
           pip install --quiet xlrd && python3 scripts/pull_withdrawals.py --rematch
+      - name: Fetch the PAIR theme (header, nav, footer)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: scripts/fetch_theme.sh
       - name: Build docs/
         run: python3 scripts/build.py
       - name: Commit the refresh

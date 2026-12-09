@@ -27,7 +27,7 @@ function brief(sector){
   const ids=new Set(list.map(c=>c.id)), byId=Object.fromEntries(list.map(c=>[c.id,c]));
   const yr=new Date().getFullYear(), recent=D.events.filter(e=>ids.has(e.company)&&e.amount&&+String(e.date).slice(0,4)>=yr-3).sort((a,b)=>b.amount-a.amount).slice(0,5);
   return `<article class="mm-brief">
-  <header><p class="mm-b-eyebrow">Michiana Manufacturing · sector brief · ${esc(D.built)}</p><h1><span class="mm-b-sw" style="background:${SCOL[sector]}"></span>${esc(sector)}</h1>
+  <header><p class="mm-b-eyebrow">Michiana Manufacturing · sector brief · ${esc(D.built)}</p><h2 class="mm-b-title"><span class="mm-b-sw" style="background:${SCOL[sector]}"></span>${esc(sector)}</h2>
   <p>South Bend–Elkhart region: St. Joseph, Elkhart, Marshall, LaPorte and Kosciusko counties in Indiana, Berrien and Cass counties in Michigan, and neighbors.</p></header>
   <ul class="mm-b-stats">
     <li><b>${fmtN(groups.length)}</b><span>companies</span></li><li><b>${fmtN(list.length)}</b><span>sites</span></li>

@@ -3,17 +3,17 @@
 
 /* Light theme: the page's Light/Dark switch sets body[data-theme]; the map's inset follows it. */
 [data-theme=light] .mm-app{
-  --bg:#eef2f5; --surface:#ffffff; --surface-2:#e8eef3; --line:#d6dee5; --line-2:#b9c6d2; --fg:#0f1923; --fg-2:#46535f; --fg-3:#6c7884;
-  --accent:#0a7fa8; --accent-2:#a85f00; --accent-ink:#ffffff; --scene:#e8edf2; --glow:0 0 0; --scan:rgba(0,0,0,0); --vignette:rgba(0,0,0,0);
+  --bg:#eef2f5; --surface:#ffffff; --surface-2:#e8eef3; --line:#d6dee5; --line-2:#b9c6d2; --fg:#0f1923; --fg-2:#46535f; --fg-3:#5b6773;
+  --accent:#08668a; --accent-2:#a85f00; --accent-ink:#ffffff; --scene:#e8edf2; --glow:0 0 0; --scan:rgba(0,0,0,0); --vignette:rgba(0,0,0,0);
   color-scheme:light}
 
 /* Michiana Manufacturing — the map application. Everything is scoped under .mm-app so the
    Notre Dame Web Theme (NDT4) keeps styling the page around it. The app is deliberately one
    industrial look; in dark mode it takes the page's navy, in light mode the page's white. */
 .mm-app{
-  --bg:#091b34; --surface:#0c2240; --surface-2:#11294b; --line:#1b3658; --line-2:#29476f; --fg:#e6edf3; --fg-2:#9fb0c0; --fg-3:#627386;
+  --bg:#091b34; --surface:#0c2240; --surface-2:#11294b; --line:#1b3658; --line-2:#29476f; --fg:#e6edf3; --fg-2:#9fb0c0; --fg-3:#8a9aad;
   --accent:#35d6ff; --accent-2:#ffb020; --accent-ink:#06131a; --scene:#071629; --glow:0 0 10px; --scan:rgba(255,255,255,.025); --vignette:rgba(0,0,0,.55);
-  --display:"Rajdhani","Inter",system-ui,sans-serif; --font:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:var(--font-default); --font:var(--font-default);   /* the University's type, from the theme */
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   color-scheme:dark;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:14px;line-height:1.45;
   padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));padding-block:20px 28px;
@@ -74,7 +74,7 @@
 .mm-bar.zero{opacity:.45}
 .mm-hh{display:grid;grid-template-columns:minmax(0,1fr) 30px 54px;gap:8px;padding:0 4px 4px;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fg-3)}
 .mm-hh button{all:unset;cursor:pointer;text-align:right;font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--fg-3);padding:2px 0;border-bottom:1px solid transparent}
-.mm-hh button[data-sort="e"]{color:var(--accent-2);opacity:.75}
+.mm-hh button[data-sort="e"]{color:var(--accent-2)}
 .mm-hh button[aria-pressed="true"]{color:var(--fg);opacity:1;border-bottom-color:currentColor}
 .mm-hh button[data-sort="e"][aria-pressed="true"]{color:var(--accent-2)}
 .mm-hh button:hover{opacity:1;color:var(--fg)}
@@ -186,18 +186,18 @@
 .mm-brief-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:1.5rem 0}
 .mm-brief-controls select{font:inherit;padding:.4rem .6rem}
 .mm-brief{border:1px solid light-dark(#d6dee5,#2c3b4b);border-radius:4px;padding:1.5rem;margin-bottom:2rem;break-after:page}
-.mm-brief h1{display:flex;align-items:center;gap:.6rem;margin:.2rem 0 .4rem}
+.mm-brief .mm-b-title{display:flex;align-items:center;gap:.6rem;margin:.2rem 0 .4rem}
 .mm-brief h2{font-size:1.05rem;margin:1rem 0 .4rem}
 .mm-b-sw{display:inline-block;width:.9rem;height:.9rem;border-radius:2px}
-.mm-b-eyebrow{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.75;margin:0}
+.mm-b-eyebrow{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin:0}
 .mm-b-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.8rem;list-style:none;padding:0;margin:1rem 0}
 .mm-b-stats li{border-left:3px solid light-dark(#0a7fa8,#35d6ff);padding-left:.6rem}
 .mm-b-stats b{display:block;font-size:1.5rem;line-height:1.2;font-variant-numeric:tabular-nums}
-.mm-b-stats span{font-size:.85rem;opacity:.8}
+.mm-b-stats span{font-size:.85rem}
 .mm-b-trend svg{width:100%;max-width:520px;height:auto}
 .mm-b-trend text{font-size:10px;fill:currentColor;opacity:.7}
 .mm-b-trend .ax{stroke:currentColor;opacity:.3}
-.mm-b-trend figcaption{font-size:.85rem;opacity:.8}
+.mm-b-trend figcaption{font-size:.85rem}
 .mm-b-cols{display:grid;grid-template-columns:1.2fr 1fr;gap:1.5rem}
 @media (max-width:800px){.mm-b-cols{grid-template-columns:1fr}}
 .mm-brief table{width:100%;border-collapse:collapse;font-size:.9rem}
@@ -206,7 +206,7 @@
 .mm-brief td.d{white-space:nowrap;font-variant-numeric:tabular-nums}
 .mm-brief td small{display:block;opacity:.7}
 .mm-b-gap,.mm-b-tags{font-size:.9rem}
-.mm-brief footer{margin-top:1rem;font-size:.75rem;opacity:.7}
+.mm-brief footer{margin-top:1rem;font-size:.75rem}
 @media print{
   .site-header,.site-footer,.global-menu,.skip-links,.mm-brief-controls,#nav-fixed{display:none!important}
   body,.wrapper{background:#fff!important;color:#111!important}
@@ -340,15 +340,7 @@
 .mm-olab b{color:var(--fg)}
 .mm-hsp .end{r:3.2px}
 
-/* plain-text affiliation in place of the University mark */
-.site-header .header-title-name .mm-affil{margin:2px 0 0;font-size:13px;line-height:1.35;opacity:.85}
-.site-header .header-title-name .mm-affil a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-.site-footer .mm-footer-nd{margin:0 0 12px;font-size:18px;font-weight:600}
-.site-footer .mm-footer-nd a{color:inherit;text-decoration:none}
-.site-header .header-title-name{border-left:0;padding-left:0;margin-left:0}
-.site-header .header-title-name::before{content:none;display:none}
-/* the map page has no page title, so drop the theme's title spacing above the map */
-main.site-content:has(.mm-band){padding-top:0}
+/* The page header above the map is the theme's own; the map starts below it. */
 .page-secondary.full-width:has(> .mm-band){margin-top:0}
 
 /* tabs: Companies, Occupations, Physical AI outlook */

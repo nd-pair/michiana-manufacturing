@@ -1,0 +1,60 @@
+{
+  "name": "Physical AI and Robotics Initiative",
+  "tagline": "College of Engineering, University of Notre Dame",
+  "email": "ncorrell@nd.edu",
+  "base": "https://nd-pair.github.io/michiana-manufacturing/",
+  "home": "../",
+  "og_image": "img/share.webp",
+  "breadcrumbs": [
+    {
+      "name": "College of Engineering",
+      "url": "https://engineering.nd.edu/"
+    },
+    {
+      "name": "Robotics at Notre Dame",
+      "url": "https://robotics.nd.edu/"
+    }
+  ],
+  "nav": [
+    [
+      "../",
+      "Home"
+    ],
+    [
+      "../laboratories.html",
+      "Laboratories"
+    ],
+    [
+      "../projects.html",
+      "Projects"
+    ],
+    [
+      "../people.html",
+      "People"
+    ],
+    [
+      "../publications.html",
+      "Publications"
+    ],
+    [
+      "../internal.html",
+      "Internal"
+    ]
+  ],
+  "logo": {
+    "sprite": "assets/pair-logo.svg",
+    "id": "logo-pair",
+    "width": 290,
+    "height": 66
+  },
+  "related_links": [
+    {
+      "name": "Correll Laboratory",
+      "url": "https://correlllab.nd.edu/"
+    },
+    {
+      "name": "Source and data on GitHub",
+      "url": "https://github.com/nd-pair/michiana-manufacturing"
+    }
+  ]
+}
