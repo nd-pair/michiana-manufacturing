@@ -8,6 +8,7 @@ state = "IN"
 address = "4868 East Park 30 Drive, Columbia City, IN 46725"
 lat = 41.13385
 lon = -85.39908
+cage = "1JGV5"
 uei = "U2KQBGF9LJ97"
 osha_id = "1406640"
 

@@ -9,6 +9,8 @@ address = "2059 North Pound Drive West, Warsaw, IN 46582"
 lat = 41.26368
 lon = -85.82753
 website = "https://premedtec.com"
+cage = "1XXZ8"
+uei = "EDFHNH87NWK3"
 osha_id = "989484"
 
 sector = "Medical devices & other"

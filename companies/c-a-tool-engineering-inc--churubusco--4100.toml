@@ -8,6 +8,7 @@ state = "IN"
 address = "4100 U.S. Hwy 33, Churubusco, IN 46723"
 lat = 41.22426
 lon = -85.31710
+cage = "3BNZ2"
 uei = "C4XDA6U1FJD6"
 osha_id = "1564587"
 
