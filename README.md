@@ -202,7 +202,8 @@ Without WebGL the map shows a notice and everything else still works. The page c
   small generators included, from EPA's weekly e-Manifest bulk files via `scripts/pull_manifests.py` →
   `data/manifests.json`, which streams about 2 GB and deletes it), the critical materials companies likely work with (inferred from products
   and NAICS, `data/critical_materials.toml`, with the USGS 2025 and DOE lists; click to filter),
-  the recyclers, and coal ash at NIPSCO's Michigan City station (`data/waste_sites.toml`, by hand).
+  the recyclers, coal ash at NIPSCO's Michigan City station (`data/waste_sites.toml`, by hand), and where
+  rare-earth magnets show up in local products and scrap (`data/rare_earth_magnets.toml`, by hand, sourced).
   `scripts/pull_waste.py` → `data/waste.json` (EPA, no key; `--rematch` only re-matches plants to
   company files). EPA records filed under another name or address are matched by hand in
   `data/waste_matches.toml`; a plant that reported and has closed since is listed as closed. Each run

@@ -361,3 +361,4 @@ main.site-content:has(.mm-band),.page-secondary.full-width:has(> .mm-band),.mm-b
 .mm-crit{display:inline-block;margin-left:4px;padding:0 5px;border:1px solid var(--line,currentColor);border-radius:8px;font-size:10px;letter-spacing:.04em;color:var(--fg-2)}
 .mm-site ul{margin:6px 0 6px 18px;padding:0}
 .mm-site li{margin:3px 0}
+.mm-reeh{font-size:14px;font-weight:600;margin:12px 0 2px}

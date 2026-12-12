@@ -162,6 +162,23 @@ def _aq_receivers(handlers):
                 a[1].add(h["id"])
     return agg
 
+def rare_earth_magnets(companies):
+    """Hand-written notes on rare-earth magnets in local products and scrap (data/rare_earth_magnets.toml);
+    company files become links, and a file that is not on the map stops the build."""
+    path = P("data", "rare_earth_magnets.toml")
+    if not os.path.exists(path):
+        return {}
+    d, ids = load_toml(path), {o["id"] for o in companies}
+    for e in d.get("entry", []):
+        e["companies"] = []
+        for f in e.get("files", []):
+            cid = re.sub(r"[^a-z0-9]+", "-", f.lower()).strip("-")
+            if cid not in ids:
+                sys.exit("data/rare_earth_magnets.toml: %s is not a company on the map" % f)
+            e["companies"].append(cid)
+    return d
+
+
 def main():
     sectors_t = load_toml(P("data", "sectors.toml"))["sector"]
     sectors = [s["name"] for s in sectors_t]
@@ -376,6 +393,7 @@ def main():
         "permits": [{**slim(p), "name": titlecase(p["name"]), "city": p["city"], "company": co(p.get("company")), "closed": closed_on.get(p.get("company"))}
                     for p in dis.get("permits", [])],
         "sites": load_toml(P("data", "waste_sites.toml")).get("site", []) if os.path.exists(P("data", "waste_sites.toml")) else [],
+        "ree": rare_earth_magnets(companies),
     }
     # humanoid supply chain: which components each company could supply (inferred, or set in its file)
     hspec = humanoid.load(); hids = {c["id"] for c in hspec["component"]}

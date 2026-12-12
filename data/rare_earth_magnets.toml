@@ -1,0 +1,111 @@
+# Rare-earth permanent magnets in the region: where they show up in local products and where they go as scrap.
+# Written by hand from dated public sources; shown in the Materials & recovery tab ("Rare-earth magnets").
+# Every fact keeps a source. `files` are company files in companies/ (file name without .toml) and become
+# links on the page. Say what is confirmed and what is not; no public data measures rare earths in local
+# scrap (EPA's Toxics Release Inventory and the Biennial Report do not list them).
+
+intro = "Neodymium-iron-boron (NdFeB) magnets are about 30% rare earth by weight: neodymium and praseodymium, plus up to about 11% dysprosium (or terbium) in grades that must work hot, such as vehicle drive motors. Hard-drive and loudspeaker magnets carry little or no dysprosium. Samarium-cobalt (SmCo) magnets are used where heat matters more than weight; as of 2022, most rare-earth magnet production in the U.S. was SmCo. Cerium and lanthanum, the cheaper rare earths, go into catalysts, glass and polishing, not magnets. Cesium is not a rare earth, though it is on the USGS critical list; we found no local product or scrap stream that carries it."
+intro_sources = [
+  "https://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf",
+  "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+]
+checked = "2026-12-11"
+
+[[entry]]
+section = "products"
+title = "Industrial servo and robot motors (repair)"
+elements = ["neodymium", "praseodymium", "dysprosium", "samarium"]
+files = ["precision-electric", "northern-electric-co--south-bend--116"]
+facts = [
+  "Precision Electric in Mishawaka repairs AC and DC servo motors; its standard repair inspects for magnet failure and re-magnetizes the magnets when necessary.",
+  "Northern Electric in South Bend runs a servo and robotic motor department that repairs AC brushless and spindle motors, and rebuilds encoders, resolvers and tach generators.",
+  "Servo and brushless motors are permanent-magnet motors. Neither shop publishes the magnet grade, so whether a given motor holds NdFeB or SmCo, and how much dysprosium, is not known here. Repair keeps the magnets in service; a motor that is scrapped instead goes to the scrap yards below.",
+]
+sources = [
+  "https://www.precision-elec.com/servo-motor-repairs/",
+  "https://northernelectricco.com",
+]
+
+[[entry]]
+section = "products"
+title = "Vehicle motors"
+elements = ["neodymium", "praseodymium", "dysprosium", "terbium"]
+files = []
+facts = [
+  "The U.S. Department of Energy notes that today's interior permanent-magnet drive motors need neodymium, dysprosium and terbium for power density and to keep the magnets stable when hot. Rare-earth magnets also sit in a vehicle's smaller motors, in power tools and in e-bikes.",
+  "No company on the map says it builds electric drive motors. The region's vehicle builders (RVs, buses, delivery vans, trailers) mostly buy their chassis and drivetrains from outside the region, so these magnets enter the region inside finished vehicles and leave it as scrap.",
+]
+sources = [
+  "https://www.energy.gov/cmei/vehicles/research-and-development-advanced-motors-and-electric-drives",
+  "https://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf",
+]
+
+[[entry]]
+section = "products"
+title = "Catalytic converters (cerium)"
+elements = ["cerium"]
+files = ["tenneco-automotive-operating-company--ligonier--1493"]
+facts = [
+  "Tenneco's Ligonier plant is listed in the industry data as a catalytic-converter maker. Converter washcoats carry cerium oxide alongside platinum, palladium and rhodium; a magnet is not involved.",
+]
+sources = [
+  "https://publica.fraunhofer.de/handle/publica/464419",
+]
+
+[[entry]]
+section = "scrap"
+title = "Scrapped motors"
+elements = ["neodymium", "praseodymium", "dysprosium", "terbium", "samarium"]
+files = ["benton-metal-recycling--benton-harbor--1256", "omnisource-goshen--goshen--812", "omnisource-south-bend--south-bend--1305", "padnos-elkhart-recycling-center--elkhart--923"]
+facts = [
+  "Benton Metal Recycling lists electric motors among the scrap it buys.",
+  "No yard on the map says it pulls magnets out of motors before they are processed or sold on, so the rare earths in them travel with the steel and copper and are not recovered.",
+]
+sources = [
+  "https://bentonmetalrecycling.com",
+]
+
+[[entry]]
+section = "scrap"
+title = "End-of-life vehicles"
+elements = ["neodymium", "praseodymium", "dysprosium", "terbium", "cerium"]
+files = ["lewis-salvage-shred-services--rochester--1552", "lkq-great-lakes--michigan-city--728", "lkq-pick-your-part-south-bend--south-bend--1602", "padnos-buchanan-recycling-center--buchanan--15565", "padnos-elkhart-recycling-center--elkhart--923"]
+facts = [
+  "The region's auto recyclers pull resaleable parts and sell the hulks to shredders, such as Lewis Salvage's auto shredder in Rochester. Small motors that are not pulled go into the shredder with the body, and their magnets end up in the shredded steel.",
+  "PADNOS's Elkhart and Buchanan yards buy catalytic converters, which go to refiners for platinum, palladium and rhodium. Industrial converter recycling is mostly smelting aimed at those three metals; a 2024 Fraunhofer paper proposes adding an acid-leach step to recover the cerium, and got 63% of it back in the lab.",
+]
+sources = [
+  "https://padnos.com/locations/padnos-elkhart-recycling-center/",
+  "https://padnos.com/?p=953",
+  "https://publica.fraunhofer.de/handle/publica/464419",
+]
+
+[[entry]]
+section = "scrap"
+title = "Hard drives and electronics"
+elements = ["neodymium", "praseodymium"]
+files = ["green-earth-electronics-recycling--st-joseph--4200", "lewis-salvage--warsaw--1961", "padnos-dowagiac-recycling-center--dowagiac--30750", "recycling-works--elkhart--605"]
+facts = [
+  "Every spinning hard drive holds NdFeB magnets with little or no dysprosium. Green Earth Electronics Recycling in St. Joseph shreds hard drives on site and sends the fragments to downstream recyclers, where they are melted for their metals.",
+  "Shredding keeps the data safe but mixes the magnet into the metal fraction, where its rare earths are lost.",
+]
+sources = [
+  "https://www.greenearth1.com/on-site-hard-drive-shredding",
+  "https://www.energy.gov/sites/default/files/2022-02/Neodymium%20Magnets%20Supply%20Chain%20Report%20-%20Final.pdf",
+]
+
+[[entry]]
+section = "scrap"
+title = "Where rare earths are recovered: Indiana, outside the region"
+elements = ["neodymium", "praseodymium", "dysprosium", "terbium"]
+files = []
+facts = [
+  "USGS reports that only limited quantities of rare earths, and small quantities of the heavy ones (dysprosium, terbium), are recovered in the U.S., from permanent magnets, batteries and lamps. DOE notes that cerium and lanthanum are unlikely to be worth recovering.",
+  "ReElement Technologies has shipped pilot rare-earth oxides from a plant in Noblesville and was remodeling a larger complex in Marion, Indiana, expected to start up in early 2026. USGS reports that in 2025 the Department of War lent $80 million to a recycler in Marion to recover rare earths, including terbium and dysprosium. In November 2025 the electronics recycler ERI agreed to supply ReElement with end-of-life magnet material.",
+  "Magnets kept whole, for example from motors and drives taken apart before shredding, are the feedstock such a plant needs; no yard in the region says it collects them.",
+]
+sources = [
+  "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+  "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths-heavy.pdf",
+  "https://resource-recycling.com/e-scrap/2025/11/26/eri-and-reelement-partner-on-rare-earth-magnet-recovery/",
+]

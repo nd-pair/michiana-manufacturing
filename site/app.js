@@ -414,6 +414,14 @@ function renderWaste(){const el=document.getElementById("waste"),note=document.g
   if(st.wsv==="rec"){const rows=C.filter(c=>c.sector===RECYC).map(c=>({...c,rec:c.recovers.join(", ")}));
     el.innerHTML=`<p class="mm-fedsum"><b>${rows.length}</b> recyclers on the map: scrap yards, auto recyclers, secondary metal processors and e-waste and battery recyclers. They are resource providers, shown on the map in their own color but not counted as manufacturers.</p>`
       +sortTable("wrec",[{key:"name",label:"Recycler",cell:r=>`<b><button type="button" class="mm-link" data-sel="${r.id}">${esc(r.name)}</button></b>`},{key:"city",label:"City"},{key:"rec",label:"Recovers"},{key:"emp",label:"Employees",num:true,cell:r=>r.emp?r.emp.toLocaleString():"–"}],rows);return}
+  if(st.wsv==="ree"){const R=WS.ree||{},E=R.entry||[],src=(u,i)=>`<a href="${esc(u)}" rel="noopener">${i+1}</a>`,
+      co=id=>byId[id]?`<button type="button" class="mm-link" data-sel="${id}">${esc(byId[id].name)}</button>`:"",
+      blk=e=>`<div class="mm-site"><h4 class="mm-reeh">${esc(e.title)}</h4><p class="mm-count">${esc(e.elements.join(", "))}${e.companies.length?" · "+e.companies.map(co).join(", "):""}</p><ul>${e.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
+        <p class="mm-wnote">Sources (checked ${esc(R.checked||"")}): ${e.sources.map(src).join(" · ")}</p></div>`,
+      sec=(k,t)=>`<h3 class="mm-wh" style="margin-top:16px">${t}</h3>`+E.filter(e=>e.section===k).map(blk).join("");
+    el.innerHTML=`<p class="mm-fedsum">${esc(R.intro||"")} <small class="mm-mut">Sources: ${(R.intro_sources||[]).map(src).join(" · ")}</small></p>`
+      +sec("products","Where they show up in local products")+sec("scrap","Where they go as scrap")
+      +`<p class="mm-wnote">No public data measures rare earths in the region's scrap: EPA's Toxics Release Inventory and Biennial Report do not list them, so this view is written by hand from company websites and federal reports (data/rare_earth_magnets.toml). Click a company to find it on the map.</p>`;return}
   el.innerHTML=WS.sites.map(s=>`<div class="mm-site"><h3 class="mm-wh">${esc(s.name)}</h3><p class="mm-count">${esc(s.city)} · ${esc(s.kind)} · may hold: ${esc(s.materials.join(", "))}</p><ul>${s.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
     <p class="mm-wnote">Sources (checked ${esc(s.checked)}): ${s.sources.map((u,i)=>`<a href="${esc(u)}" rel="noopener">${i+1}</a>`).join(" · ")}</p></div>`).join("")||`<p class="mm-count">No sites listed.</p>`}
 function renderQcew(){const el=document.getElementById("qcew");document.querySelectorAll("[data-qv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.qv===st.qv)));
