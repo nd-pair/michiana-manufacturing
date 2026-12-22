@@ -204,6 +204,10 @@ Without WebGL the map shows a notice and everything else still works. The page c
   and NAICS, `data/critical_materials.toml`, with the USGS 2025 and DOE lists; click to filter),
   the recyclers, coal ash at NIPSCO's Michigan City station (`data/waste_sites.toml`, by hand), and where
   rare-earth magnets show up in local products and scrap (`data/rare_earth_magnets.toml`, by hand, sourced).
+  TRI metal waste is split into recycling on site and shipped off site, and every off-site shipment is
+  listed with its receiving facility and EPA handling code (Envirofacts per-report tables) in the
+  *Where it goes* view and on company cards; clicking a metal in *By metal* shows the companies whose
+  reported waste contains it on the map.
   `scripts/pull_waste.py` → `data/waste.json` (EPA, no key; `--rematch` only re-matches plants to
   company files). EPA records filed under another name or address are matched by hand in
   `data/waste_matches.toml`; a plant that reported and has closed since is listed as closed. Each run
@@ -366,6 +370,11 @@ never removed automatically.
 It needs an Anthropic API key in the repository secret `ANTHROPIC_API_KEY` (best a key from a
 Console workspace with its own monthly spend limit); without it the step is skipped. Try it locally
 with `python3 scripts/review_llm.py --dry-run`, which shows the plan without calling the API.
+
+## Exploring with an AI agent
+
+The page invites visitors to point their own coding agent at this repository, to explore the data
+and to propose corrections as pull requests. [`AGENTS.md`](AGENTS.md) gives an agent its bearings.
 
 ## Building locally
 

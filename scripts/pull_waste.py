@@ -15,6 +15,11 @@ file on the map (a review list for adding plants or restoring renamed ones).
   surface water and sent to sewer treatment plants (POTWs). TRI covers plants with 10 or more employees in listed
   industries that handle a listed chemical above a threshold; it does not list rare earths,
   lithium, gallium, germanium, tungsten, tantalum or titanium metal.
+- TRI per-report tables (Envirofacts tri_transfer_qty and tri_off_site_transfer_location), for each
+  metal report above: every off-site shipment, with the receiving facility and EPA's handling code
+  (metals recovery, broker for recycling, landfill, ...), so the page can say where the metal goes.
+  Recycling on site is kept apart from recycling off site: a mill that remelts the scrap it buys
+  reports that scrap as waste recycled on site.
 - RCRA Biennial Report (Envirofacts table br_reporting), the latest cycle: hazardous waste streams
   of large-quantity generators in the region that carry metals (EPA waste codes for plating
   sludge, steel-mill dust, pickle liquor and toxic metals, or a description naming a metal,
@@ -25,7 +30,8 @@ Each plant is matched to a company file on the map by hand (data/waste_matches.t
 address and city, then by name and city. Each
 dataset is independent; one that fails keeps its part of the previous file.
 """
-import csv, datetime, io, json, math, os, re, sys, urllib.request
+import csv, datetime, io, json, math, os, re, sys, time, urllib.error, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 import tomllib
 from common import P, COUNTIES, companies, matcher, norm
@@ -36,6 +42,21 @@ UA = {"User-Agent": "michiana-manufacturing/1.0 (github.com/nd-pair/michiana-man
 TRI = "https://data.epa.gov/efservice/downloads/tri/mv_tri_basic_download/%d_%s/csv"
 BR = "https://data.epa.gov/efservice/br_reporting/county_code/%s/report_cycle/%d/JSON"
 ABBR = {"18": "IN", "26": "MI"}
+EF = "https://data.epa.gov/efservice/%s/doc_ctrl_num/%s/JSON"
+# TRI off-site waste management codes (Form R section 6.2): [what happened, in plain words]; grouped as EPA's
+# basic data file groups them: recycled, energy recovery, treated, or disposed of / released
+MCODES = {
+    "M20": ["recycled", "solvent recovery"], "M24": ["recycled", "metals recovery"], "M26": ["recycled", "other reuse or recovery"],
+    "M28": ["recycled", "acid regeneration"], "M93": ["recycled", "broker, for recycling"],
+    "M56": ["energy", "energy recovery"], "M92": ["energy", "broker, for energy recovery"],
+    "M40": ["treated", "solidification or stabilization"], "M50": ["treated", "incineration"], "M54": ["treated", "incineration"],
+    "M61": ["treated", "wastewater treatment"], "M69": ["treated", "other treatment"], "M95": ["treated", "broker, for treatment"],
+    "M10": ["disposed", "storage only"], "M41": ["disposed", "solidification or stabilization"], "M62": ["disposed", "wastewater treatment"],
+    "M63": ["disposed", "surface impoundment"], "M64": ["disposed", "landfill"], "M65": ["disposed", "hazardous-waste landfill"],
+    "M66": ["disposed", "hazardous-waste surface impoundment"], "M67": ["disposed", "surface impoundment"], "M71": ["disposed", "underground injection"],
+    "M72": ["disposed", "land disposal"], "M73": ["disposed", "land treatment"], "M79": ["disposed", "land disposal"],
+    "M81": ["disposed", "underground injection"], "M82": ["disposed", "underground injection"], "M90": ["disposed", "other off-site management"],
+    "M94": ["disposed", "broker, for disposal"], "M99": ["disposed", "unknown"]}
 # EPA hazardous waste codes whose streams carry recoverable metals
 METAL_CODES = {
     "F006": "electroplating wastewater sludge", "F007": "spent plating bath (cyanide)", "F008": "plating bath residue (cyanide)",
@@ -136,20 +157,91 @@ def tri(find):
             energy = num(col(r, "8.2 - ENERGY RECOVER ON")) + num(col(r, "8.3 - ENERGY RECOVER OF"))
             treated = num(col(r, "8.6 - TREATMENT ON SITE")) + num(col(r, "8.7 - TREATMENT OFF SITE"))
             disposed = sum(num(col(r, k)) for k in ("8.1A - ON-SITE CONTAINED", "8.1B - ON-SITE OTHER", "8.1C - OFF-SITE CONTAIN", "8.1D - OFF-SITE OTHER R"))
-            m = p["metals"].setdefault(metal_name(col(r, "CHEMICAL")), [0, 0, 0, 0])   # recycled, treated or burned, disposed or released, total
+            metal = metal_name(col(r, "CHEMICAL"))
+            m = p["metals"].setdefault(metal, [0, 0, 0, 0])   # recycled, treated or burned, disposed or released, total
             for i, v in enumerate((recycled, treated + energy, disposed, recycled + treated + energy + disposed)):
                 m[i] += v
+            p.setdefault("onsite", {})[metal] = p.get("onsite", {}).get(metal, 0) + num(col(r, "8.4 - RECYCLING ON SITE"))
+            p.setdefault("_docs", []).append((metal, col(r, "DOC_CTRL_NUM")))
     out = []
     for p in plants.values():
         p["metals"] = {k: [round(x) for x in v] for k, v in sorted(p["metals"].items()) if v[3] > 0}
         p["water"] = {k: [round(x, 1) for x in v] for k, v in sorted(p["water"].items()) if v[0] + v[1] > 0}
+        p["onsite"] = {k: round(v) for k, v in sorted(p.get("onsite", {}).items()) if k in p["metals"] and v >= 0.5}
         if p["metals"] or p["water"]:
             p["company"] = find(p["name"], p["street"], p["city"], p["lat"], p["lon"], p["trifd"])
             out.append(p)
     out.sort(key=lambda p: (-sum(v[3] for v in p["metals"].values()), -sum(v[0] + v[1] for v in p["water"].values())))
-    return {"year": year, "units": "pounds a year; per metal: recycled, treated or burned for energy, disposed of or released, total; "
+    receivers = shipments(out, find)
+    return {"year": year, "receivers": receivers, "mcodes": MCODES, "units": "pounds a year; per metal: recycled, treated or burned for energy, disposed of or released, total; "
                                    "per chemical in water: to surface water, to sewer treatment plants",
             "facilities": out}
+
+def _ef(table, doc):
+    for i in range(6):
+        try:
+            v = json.loads(get(EF % (table, doc), timeout=60))
+            if isinstance(v, list):
+                return v
+        except urllib.error.HTTPError as e:   # Envirofacts answers 429 when asked too fast: back off longer
+            time.sleep((15 if e.code == 429 else 3) * (i + 1))
+            continue
+        except Exception:
+            pass
+        time.sleep(3 * (i + 1))
+    return None
+
+def shipments(plants, find):
+    """Every off-site shipment in the plants' metal reports: p["shipped"] = [[metal, code, pounds, receiver key], ...],
+    largest first, and the receiving facilities {key: {name, street, city, state, zip, where, company}}; `where` is
+    "region" for a receiver in the region's ZIP codes, else its state. Envirofacts answers one report per request
+    and drops connections, so requests run in parallel with retries; a plant whose reports could not all be read
+    keeps its shipments from the previous pull and is marked shipped_incomplete."""
+    try:
+        old = {f["trifd"]: f for f in json.load(open(P("data", "waste.json")))["tri"]["facilities"]}
+    except Exception:
+        old = {}
+    zips = json.load(open(P("data", "region_zips.json")))["zips"]
+    docs = sorted({d for p in plants for _, d in p.get("_docs", [])})
+    with ThreadPoolExecutor(4) as ex:
+        qty = dict(zip(docs, ex.map(lambda d: _ef("tri_transfer_qty", d), docs)))
+        loc = dict(zip(docs, ex.map(lambda d: _ef("tri_off_site_transfer_location", d), docs)))
+    receivers, failed = {}, 0
+    for p in plants:
+        docs_p = p.pop("_docs", [])
+        if any(qty[d] is None or loc[d] is None for _, d in docs_p):
+            failed += 1
+            p["shipped"] = (old.get(p["trifd"]) or {}).get("shipped", [])
+            p["shipped_incomplete"] = True
+            continue
+        ship = {}
+        for metal, d in docs_p:
+            where = {l["transfer_loc_num"]: l for l in loc[d]}
+            for q in qty[d]:
+                code, lb = q.get("type_of_waste_management") or "", q.get("total_transfer") or 0
+                if code not in MCODES or lb <= 0 or q["transfer_loc_num"] not in where:
+                    continue
+                l = where[q["transfer_loc_num"]]
+                key = l.get("epa_registry_id") or "|".join((l.get("off_site_name") or "", l.get("city_name") or "", l.get("state_abbr") or ""))
+                if key not in receivers:
+                    z, stt = (l.get("zip_code") or "")[:5], l.get("state_abbr") or ""
+                    city = (l.get("city_name") or "").title()
+                    receivers[key] = {"name": titlecase(l.get("off_site_name") or ""), "street": (l.get("off_site_street_address") or "").title(),
+                                      "city": city, "state": stt, "zip": z, "where": "region" if z in zips else stt,
+                                      "company": find(l.get("off_site_name") or "", l.get("off_site_street_address") or "", city) if z in zips else None}
+                ship[(metal, code, key)] = ship.get((metal, code, key), 0) + lb
+        p["shipped"] = sorted(([m, c, round(v), k] for (m, c, k), v in ship.items() if v >= 0.5), key=lambda x: -x[2])
+    print("tri: shipments read for %d of %d plants%s" % (len(plants) - failed, len(plants), "; the rest keep the previous pull" if failed else ""))
+    if failed:   # keep the receivers the previous pull named
+        try:
+            prev = json.load(open(P("data", "waste.json")))["tri"].get("receivers", {})
+            for p in plants:
+                for _, _, _, k in p.get("shipped", []):
+                    if k not in receivers and k in prev:
+                        receivers[k] = prev[k]
+        except Exception:
+            pass
+    return receivers
 
 def rcra(find):
     cycle = datetime.date.today().year - 1
@@ -277,6 +369,9 @@ def main():
     if "--rematch" in sys.argv:
         for f in (out.get("tri") or {}).get("facilities", []):
             f["company"] = find(f["name"], f["street"], f["city"], f["lat"], f["lon"], f["trifd"])
+        for r in ((out.get("tri") or {}).get("receivers") or {}).values():
+            if r.get("where") == "region":
+                r["company"] = find(r["name"], r["street"], r["city"])
         for h in (out.get("rcra") or {}).get("handlers", []) + (out.get("rcra") or {}).get("aqueous", []):
             h["company"] = find(h["name"], h["street"], h["city"], epa_id=h["id"])
         json.dump(out, open(path, "w"), indent=1, sort_keys=True)

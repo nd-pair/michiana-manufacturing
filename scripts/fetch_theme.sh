@@ -25,7 +25,7 @@ tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 auth=()
 [ -n "${GITHUB_TOKEN:-}" ] && auth=(-H "Authorization: Bearer $GITHUB_TOKEN")
-curl -fsSL "${auth[@]}" \
+curl -fsSL ${auth[@]+"${auth[@]}"} \
   "https://github.com/$REPO/archive/refs/tags/$VERSION.tar.gz" -o "$tmp/theme.tgz"
 rm -rf "$DEST"
 mkdir -p "$DEST"

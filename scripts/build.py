@@ -298,12 +298,13 @@ def main():
     # company likely works with (inferred from products and NAICS, data/critical_materials.toml)
     waste, crit = sidecar("waste.json"), load_toml(P("data", "critical_materials.toml"))
     from import_hifld import titlecase
-    wtri, wrcra = {}, {}
+    wtri, wrcra, wship = {}, {}, {}
     for f in (waste.get("tri") or {}).get("facilities", []):
         if f.get("company"):
             m = wtri.setdefault(f["company"], {})
             for k, v in f["metals"].items():
                 m[k] = [a + b for a, b in zip(m.get(k, [0, 0, 0, 0]), v)]
+            wship.setdefault(f["company"], []).extend(f.get("shipped", []))
     for h in (waste.get("rcra") or {}).get("handlers", []):
         if h.get("company"):
             wrcra.setdefault(h["company"], []).extend(h["streams"])
@@ -356,7 +357,8 @@ def main():
         o["aqueous"] = {"tri": dict(sorted((t or {}).items(), key=lambda kv: -sum(kv[1]))[:5]), "rcra": aq_streams(r, 4)} if t or r else None
     for o in companies:
         t, r = wtri.get(o["id"]), sorted(wrcra.get(o["id"], []), key=lambda s: -s["tons"])[:5]
-        o["waste"] = {"tri": t or {}, "rcra": [{k: s[k] for k in ("description", "codes", "tons", "managed")} for s in r]} if t or r else None
+        o["waste"] = {"tri": t or {}, "rcra": [{k: s[k] for k in ("description", "codes", "tons", "managed")} for s in r],
+                      "ship": sorted(wship.get(o["id"], []), key=lambda x: -x[2])[:6]} if t or r else None
         text = " ".join(o["tags"] + [o["blurb"]]).lower()
         o["mat"] = [] if o["kind"] != "company" or o["sector"] == RECYCLING else \
             [m["group"] for m in crit["material"] if any(o["naics"].startswith(p) for p in m["naics"]) or any(k in text for k in m["keywords"])]
@@ -367,8 +369,11 @@ def main():
         "usgs": crit["lists"]["usgs"], "doe": crit["lists"]["doe_energy"], "alias": crit["lists"].get("tri_alias", {}),
         "usgsSource": crit["lists"]["usgs_source"], "doeSource": crit["lists"]["doe_source"],
         "materials": [{k: m[k] for k in ("group", "materials", "note")} for m in crit["material"]],
-        "tri": [{"name": titlecase(f["name"]), "city": f["city"], "company": co(f.get("company")), "closed": closed_on.get(f.get("company")), "metals": f["metals"]}
+        "tri": [{"name": titlecase(f["name"]), "city": f["city"], "company": co(f.get("company")), "closed": closed_on.get(f.get("company")), "metals": f["metals"],
+                 "onsite": f.get("onsite", {}), "ship": f.get("shipped", []), "inc": bool(f.get("shipped_incomplete"))}
                 for f in (waste.get("tri") or {}).get("facilities", [])],
+        "triRecv": {k: {**r, "company": co(r.get("company"))} for k, r in ((waste.get("tri") or {}).get("receivers") or {}).items()},
+        "mcodes": (waste.get("tri") or {}).get("mcodes", {}),
         "rcra": [{"name": titlecase(h["name"]), "city": h["city"], "company": co(h.get("company")), "closed": closed_on.get(h.get("company")), "tons": h["tons"],
                   "streams": [{k: s[k] for k in ("description", "codes", "tons", "managed")} for s in h["streams"][:4]]}
                  for h in (waste.get("rcra") or {}).get("handlers", [])],
