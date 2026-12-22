@@ -42,7 +42,7 @@ const RAD=Math.PI/180;
 function km(aLat,aLon,bLat,bLon){const dLa=(bLat-aLat)*RAD,dLo=(bLon-aLon)*RAD;const s=Math.sin(dLa/2)**2+Math.cos(aLat*RAD)*Math.cos(bLat*RAD)*Math.sin(dLo/2)**2;return 12742*Math.asin(Math.sqrt(s))}
 const center=()=>{const c=st.sel&&byId[st.sel];return c?{lat:c.lat,lon:c.lon,name:c.name}:{lat:DATA.landmark.lat,lon:DATA.landmark.lon,name:"the campus"}};
 const matchSec=c=>!st.sec.size||st.sec.has(c.sector), matchTag=c=>!st.tag.size||c.tags.some(t=>st.tag.has(t)), matchCap=c=>!st.cap.size||c.caps.some(k=>st.cap.has(k));
-const matchFed=c=>!st.fed||!!c.federal, matchFda=c=>!st.fda||!!c.fda, matchWaste=c=>!st.wst||!!c.waste, matchNd=c=>!st.nd||!!c.nd, matchMat=c=>!st.mat.size||c.mat.some(k=>st.mat.has(k));
+const matchFed=c=>!st.fed||!!c.federal, matchFda=c=>!st.fda||!!c.fda, matchWaste=c=>!st.wst||!!c.waste, matchNd=c=>!st.nd||!!c.nd, ndRow=x=>!st.nd||!!(x.company&&byId[x.company]&&byId[x.company].nd), ndF=a=>st.nd?a.filter(ndRow):a, matchMat=c=>!st.mat.size||c.mat.some(k=>st.mat.has(k));
 let _ctr=center();const matchRad=c=>!st.radius||km(_ctr.lat,_ctr.lon,c.lat,c.lon)<=st.radius;
 const HUM=DATA.humanoid||{groups:[],components:[],funding:{},progress:{}},HCOMP=Object.fromEntries(HUM.components.map(c=>[c.id,c])),HGROUP=Object.fromEntries(HUM.groups.map(g=>[g.id,g]));
 const matchHum=c=>{if(!st.hum)return true;const [t,k]=st.hum.split(":");return t==="g"?c.hum.some(x=>HCOMP[x]&&HCOMP[x].group===k):c.hum.includes(k)};
@@ -333,10 +333,11 @@ const WS=Object.assign({tri:[],rcra:[],materials:[],usgs:[],doe:[],alias:{},code
 const critOf=m=>{const k=(WS.alias[m.toLowerCase()]||m.toLowerCase());return WS.usgs.includes(k)?(WS.doe.includes(k)?"USGS, DOE":"USGS"):WS.doe.includes(k)?"DOE":""};
 const critTag=m=>{const k=critOf(m);return k?` <small class="mm-crit" title="on the ${k} critical list">critical</small>`:""};
 const lb=v=>v>=1e6?(v/1e6).toFixed(1)+" M lb":Math.round(v).toLocaleString()+" lb";
-const pct=(a,b)=>b?Math.round(100*a/b)+"%":"–";
+const pct=(a,b)=>{if(!b)return "–";const v=100*a/b,k=Math.round(v);return (k===100&&a<b)||(k===0&&a>0)?(v>99.9?">99.9":v<0.1?"<0.1":v.toFixed(1))+"%":k+"%"};
 const coName=x=>(x.company&&byId[x.company]?`<button type="button" class="mm-link" data-sel="${x.company}">${esc(byId[x.company].name)}</button>`:esc(x.name))+(x.closed?` <small class="mm-mut">closed ${esc(x.closed)}</small>`:"");
 const ND=DATA.nd||{off:[],open:[]};
 function ndNote(){const el=document.getElementById("ndnote");if(!el)return;el.hidden=!st.nd;if(!st.nd)return;const n=C.filter(c=>c.nd).length;
+  if(st.tab==="occupations"||st.tab==="outlook"){el.innerHTML=`Notre Dame relationship filter is on. This tab shows region-wide statistics (BLS, Census, BEA, O*NET), which are not reported by company, so the filter does not change it.`;return}
   el.innerHTML=`Showing the <b>${n}</b> sites of the ${ND.linked} organizations on the map where Notre Dame (iNDustry Labs) has a relationship at the senior leadership level (list of ${esc(ND.updated)}). Working relationships below that level reach many more companies.${ND.off.length?` <details style="margin-top:6px;font-size:inherit"><summary style="font-size:inherit;cursor:pointer">${ND.off.length} more on the list are not on the map</summary>${ND.off.map(o=>`${esc(o.name)} <small class="mm-mut">${esc(o.why)}</small>`).join("; ")}</details>`:""}`}
 function wasteCard(c){let h="";const w=c.waste;
   if(w&&Object.keys(w.tri).length){h+=`<div class="k">Metal waste reported to EPA (TRI ${WS.triYear})</div>`+Object.entries(w.tri).sort((a,b)=>b[1][3]-a[1][3]).map(([m,v])=>`${esc(m)}${critTag(m)}: ${lb(v[3])}, ${pct(v[0],v[3])} recycled`).join("<br>")}
@@ -352,18 +353,19 @@ function wasteCard(c){let h="";const w=c.waste;
     h+=`<div class="k">Critical materials it likely works with (inferred)</div>${esc(ms.join(", "))}<div class="mm-note">From its products and industry code (${esc(c.mat.join("; ").toLowerCase())}), not from a measured waste stream.</div>`}
   return h}
 const mgal=v=>v>=1e9?(v/1e9).toFixed(1)+" billion gal":v>=1e6?(v/1e6).toFixed(v>=1e8?0:1)+" million gal":Math.round(v).toLocaleString()+" gal";
-function withdrawalsSection(){const W=WS.withdrawals;if(!W.length)return "";const ys=[...new Set(W.flatMap(f=>Object.keys(f.years)))].sort().reverse().slice(0,3);
+function withdrawalsSection(){const W=ndF(WS.withdrawals);if(!W.length)return "";const ys=[...new Set(W.flatMap(f=>Object.keys(f.years)))].sort().reverse().slice(0,3);
   const rows=W.map(f=>({...f,...Object.fromEntries(ys.map((y,i)=>["y"+i,f.years[y]??null])),src:[f.wells?f.wells+(f.wells>1?" wells":" well"):"",f.intakes?f.intakes+(f.intakes>1?" intakes":" intake")+(f.water.length?" ("+f.water.join(", ")+")":""):""].filter(Boolean).join(", ")}));
   const tot=rows.reduce((a,r)=>a+(r.y0||0),0);
   return `<h3 class="mm-wh" style="margin-top:16px">Water withdrawals</h3><p class="mm-count">${W.length} industrial facilities in the Indiana counties registered with the state as able to pump 100,000 gallons a day or more reported <b>${mgal(tot)}</b> in ${ys[0]} (Indiana DNR). Water taken in, not wastewater; for a plant without a discharge permit most of it leaves through the sewer. Gravel pits and other non-manufacturers are listed without a link.</p>`
     +sortTable("wwd",[{key:"name",label:"Facility",cell:r=>`<b>${coName(r)}</b>`},{key:"county",label:"County"},...ys.map((y,i)=>({key:"y"+i,label:y,num:true,cell:r=>r["y"+i]!=null?mgal(r["y"+i]):"–"})),{key:"src",label:"Source"}],rows)}
 const t1=v=>v.toLocaleString(undefined,{maximumFractionDigits:1});
-function manifestsSection(){const R=WS.manifests.map(g=>({...g,total:g.water+g.acid,main:g.streams.map(s=>s[0]).join(" ")}));if(!R.length)return "";const [n,w,a,nh]=WS.emAll;
+function manifestsSection(){const R=ndF(WS.manifests).map(g=>({...g,total:g.water+g.acid,main:g.streams.map(s=>s[0]).join(" ")}));if(!R.length)return "";
+  const sum=k=>Math.round(R.reduce((a,g)=>a+g[k],0)),[n,w,a,nh]=st.nd?[R.length,sum("water"),sum("acid"),sum("nonhaz")]:WS.emAll;
   return `<h3 class="mm-wh" style="margin-top:16px">Liquid waste shipped on manifests</h3><p class="mm-count">Every shipment of hazardous waste travels with a manifest, from small shops as well as large plants, and many shippers manifest non-hazardous liquids too. In ${WS.emYear}, <b>${n}</b> sites in the region shipped <b>${a.toLocaleString()} t</b> of acids, caustics and plating or etching liquids and <b>${w.toLocaleString()} t</b> of water-based waste (rinse and wash water, coolant, parts-washer solution); ${nh.toLocaleString()} t of it was manifested as non-hazardous. Sites that shipped at least a ton, or that are on the map, are listed; "small generator" marks those not in the Biennial Report.</p>`
     +sortTable("wem",[{key:"name",label:"Site",cell:r=>`<b>${coName(r)}</b>${r.br?"":` <small class="mm-mut">small generator</small>`}`},{key:"city",label:"City"},
       {key:"acid",label:"Acids & caustics, t",num:true,cell:r=>r.acid?t1(r.acid):"–"},{key:"water",label:"Water-based, t",num:true,cell:r=>r.water?t1(r.water):"–"},
       {key:"main",label:"Largest streams",cell:r=>r.streams.map(([d,k,t,nh])=>`${esc(d.toLowerCase().slice(0,70))} <small class="mm-mut">${t1(t)} t${nh?", non-hazardous":""}</small>`).join("<br>")+(r.to.length?`<br><small class="mm-mut">→ ${esc(r.to.map(x=>x[0]).join("; "))}</small>`:"")}],R)}
-function permitsSection(){const P=WS.permits,K={discharge:"Discharge",sewer:"Sewer use",stormwater:"Stormwater"},n=k=>P.filter(p=>p.kind===k).length,rows=P.filter(p=>p.kind===st.wpk).map(p=>({...p,main:p.lb.map(([k])=>k).join(", ")}));
+function permitsSection(){const P=ndF(WS.permits),K={discharge:"Discharge",sewer:"Sewer use",stormwater:"Stormwater"},n=k=>P.filter(p=>p.kind===k).length,rows=P.filter(p=>p.kind===st.wpk).map(p=>({...p,main:p.lb.map(([k])=>k).join(", ")}));
   return `<h3 class="mm-wh">Water permits</h3><p class="mm-count">Clean Water Act permits in effect for plants in the region (EPA ECHO): <b>${n("discharge")}</b> to discharge wastewater to a river or ditch, with flow and pollutant loads from their ${WS.dmrYear||""} discharge reports; <b>${n("sewer")}</b> sewer-use permits for plants whose wastewater a city sewer plant takes; <b>${n("stormwater")}</b> industrial stormwater permits.</p>
     <div class="mm-segbar"><div class="mm-seg" role="group" aria-label="Permit type">${Object.entries(K).map(([k,l])=>`<button type="button" data-wpk="${k}" aria-pressed="${st.wpk===k}">${l} · ${n(k)}</button>`).join("")}</div></div>`
     +sortTable("wper",[{key:"name",label:"Plant",cell:r=>`<b>${coName(r)}</b>`},{key:"city",label:"City"},{key:"id",label:"Permit",cell:r=>`<small class="mm-mut">${esc(r.id)}</small>`},
@@ -372,8 +374,8 @@ function permitsSection(){const P=WS.permits,K={discharge:"Discharge",sewer:"Sew
     +(st.wpk==="sewer"?`<p class="mm-wnote">Only sewer-use permits that the issuer enters in EPA's system: Michigan City, La Porte, Plymouth, Bremen and Goshen, and those IDEM issues itself in towns without their own program. South Bend, Elkhart, Mishawaka and Warsaw issue their own and do not report them to EPA; their plants are not listed here. A sewer-use permit carries no public discharge reports.</p>`:"")}
 function renderWaste(){const el=document.getElementById("waste"),note=document.getElementById("wastenote");if(!el)return;
   document.querySelectorAll("[data-wsv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.wsv===st.wsv)));
-  const T=WS.tri,tot=T.reduce((a,f)=>a+Object.values(f.metals).reduce((s,v)=>s+v[3],0),0),rec=T.reduce((a,f)=>a+Object.values(f.metals).reduce((s,v)=>s+v[0],0),0);
-  note.textContent=`EPA TRI ${WS.triYear||"–"}, RCRA ${WS.rcraCycle||"–"}, region-wide`;
+  const T=ndF(WS.tri),tot=T.reduce((a,f)=>a+Object.values(f.metals).reduce((s,v)=>s+v[3],0),0),rec=T.reduce((a,f)=>a+Object.values(f.metals).reduce((s,v)=>s+v[0],0),0);
+  note.textContent=`EPA TRI ${WS.triYear||"–"}, RCRA ${WS.rcraCycle||"–"}, ${st.nd?"Notre Dame companies only":"region-wide"}`;
   if(st.wsv==="metal"){const by={};T.forEach(f=>Object.entries(f.metals).forEach(([m,v])=>{const r=by[m]||(by[m]={metal:m,plants:0,total:0,rec:0,notrec:0,top:null,topv:0});r.plants++;r.total+=v[3];r.rec+=v[0];const nr=v[3]-v[0];r.notrec+=nr;if(nr>r.topv){r.topv=nr;r.top=f}}));
     const rows=Object.values(by).map(r=>({...r,share:r.total?r.rec/r.total:null,crit:critOf(r.metal)}));
     el.innerHTML=`<p class="mm-fedsum">In ${WS.triYear}, <b>${T.length}</b> plants in the region reported <b>${lb(tot)}</b> of metal in their production waste to EPA's Toxics Release Inventory; <b>${pct(rec,tot)}</b> was recycled. The other <b>${lb(tot-rec)}</b> was treated, burned for energy, disposed of or released: that is the share a new recovery process could go after.</p>`
@@ -387,12 +389,13 @@ function renderWaste(){const el=document.getElementById("waste"),note=document.g
       +sortTable("wsrc",[{key:"name",label:"Plant",cell:r=>`<b>${coName(r)}</b>`},{key:"city",label:"City"},{key:"notrec",label:"Not recycled",num:true,cell:r=>lb(r.notrec)},
         {key:"share",label:"Of its metal waste",num:true,cell:r=>Math.round(100*r.share)+"%"},{key:"total",label:"All metal waste",num:true,cell:r=>lb(r.total)},
         {key:"topm",label:"Main metals not recycled",cell:r=>r.top.map(([m,x])=>`${esc(m)}${critTag(m)} <small class="mm-mut">${lb(x[3]-x[0])}</small>`).join(", ")}],rows);return}
-  if(st.wsv==="haz"){const R=WS.rcra,t=R.reduce((a,h)=>a+h.tons,0);
+  if(st.wsv==="haz"){const R=ndF(WS.rcra),t=R.reduce((a,h)=>a+h.tons,0);
     el.innerHTML=`<p class="mm-fedsum">In ${WS.rcraCycle}, <b>${R.length}</b> sites in the region reported <b>${Math.round(t).toLocaleString()} tons</b> of hazardous waste that carries metals to EPA's Biennial Report: plating sludge, furnace dust, spent pickle liquor and other streams with chromium, lead, nickel, zinc or silver.</p>`
       +sortTable("whz",[{key:"name",label:"Site",cell:r=>`<b>${coName(r)}</b>`},{key:"city",label:"City"},{key:"tons",label:"Tons",num:true,cell:r=>r.tons.toLocaleString()},
         {key:"main",label:"Largest streams",cell:r=>r.streams.slice(0,2).map(s=>`${esc(s.description.toLowerCase().slice(0,60))}${s.codes.length?` <small class="mm-mut" title="${esc(s.codes.map(k=>k+": "+(WS.codes[k]||"")).join("; "))}">${esc(s.codes.join(", "))}</small>`:""} <small class="mm-mut">${s.tons.toLocaleString()} t${s.managed.length?", "+esc(s.managed.join(", ")):""}</small>`).join("<br>")}],R)
       +`<p class="mm-wnote">Large-quantity generators report every other year. Streams are kept when their EPA waste code marks a metal (D004–D011, F006–F009, F019, K061, K062, K069) or their description names one; hover a code for its meaning. Tons are as generated, including water.</p>`;return}
-  if(st.wsv==="aq"){const W=WS.water.map(f=>({...f,total:f.surface+f.sewer})),A=WS.aqueous,R=WS.receivers,
+  if(st.wsv==="aq"){const W=ndF(WS.water).map(f=>({...f,total:f.surface+f.sewer})),A=ndF(WS.aqueous),
+      R=st.nd?WS.receivers.map(r=>{const b=(r.by||[]).filter(([k])=>byId[k]&&byId[k].nd);return {...r,tons:Math.round(10*b.reduce((a,[,t])=>a+t,0))/10,plants:b.length}}).filter(r=>r.tons>0).sort((a,b)=>b.tons-a.tons):WS.receivers,
       ws=W.reduce((a,f)=>a+f.surface,0),wp=W.reduce((a,f)=>a+f.sewer,0),at=A.reduce((a,h)=>a+h.tons,0),
       out=R.filter(r=>r.id&&!/, (IN|MI)$/.test(r.place)).reduce((a,r)=>a+r.tons,0),onsite=R.filter(r=>!r.id).reduce((a,r)=>a+r.tons,0);
     el.innerHTML=`<p class="mm-fedsum">Liquid waste streams and the permits that govern them, from EPA data. In ${WS.triYear}, <b>${W.length}</b> plants reported <b>${lb(wp)}</b> of listed chemicals sent to city sewer plants and <b>${lb(ws)}</b> discharged to rivers and streams (Toxics Release Inventory). In ${WS.rcraCycle}, <b>${A.length}</b> sites reported <b>${Math.round(at).toLocaleString()} tons</b> of hazardous wastewater, mostly spent acids, caustic baths and rinse water (Biennial Report); <b>${Math.round(onsite).toLocaleString()} t</b> was treated on site and <b>${pct(out,at)}</b> went to facilities outside Indiana and Michigan.</p>
@@ -411,18 +414,19 @@ function renderWaste(){const el=document.getElementById("waste"),note=document.g
     const max=Math.max(1,...rows.map(r=>r.n)),emax=Math.max(1,...rows.map(r=>r.e));
     el.innerHTML=`<p class="mm-fedsum">Companies on the map whose products or industry suggest they work with critical materials, and so may have production scrap of them. Inferred from product keywords and NAICS codes (data/critical_materials.toml), not measured. Click a row to filter the map and roster.</p>`+(st.mat.size?`<p class="mm-hfilter">Map and roster show companies likely working with <b>${esc([...st.mat].join("; ").toLowerCase())}</b>. <button type="button" class="mm-chip" data-tab="companies" data-map="1">Show on the map</button> <button type="button" class="mm-chip" data-matclear="1">Clear</button></p>`:"")
       +`<div class="mm-hist">${HH("mat",SORTCOLS,"material group · critical materials")}${rows.sort(sorter("mat")).map(r=>bar("",`${esc(r.label)} <span class="mm-count">· ${esc(r.m.materials.join(", "))}</span>`,r.n,max,r.e,emax,st.mat.has(r.label),`data-mat="${esc(r.label)}" title="${esc(r.m.note)}"`)).join("")}</div>`;return}
-  if(st.wsv==="rec"){const rows=C.filter(c=>c.sector===RECYC).map(c=>({...c,rec:c.recovers.join(", ")}));
+  if(st.wsv==="rec"){const rows=C.filter(c=>c.sector===RECYC&&matchNd(c)).map(c=>({...c,rec:c.recovers.join(", ")}));
     el.innerHTML=`<p class="mm-fedsum"><b>${rows.length}</b> recyclers on the map: scrap yards, auto recyclers, secondary metal processors and e-waste and battery recyclers. They are resource providers, shown on the map in their own color but not counted as manufacturers.</p>`
       +sortTable("wrec",[{key:"name",label:"Recycler",cell:r=>`<b><button type="button" class="mm-link" data-sel="${r.id}">${esc(r.name)}</button></b>`},{key:"city",label:"City"},{key:"rec",label:"Recovers"},{key:"emp",label:"Employees",num:true,cell:r=>r.emp?r.emp.toLocaleString():"–"}],rows);return}
   if(st.wsv==="ree"){const R=WS.ree||{},E=R.entry||[],src=(u,i)=>`<a href="${esc(u)}" rel="noopener">${i+1}</a>`,
       co=id=>byId[id]?`<button type="button" class="mm-link" data-sel="${id}">${esc(byId[id].name)}</button>`:"",
-      blk=e=>`<div class="mm-site"><h4 class="mm-reeh">${esc(e.title)}</h4><p class="mm-count">${esc(e.elements.join(", "))}${e.companies.length?" · "+e.companies.map(co).join(", "):""}</p><ul>${e.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
+      cos=e=>e.companies.filter(id=>!st.nd||byId[id]&&byId[id].nd),
+      blk=e=>`<div class="mm-site"><h4 class="mm-reeh">${esc(e.title)}</h4><p class="mm-count">${esc(e.elements.join(", "))}${cos(e).length?" · "+cos(e).map(co).join(", "):st.nd&&e.companies.length?" · none of the companies here has a Notre Dame relationship":""}</p><ul>${e.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
         <p class="mm-wnote">Sources (checked ${esc(R.checked||"")}): ${e.sources.map(src).join(" · ")}</p></div>`,
       sec=(k,t)=>`<h3 class="mm-wh" style="margin-top:16px">${t}</h3>`+E.filter(e=>e.section===k).map(blk).join("");
     el.innerHTML=`<p class="mm-fedsum">${esc(R.intro||"")} <small class="mm-mut">Sources: ${(R.intro_sources||[]).map(src).join(" · ")}</small></p>`
       +sec("products","Where they show up in local products")+sec("scrap","Where they go as scrap")
       +`<p class="mm-wnote">No public data measures rare earths in the region's scrap: EPA's Toxics Release Inventory and Biennial Report do not list them, so this view is written by hand from company websites and federal reports (data/rare_earth_magnets.toml). Click a company to find it on the map.</p>`;return}
-  el.innerHTML=WS.sites.map(s=>`<div class="mm-site"><h3 class="mm-wh">${esc(s.name)}</h3><p class="mm-count">${esc(s.city)} · ${esc(s.kind)} · may hold: ${esc(s.materials.join(", "))}</p><ul>${s.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
+  el.innerHTML=(st.nd?`<p class="mm-hfilter">These sites are not companies on the map, so the Notre Dame filter does not apply here.</p>`:"")+WS.sites.map(s=>`<div class="mm-site"><h3 class="mm-wh">${esc(s.name)}</h3><p class="mm-count">${esc(s.city)} · ${esc(s.kind)} · may hold: ${esc(s.materials.join(", "))}</p><ul>${s.facts.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>
     <p class="mm-wnote">Sources (checked ${esc(s.checked)}): ${s.sources.map((u,i)=>`<a href="${esc(u)}" rel="noopener">${i+1}</a>`).join(" · ")}</p></div>`).join("")||`<p class="mm-count">No sites listed.</p>`}
 function renderQcew(){const el=document.getElementById("qcew");document.querySelectorAll("[data-qv]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.qv===st.qv)));
   document.querySelectorAll("[data-qs]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.qs===st.qs)));
@@ -505,7 +509,7 @@ function renderOccHelp(){const el=document.getElementById("occ-help"),O=DATA.opp
 /* ---------- humanoid coverage: which parts of a humanoid local companies could supply ---------- */
 const TIERS=["no supplier","one supplier","2–4 suppliers","5 or more"],tierOf=n=>n===0?0:n===1?1:n<5?2:3;
 function humStats(){const comp={};for(const k of Object.keys(HCOMP))comp[k]={all:new Map(),conf:new Map()};
-  for(const c of C)if(c.mfg)for(const k of c.hum){const g=groupOf(c),e=comp[k];if(!e)continue;if(!e.all.has(g.id))e.all.set(g.id,{g,c});if(c.hum_ev==="confirmed"&&!e.conf.has(g.id))e.conf.set(g.id,{g,c})}
+  for(const c of C)if(c.mfg&&matchNd(c))for(const k of c.hum){const g=groupOf(c),e=comp[k];if(!e)continue;if(!e.all.has(g.id))e.all.set(g.id,{g,c});if(c.hum_ev==="confirmed"&&!e.conf.has(g.id))e.conf.set(g.id,{g,c})}
   for(const [k,e] of Object.entries(comp)){e.n=e.all.size;e.nc=e.conf.size;e.na=HCOMP[k].build_to_print?e.n:e.nc;e.top=[...e.all.values()].sort((a,b)=>(empSum(b.g.sites)||0)-(empSum(a.g.sites)||0)).slice(0,3)}
   return comp}
 /* the figure: one path per body segment, left side drawn and right side mirrored */
@@ -536,7 +540,7 @@ function renderHumanoid(){const el=document.getElementById("hum");if(!el||!HUM.c
   /* a group's shade: the cost-weighted tier of its components */
   const gt={};for(const g of HUM.groups){const cs=HUM.components.filter(c=>c.group===g.id),w=cs.reduce((a,c)=>a+c.cost,0);gt[g.id]=Math.round(cs.reduce((a,c)=>a+c.cost*tierOf(n(c.id)),0)/(w||1))}
   const share=(f,key)=>HUM.components.filter(c=>f(key==="avail"?S[c.id].na:S[c.id].n)).reduce((a,c)=>a+c.cost,0);
-  const gaps=HUM.components.filter(c=>!S[c.id].n),sup=new Set(C.filter(c=>c.mfg&&c.hum.length).map(c=>groupOf(c).id)),supc=new Set(C.filter(c=>c.mfg&&c.hum.length&&c.hum_ev==="confirmed").map(c=>groupOf(c).id));
+  const gaps=HUM.components.filter(c=>!S[c.id].n),sup=new Set(C.filter(c=>c.mfg&&c.hum.length&&matchNd(c)).map(c=>groupOf(c).id)),supc=new Set(C.filter(c=>c.mfg&&c.hum.length&&c.hum_ev==="confirmed"&&matchNd(c)).map(c=>groupOf(c).id));
   const fy=Object.entries(HUM.funding||{}).filter(([y])=>+y>=2016),ftot=fy.reduce((a,[,v])=>a+v.amount,0),fmax=Math.max(1,...fy.map(([,v])=>v.amount));
   const prog=Object.entries(HUM.progress||{}),p0=prog[0];
   const tiles=`<div class="mm-htiles">
@@ -652,7 +656,7 @@ function renderWork(){const el=document.getElementById("work"),note=document.get
     svg.addEventListener("pointermove",e=>{const r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*W;at(Math.max(0,Math.min(pts.length-1,Math.round((x-pad)/((W-2*pad)/(pts.length-1))))))});
     svg.addEventListener("pointerleave",()=>{xh.style.opacity=0;pt.setAttribute("cx",X(pts.length-1));pt.setAttribute("cy",Y(pts[pts.length-1][1]));rd.textContent=rd.dataset.def})})}
 const EVKINDS=[["all","All"],["federal","Federal awards"],["sbir","SBIR/STTR"],["patent","Patents"],["research","Notre Dame research"],["milestone","Milestones"],["warn","Layoff & closing notices"]];
-function renderEvents(){const vis=new Set(C.filter(visible).map(c=>c.id));let evs=DATA.events.filter(e=>!e.company||vis.has(e.company));
+function renderEvents(){const vis=new Set(C.filter(visible).map(c=>c.id));let evs=DATA.events.filter(e=>e.company?vis.has(e.company):!st.nd);
   const kinds=EVKINDS.filter(([k])=>k==="all"||DATA.events.some(e=>e.kind===k)),counts=Object.fromEntries(kinds.map(([k])=>[k,k==="all"?evs.length:evs.filter(e=>e.kind===k).length]));
   if(st.evKind!=="all")evs=evs.filter(e=>e.kind===st.evKind);
   const years={};for(const e of evs){const y=+String(e.date).slice(0,4);if(y)years[y]=(years[y]||0)+1}const ys=Object.keys(years).map(Number).sort(),ymax=Math.max(1,...Object.values(years));
@@ -712,7 +716,7 @@ for(const [id,k] of [["lay-rings","rings"],["f-fed","fed"],["f-fda","fda"],["f-w
 /* tabs: Companies, Occupations, Physical AI outlook, Humanoid supply chain; the open tab is part of the URL */
 function applyTab(){for(const t of TABS){const on=st.tab===t,b=document.getElementById("t-"+t);b.setAttribute("aria-selected",String(on));b.tabIndex=on?0:-1;document.getElementById("tab-"+t).hidden=!on}
   if(st.tab==="companies")resize()}
-function setTab(t,focus){if(!TABS.includes(t)||st.tab===t)return;st.tab=t;applyTab();updateHash();if(focus)document.getElementById("t-"+t).focus();
+function setTab(t,focus){if(!TABS.includes(t)||st.tab===t)return;st.tab=t;applyTab();ndNote();updateHash();if(focus)document.getElementById("t-"+t).focus();
   const bar=document.querySelector(".mm-tabs");if(bar.getBoundingClientRect().top<parseFloat(getComputedStyle(bar).scrollMarginTop))bar.scrollIntoView({block:"start"})}
 document.querySelector(".mm-tabs").addEventListener("keydown",e=>{const i=TABS.indexOf(st.tab),n=TABS.length;
   const j=e.key==="ArrowRight"?(i+1)%n:e.key==="ArrowLeft"?(i+n-1)%n:e.key==="Home"?0:e.key==="End"?n-1:-1;if(j<0)return;e.preventDefault();setTab(TABS[j],true)});
@@ -754,7 +758,7 @@ document.getElementById("csv").addEventListener("click",()=>{const rows=C.filter
 const chip=(id,on)=>document.getElementById(id).setAttribute("aria-pressed",String(on));
 function render(){chip("lay-rings",st.rings);chip("f-fed",st.fed);chip("f-fda",st.fda);chip("f-waste",st.wst);chip("f-nd",st.nd);ndNote();document.getElementById("radius").value=String(st.radius);
   _ctr=center();document.getElementById("radius-of").textContent="of "+(st.sel?_ctr.name:"the campus");if(st.rings||st.radius)buildRings();
-  document.getElementById("brieflink").href="brief.html"+(st.sec.size?"#sec="+[...st.sec].map(encodeURIComponent).join("|"):"");
+  const bh=[st.sec.size?"sec="+[...st.sec].map(encodeURIComponent).join("|"):"",st.nd?"nd=1":""].filter(Boolean).join("&");document.getElementById("brieflink").href="brief.html"+(bh?"#"+bh:"");
   renderSectors();renderTags();renderFederal();renderCaps();renderWaste();renderEvents();renderWork();renderOccHelp();renderOpportunity();renderHumanoid();paintBars();renderDetail();renderTable();layout();updateHash()}
 window.addEventListener("hashchange",()=>{if(location.hash!==hashState()){readHash();applyTab();render()}});
 document.getElementById("legend").innerHTML=DATA.sectors.map(s=>`<span><i class="mm-sw" style="background:${SCOL[s]};color:${SCOL[s]}"></i>${esc(s)}</span>`).join("")+(C.some(c=>c.unconf)?`<span class="mm-mut" title="the company operates in the region, but no current source confirms a plant at this address">dim column: address unconfirmed</span>`:"")

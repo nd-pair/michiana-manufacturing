@@ -15,6 +15,8 @@
       <div class="mm-app" id="mm-app">
         <div class="mm-wrap">
           <p class="mm-disclaimer" role="note"><b>Disclaimer.</b> The visualizations and code on this site were generated with AI tools. The data comes from public sources, almost all of them government datasets; records from different sources are combined automatically and can contain mistakes. <a href="about.html">About the data</a></p>
+          <div class="mm-ndbar"><button class="mm-chip" id="f-nd" type="button" aria-pressed="false">Notre Dame relationship</button><span class="mm-count">filters every tab to companies Notre Dame works with</span></div>
+          <p class="mm-hfilter" id="ndnote" hidden></p>
           <div class="mm-tabs" role="tablist" aria-label="Sections of the map">
             <button type="button" role="tab" id="t-companies" data-tab="companies" aria-controls="tab-companies" aria-selected="true">Companies</button>
             <button type="button" role="tab" id="t-occupations" data-tab="occupations" aria-controls="tab-occupations" aria-selected="false" tabindex="-1">Occupations</button>
@@ -37,14 +39,12 @@
             <button class="mm-chip" id="f-fed" type="button" aria-pressed="false">Federal contracts or grants</button>
             <button class="mm-chip" id="f-fda" type="button" aria-pressed="false">FDA-registered</button>
             <button class="mm-chip" id="f-waste" type="button" aria-pressed="false">Metal waste reported to EPA</button>
-            <button class="mm-chip" id="f-nd" type="button" aria-pressed="false">Notre Dame relationship</button>
             <button class="mm-chip" id="resetall" type="button">Reset all filters</button>
             <span class="mm-lb">Share</span>
             <button class="mm-chip" id="copylink" type="button">Copy link to this view</button>
             <button class="mm-chip" id="csv" type="button">Download roster CSV</button>
             <a class="mm-chip" id="brieflink" href="brief.html">Sector briefs</a>
           </div>
-          <p class="mm-hfilter" id="ndnote" hidden></p>
           <div class="mm-grid">
             <div class="mm-panel">
               <div class="mm-ph"><h2>Where they are</h2><span class="mm-count" id="shown"></span></div>

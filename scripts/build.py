@@ -157,9 +157,11 @@ def _aq_receivers(handlers):
     for h in handlers:
         for s in h["streams"]:
             for i in s["receivers"]:
-                a = agg.setdefault(i, [0.0, set()])
+                a = agg.setdefault(i, [0.0, set(), {}])
                 a[0] += s["tons"] / len(s["receivers"])
                 a[1].add(h["id"])
+                if h.get("company"):
+                    a[2][h["company"]] = a[2].get(h["company"], 0) + s["tons"] / len(s["receivers"])
     return agg
 
 def rare_earth_magnets(companies):
@@ -378,7 +380,8 @@ def main():
         "aqueous": [{"name": titlecase(h["name"]), "city": h["city"], "company": co(h.get("company")), "closed": closed_on.get(h.get("company")),
                      "tons": h["tons"], "streams": aq_streams(h["streams"], 3)} for h in (waste.get("rcra") or {}).get("aqueous", [])],
         "receivers": sorted(({"name": "Managed on site" if i == "onsite" else rcv.get(i, {}).get("name", i), "id": "" if i == "onsite" else i,
-                              "place": ", ".join(x for x in (rcv.get(i, {}).get("city", ""), rcv.get(i, {}).get("state", "")) if x), "tons": round(t, 1), "plants": len(n)} for i, (t, n) in
+                              "place": ", ".join(x for x in (rcv.get(i, {}).get("city", ""), rcv.get(i, {}).get("state", "")) if x), "tons": round(t, 1), "plants": len(n),
+                              "by": [[k, round(v, 2)] for k, v in sorted(by.items()) if co(k)]} for i, (t, n, by) in
                              _aq_receivers((waste.get("rcra") or {}).get("aqueous", [])).items()), key=lambda x: -x["tons"]),
         "withdrawals": [{"name": f["name"], "county": {"18039": "Elkhart", "18049": "Fulton", "18085": "Kosciusko", "18087": "LaGrange", "18091": "LaPorte", "18099": "Marshall", "18113": "Noble", "18141": "St. Joseph", "18149": "Starke", "18183": "Whitley"}.get(f["county"], ""), "company": co(f.get("company")),
                          "closed": closed_on.get(f.get("company")), "years": f["years"], "gpm": f["gpm"], "wells": f["wells"], "intakes": f["intakes"],
