@@ -6,6 +6,7 @@ const fmtUSD=v=>v>=1e9?"$"+(v/1e9).toFixed(1)+"B":v>=1e6?"$"+(v/1e6).toFixed(1)+
 const fmtN=v=>Number(v).toLocaleString();
 const sel=document.getElementById("brief-sector"), out=document.getElementById("briefs");
 sel.innerHTML=`<option value="">All sectors</option>`+D.sectors.map(s=>`<option>${esc(s)}</option>`).join("");
+const nd=()=>/(^|[#&])nd=1(&|$)/.test(location.hash);
 function chosen(){const m=location.hash.match(/sec=([^&]*)/);return m?m[1].split("|").map(decodeURIComponent).filter(s=>D.sectors.includes(s)):[]}
 function groupsOf(list){const g={};for(const c of list){const k=c.group;(g[k]=g[k]||{name:c.parent||c.name,sites:[],emp:0,fed:0,city:c.city});g[k].sites.push(c);g[k].emp+=c.emp||0;g[k].fed+=c.federal?c.federal.total:0}return Object.values(g)}
 function trend(sector){const s=(D.qcewSectors||{})[sector];if(!s)return "";const ys=Object.keys(s).map(Number).sort();if(ys.length<2)return "";
@@ -17,7 +18,7 @@ function trend(sector){const s=(D.qcewSectors||{})[sector];if(!s)return "";const
    +`<polyline points="${ys.map(y=>X(y).toFixed(1)+","+Y(s[y]).toFixed(1)).join(" ")}" fill="none" stroke="${SCOL[sector]}" stroke-width="2.5"/></svg>`
    +`<figcaption>Private employment in the sector's NAICS codes across the region: ${fmtN(first)} in ${ys[0]}, ${fmtN(last)} in ${ys[ys.length-1]} (${chg>=0?"+":""}${chg}%). BLS QCEW; withheld cells count as zero.</figcaption></figure>`}
 function brief(sector){
-  const list=C.filter(c=>c.sector===sector), groups=groupsOf(list);
+  const list=C.filter(c=>c.sector===sector&&(!nd()||c.nd)), groups=groupsOf(list);
   const staff=list.reduce((a,c)=>a+(c.emp||0),0), fed=list.filter(c=>c.federal), fedSum=fed.reduce((a,c)=>a+c.federal.total,0);
   const sbir=list.filter(c=>c.sbir), fda=list.filter(c=>c.fda), pats=list.filter(c=>c.patents);
   const top=groups.sort((a,b)=>b.emp-a.emp).slice(0,10);
@@ -46,9 +47,12 @@ function brief(sector){
   ${recent.length?`<section><h2>Largest recent awards</h2><table><tbody>${recent.map(e=>`<tr><td class="d">${esc(e.date)}</td><td>${esc(byId[e.company]?byId[e.company].name:"")}: ${esc(e.title)}</td><td class="n">${fmtUSD(e.amount)}</td></tr>`).join("")}</tbody></table></section>`:""}
   <footer>Sources: HIFLD General Manufacturing Facilities (DHS), SBIR.gov, USAspending.gov, openFDA, BLS QCEW and company publications; headcounts are approximate and dated. Methods: nd-pair.github.io/michiana-manufacturing/about.html</footer>
   </article>`}
-function render(){const ch=chosen();sel.value=ch.length===1?ch[0]:"";out.innerHTML=(ch.length?ch:D.sectors).map(brief).join("");
-  document.getElementById("brief-map").href="index.html"+(ch.length?"#sec="+ch.map(encodeURIComponent).join("|"):"")}
-sel.addEventListener("change",()=>{location.hash=sel.value?"sec="+encodeURIComponent(sel.value):"";});
+const hashOf=secs=>[secs.length?"sec="+secs.map(encodeURIComponent).join("|"):"",nd()?"nd=1":""].filter(Boolean).join("&");
+function render(){const ch=chosen();sel.value=ch.length===1?ch[0]:"";
+  out.innerHTML=(nd()?`<p class="mm-b-nd">Notre Dame relationship: only companies Notre Dame works with at the senior leadership level are counted. The employment trend is region-wide. <a href="#${hashOf(ch).replace(/&?nd=1/,"")}">Show all companies</a></p>`:"")
+    +(ch.length?ch:D.sectors.filter(s=>!nd()||C.some(c=>c.sector===s&&c.nd))).map(brief).join("");
+  const h=hashOf(ch);document.getElementById("brief-map").href="index.html"+(h?"#"+h:"")}
+sel.addEventListener("change",()=>{location.hash=hashOf(sel.value?[sel.value]:[]);});
 window.addEventListener("hashchange",render);
 document.getElementById("brief-print").addEventListener("click",()=>window.print());
 render();
